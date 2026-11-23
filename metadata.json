@@ -1,0 +1,6 @@
+{
+  "name": "VSD — Vector Space Dynamics",
+  "description": "Practical AI, engineering, and space technology solutions for complex problems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

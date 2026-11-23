@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-hero: "OpenAI Sans", var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #05080F;
+  --color-obsidian-surface: #0B101B;
+  --color-obsidian-elevated: #101726;
+  --color-horizon-amber: #E5A96F;
+  --color-horizon-blue: #7CA5D0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #05080F;
+    color: #FFFFFF;
+  }
+
+  body {
+    background-color: #05080F;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(229, 169, 111, 0.28);
+    color: #FFFFFF;
+  }
+
+  :focus-visible {
+    outline: 2px solid #E5A96F;
+    outline-offset: 3px;
+  }
+}
+
+@keyframes vsd-marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.vsd-marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 13%,
+    #000 87%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 13%,
+    #000 87%,
+    transparent 100%
+  );
+}
+
+.vsd-marquee-track {
+  animation: vsd-marquee-scroll 28s linear infinite;
+  will-change: transform;
+}
+
+.vsd-marquee-container:hover .vsd-marquee-track {
+  animation-play-state: paused;
+}
+
+.vsd-lunar-dome-mask {
+  mask-image: radial-gradient(
+    ellipse 46% 32% at 50% 102%,
+    #000 0%,
+    #000 70%,
+    rgba(0, 0, 0, 0.55) 81%,
+    rgba(0, 0, 0, 0.12) 89%,
+    transparent 96%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 46% 32% at 50% 102%,
+    #000 0%,
+    #000 70%,
+    rgba(0, 0, 0, 0.55) 81%,
+    rgba(0, 0, 0, 0.12) 89%,
+    transparent 96%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .vsd-marquee-track {
+    animation: none;
+  }
+}
