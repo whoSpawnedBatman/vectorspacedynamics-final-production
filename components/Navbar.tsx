@@ -1,15 +1,16 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Image from 'next/image';
 import { AnimatePresence, motion } from 'motion/react';
-import { ArrowUpRight, Menu, Sparkle, X } from 'lucide-react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
+import SpecularButton from '@/components/SpecularButton';
 
 const NAV_LINKS = [
   { label: 'Work', href: '#philosophy' },
-  { label: 'Services', href: '#philosophy' },
-  { label: 'Philosophy', href: '#philosophy' },
+  { label: 'Services', href: '#services' },
   { label: 'About', href: '#philosophy' },
-  { label: 'Insights', href: '#philosophy' },
+  { label: 'Research', href: '#philosophy' },
 ];
 
 export default function Navbar() {
@@ -43,69 +44,111 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 font-hero ${
-          scrolled
-            ? 'bg-[#07081C]/82 backdrop-blur-xl border-b border-white/[0.08] py-2.5 sm:py-3'
-            : 'bg-transparent py-3.5 sm:py-4'
-        }`}
+        className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 font-hero text-white ${scrolled
+          ? 'bg-black/90 backdrop-blur-xl border-b border-neutral-800 py-2.5 sm:py-3'
+          : 'bg-black/60 backdrop-blur-md py-2.5 sm:py-[11px]'
+          }`}
       >
-        <div className="relative w-full max-w-[1920px] mx-auto px-5 sm:px-7 lg:px-9 flex items-center justify-between gap-6">
+        <div className="relative w-full max-w-[1920px] mx-auto px-5 sm:px-7 lg:px-8 flex items-center justify-between gap-6">
           {/* Left Zone: Original VSD Sparkle Mark + Single-Line Wordmark */}
           <a
             href="#top"
             aria-label="VSD — Vector Space Dynamics"
-            className="inline-flex items-center gap-2 shrink-0 group py-1"
+            className="inline-flex items-center gap-2.5 shrink-0 group py-1"
           >
-            <Sparkle
-              className="w-[20px] h-[20px] sm:w-[21px] sm:h-[21px] text-white stroke-[1.7] transition-transform duration-300 group-hover:rotate-12 shrink-0"
-              aria-hidden="true"
+            <Image
+              src="/vsd-logo.webp?v=2"
+              alt="Vector Space Dynamics"
+              width={32}
+              height={32}
+              unoptimized
+              className="size-7 sm:size-8 object-contain shrink-0"
             />
-            <span className="text-[16.5px] sm:text-[17.5px] font-semibold tracking-[-0.025em] leading-none text-white whitespace-nowrap">
+            <span className="text-[17px] sm:text-[18px] font-semibold tracking-[-0.025em] leading-none whitespace-nowrap">
               VSD
+            </span>
+            <span aria-hidden="true" className="h-5 w-px bg-white/40 shrink-0" />
+            <span className="flex flex-col text-[7px] sm:text-[7.5px] font-medium tracking-[0.22em] leading-[1.2] uppercase text-white/90 whitespace-nowrap">
+              <span>VECTOR</span>
+              <span>SPACE</span>
+              <span>DYNAMICS</span>
             </span>
           </a>
 
           {/* Center Zone: Dead-Centered Quiet Single-Line Navigation Links (Reference Spacing & Type) */}
           <nav
             aria-label="Primary navigation"
-            className="hidden md:flex items-center gap-7 lg:gap-8 absolute left-1/2 -translate-x-1/2"
+            className="hidden lg:flex items-center gap-7 absolute left-1/2 -translate-x-1/2"
           >
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="py-1 text-[13.5px] lg:text-[14px] font-normal tracking-[-0.008em] text-white/85 hover:text-white transition-colors duration-150 whitespace-nowrap shrink-0"
-              >
-                {link.label}
-              </a>
-            ))}
+            {NAV_LINKS.map((link) =>
+              link.label === 'Services' ? (
+                <button
+                  key={link.label}
+                  type="button"
+                  onClick={() => setDrawerOpen((prev) => !prev)}
+                  onMouseEnter={() => setDrawerOpen(true)}
+                  aria-expanded={drawerOpen}
+                  aria-controls="vsd-navigation-drawer"
+                  className="py-1 text-sm leading-5 font-normal tracking-normal text-white/80 hover:text-white transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  {link.label}
+                </button>
+              ) : (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  onMouseEnter={() => setDrawerOpen(false)}
+                  className="py-1 text-sm leading-5 font-normal tracking-normal text-white/80 hover:text-white transition-colors whitespace-nowrap shrink-0"
+                >
+                  {link.label}
+                </a>
+              )
+            )}
           </nav>
 
           {/* Right Zone: Translucent Secondary Pill + Solid High-Contrast Primary Pill (Reference Sizing) */}
           <div className="flex items-center gap-2.5 shrink-0">
-            <button
-              type="button"
-              onClick={() => setDrawerOpen(true)}
-              className="hidden sm:inline-flex items-center justify-center h-[36px] lg:h-[38px] px-[18px] rounded-full bg-white/[0.13] hover:bg-white/[0.21] border border-white/[0.1] backdrop-blur-md text-[13px] lg:text-[13.5px] font-medium tracking-[-0.01em] text-white/95 hover:text-white transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
+            <SpecularButton
+              size="sm"
+              radius={999}
+              tint="#ffffff"
+              tintOpacity={0.04}
+              textColor="#f5f5f5"
+              lineColor="#ffffff"
+              baseColor="#525252"
+              intensity={1}
+              idleIntensity={0.35}
+              shineSize={10}
+              shineFade={34}
+              thickness={1.2}
+              glow={1}
+              followMouse
+              proximity={250}
+              onClick={() => {
+                window.location.href = 'mailto:hello@vectorspacedynamics.com';
+              }}
+              className="hidden sm:inline-flex h-[42px] min-w-32 px-5 text-sm leading-5 font-normal tracking-normal whitespace-nowrap shrink-0"
             >
               Contact us
-            </button>
+            </SpecularButton>
 
             <a
               href="#philosophy"
-              className="inline-flex items-center justify-center h-[36px] lg:h-[38px] px-[18px] lg:px-5 rounded-full bg-white hover:bg-white/90 text-[#070816] text-[13px] lg:text-[13.5px] font-medium tracking-[-0.01em] shadow-[0_2px_10px_rgba(0,0,0,0.18)] transition-colors duration-150 whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center h-10 sm:h-[42px] sm:min-w-[115px] px-3.5 rounded-full bg-white hover:bg-neutral-200 text-neutral-950 text-[13px] sm:text-sm leading-5 font-medium tracking-normal transition-colors duration-150 whitespace-nowrap shrink-0"
             >
               Explore Work
             </a>
 
-            {/* Mobile Menu Button (< md) */}
+            {/* Menu button for layouts without inline navigation */}
             <button
               type="button"
-              onClick={() => setDrawerOpen(true)}
+              onClick={() => {
+                window.location.href = 'mailto:hello@vectorspacedynamics.com';
+              }}
               aria-label="Open navigation menu"
               aria-expanded={drawerOpen}
               aria-controls="vsd-navigation-drawer"
-              className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/[0.12] hover:bg-white/[0.2] text-white transition-colors duration-150 shrink-0 cursor-pointer"
+              className="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors duration-150 shrink-0 cursor-pointer"
             >
               <Menu className="w-[17px] h-[17px] stroke-[1.75]" aria-hidden="true" />
             </button>
@@ -113,7 +156,7 @@ export default function Navbar() {
         </div>
       </header>
 
-      {/* Slide-Over Navigation & Contact Drawer */}
+      {/* Apple-Style Top-Down Glass Mega Menu */}
       <AnimatePresence>
         {drawerOpen && (
           <div
@@ -121,80 +164,133 @@ export default function Navbar() {
             role="dialog"
             aria-modal="true"
             aria-label="Navigation and contact menu"
-            className="fixed inset-0 z-50 flex justify-end"
+            className="fixed inset-0 z-30 pt-[62px] sm:pt-[64px]"
           >
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.2 }}
+              transition={{ duration: 0.22 }}
               onClick={() => setDrawerOpen(false)}
-              className="absolute inset-0 bg-[#050618]/75 backdrop-blur-sm"
+              className="absolute inset-0 bg-black/45 backdrop-blur-md"
             />
 
             <motion.div
-              initial={{ x: '100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '100%' }}
-              transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-              className="relative z-10 w-full max-w-md bg-[#080A1E] border-l border-white/[0.1] h-full flex flex-col justify-between p-6 sm:p-10"
+              initial={{ opacity: 0, y: -16 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -16 }}
+              transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+              onMouseLeave={() => setDrawerOpen(false)}
+              className="relative z-10 w-full bg-black/75 backdrop-blur-2xl border-b border-white/10 text-white shadow-2xl"
             >
-              <div>
-                <div className="flex items-center justify-between pb-6 border-b border-white/[0.09]">
-                  <span className="text-xs tracking-[0.2em] uppercase text-white/65">
-                    Vector Space Dynamics
-                  </span>
+              <div className="max-w-[1024px] mx-auto px-6 sm:px-10 py-9 sm:py-12">
+                <div className="flex justify-end sm:hidden mb-4">
                   <button
                     type="button"
                     onClick={() => setDrawerOpen(false)}
                     aria-label="Close navigation menu"
-                    className="inline-flex items-center justify-center w-10 h-10 rounded-full text-white/80 hover:text-white hover:bg-white/[0.08] transition-colors cursor-pointer"
+                    className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 text-white hover:bg-white/20 transition-colors cursor-pointer"
                   >
-                    <X className="w-5 h-5" aria-hidden="true" />
+                    <X className="w-4 h-4" aria-hidden="true" />
                   </button>
                 </div>
 
-                <nav aria-label="Full navigation" className="mt-8 flex flex-col">
-                  {NAV_LINKS.map((item, index) => (
-                    <a
-                      key={item.label}
-                      href={item.href}
-                      onClick={() => setDrawerOpen(false)}
-                      className="group flex items-baseline justify-between py-4 border-b border-white/[0.07] text-white/85 hover:text-white transition-colors"
-                    >
-                      <span className="flex items-baseline gap-4">
-                        <span className="font-mono text-xs text-white/40 tabular-nums">
-                          0{index + 1}.
-                        </span>
-                        <span className="text-xl font-light tracking-[-0.015em]">
-                          {item.label}
-                        </span>
-                      </span>
-                      <ArrowUpRight
-                        className="w-4 h-4 text-white/40 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
-                        aria-hidden="true"
-                      />
-                    </a>
-                  ))}
-                </nav>
-              </div>
+                <div className="grid grid-cols-1 sm:grid-cols-12 gap-8 sm:gap-10">
+                  <div className="sm:col-span-3">
+                    <p className="text-xs font-medium text-neutral-400 mb-3.5">
+                      Explore
+                    </p>
+                    <nav aria-label="Explore" className="flex flex-col gap-2.5">
+                      {[
+                        'How We Work',
+                        'Our Approach',
+                        'Research & Experiments',
+                        'Start a Project',
+                      ].map((item) => (
+                        <a
+                          key={item}
+                          href={item === 'Start a Project' ? 'mailto:hello@vectorspacedynamics.com' : '#philosophy'}
+                          onClick={() => setDrawerOpen(false)}
+                          className="text-2xl sm:text-[26px] font-medium tracking-[-0.02em] leading-snug text-white/90 hover:text-white transition-colors w-fit"
+                        >
+                          {item}
+                        </a>
+                      ))}
+                    </nav>
+                  </div>
 
-              <div className="pt-8 pb-4 sm:pb-0 border-t border-white/[0.09] space-y-4">
-                <p className="text-sm text-white/65 leading-relaxed">
-                  Have an applied AI, engineering, or orbital systems challenge?
-                  Reach our team directly.
-                </p>
-                <a
-                  href="mailto:hello@vectorspacedynamics.com"
-                  onClick={() => setDrawerOpen(false)}
-                  className="inline-flex items-center justify-center gap-2 w-full bg-white text-[#070816] hover:bg-white/90 rounded-full px-6 py-3 text-sm font-medium transition-colors"
-                >
-                  <span>hello@vectorspacedynamics.com</span>
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                </a>
-                <p className="text-[11px] text-white/45 tracking-[0.16em] uppercase">
-                  AI × Engineering × Space
-                </p>
+                  <div className="sm:col-span-6">
+                    <div className="mb-3.5 flex items-center justify-between gap-3">
+                      <p className="text-xs font-medium text-neutral-400">Services</p>
+                      <a
+                        href={NAV_LINKS.find((link) => link.label === 'Services')?.href}
+                        onClick={() => setDrawerOpen(false)}
+                        className="text-xs font-medium text-white/80 hover:text-white"
+                      >
+                        View all services
+                      </a>
+                    </div>
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+                      <li>
+                        <p className="text-sm font-medium text-white">AI Solutions</p>
+                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                          AI chatbots, RAG systems, automation, computer vision, and intelligent workflows.
+                        </p>
+                      </li>
+                      <li>
+                        <p className="text-sm font-medium text-white">Custom Software</p>
+                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                          Web apps, internal tools, APIs, dashboards, and business platforms.
+                        </p>
+                      </li>
+                      <li>
+                        <p className="text-sm font-medium text-white">SaaS Products</p>
+                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                          Design and development of subscription-based digital products.
+                        </p>
+                      </li>
+                      <li>
+                        <p className="text-sm font-medium text-white">ERP &amp; CRM Systems</p>
+                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                          Custom systems for operations, customer management, leads, sales, and internal workflows.
+                        </p>
+                      </li>
+                      <li className="sm:col-span-2">
+                        <p className="text-sm font-medium text-white">Web Design &amp; Development</p>
+                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                          Strategy, UI/UX, responsive websites, animations, and deployment.
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div className="sm:col-span-3">
+                    <p className="text-xs font-medium text-neutral-400 mb-3.5">
+                      Quick Links
+                    </p>
+                    <ul className="flex flex-col gap-2.5 text-sm font-medium text-white/80">
+                      <li>
+                        <a
+                          href="#philosophy"
+                          onClick={() => setDrawerOpen(false)}
+                          className="hover:text-white transition-colors"
+                        >
+                          Explore Our Work
+                        </a>
+                      </li>
+                      <li>
+                        <a
+                          href="mailto:hello@vectorspacedynamics.com"
+                          onClick={() => setDrawerOpen(false)}
+                          className="inline-flex items-center gap-1 hover:text-white transition-colors"
+                        >
+                          <span>hello@vectorspacedynamics.com</span>
+                          <ArrowUpRight className="w-3.5 h-3.5 opacity-70" aria-hidden="true" />
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
               </div>
             </motion.div>
           </div>

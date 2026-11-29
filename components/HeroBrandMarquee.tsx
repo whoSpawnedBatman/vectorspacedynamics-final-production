@@ -1,5 +1,7 @@
 'use client';
 
+import { motion, useReducedMotion } from 'motion/react';
+
 interface PartnerBrand {
   id: string;
   name: string;
@@ -88,22 +90,41 @@ const PARTNER_BRANDS: PartnerBrand[] = [
 ];
 
 export default function HeroBrandMarquee() {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <div
       aria-label="Partner organizations and clients"
-      className="w-full max-w-[1040px] mx-auto px-4 select-none"
+      className="w-full max-w-[1040px] mx-auto overflow-hidden select-none [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
     >
-      <ul className="flex flex-wrap items-center justify-center gap-x-9 sm:gap-x-12 lg:gap-x-14 gap-y-6">
-        {PARTNER_BRANDS.map((brand) => (
-          <li
-            key={brand.id}
-            aria-label={brand.name}
-            className="inline-flex items-center shrink-0 text-white/85 hover:text-white transition-colors duration-200 whitespace-nowrap"
+      <motion.div
+        className="flex w-max items-center"
+        animate={prefersReducedMotion ? undefined : { x: ['0%', '-50%'] }}
+        transition={{
+          duration: 28,
+          ease: 'linear',
+          repeat: Infinity,
+        }}
+      >
+        {[0, 1].map((trackIndex) => (
+          <ul
+            key={trackIndex}
+            aria-hidden={trackIndex === 1}
+            style={{ gap: '4.5rem', paddingRight: '4.5rem' }}
+            className="flex items-center shrink-0"
           >
-            {brand.render()}
-          </li>
+            {PARTNER_BRANDS.map((brand) => (
+              <li
+                key={`${trackIndex}-${brand.id}`}
+                aria-label={trackIndex === 0 ? brand.name : undefined}
+                className="inline-flex items-center shrink-0 opacity-90 whitespace-nowrap"
+              >
+                {brand.render()}
+              </li>
+            ))}
+          </ul>
         ))}
-      </ul>
+      </motion.div>
     </div>
   );
 }

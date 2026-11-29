@@ -1,0 +1,171 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "VSD — Vector Space Dynamics" [ref=e5] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=e8]: VSD
+      - navigation "Primary navigation" [ref=e9]:
+        - link "Work" [ref=e10] [cursor=pointer]:
+          - /url: "#philosophy"
+        - link "Services" [ref=e11] [cursor=pointer]:
+          - /url: "#philosophy"
+        - link "Philosophy" [ref=e12] [cursor=pointer]:
+          - /url: "#philosophy"
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: "#philosophy"
+        - link "Insights" [ref=e14] [cursor=pointer]:
+          - /url: "#philosophy"
+      - generic [ref=e15]:
+        - button "Contact us" [ref=e16] [cursor=pointer]
+        - link "Explore Work" [ref=e17] [cursor=pointer]:
+          - /url: "#philosophy"
+  - main [ref=e18]:
+    - region "Vector Space Dynamics introduction" [ref=e19]:
+      - button "Play background video" [ref=e20] [cursor=pointer]
+      - generic [ref=e24]:
+        - heading "Make ambitious ideas work." [level=1] [ref=e25]
+        - paragraph [ref=e26]: We build AI and software that solve complex problems, simplify operations, and scale with your business.
+        - link "Explore Our Work" [ref=e27] [cursor=pointer]:
+          - /url: "#philosophy"
+        - generic [ref=e28]:
+          - paragraph [ref=e29]: Trusted by top teams
+          - generic "Partner organizations and clients" [ref=e30]:
+            - list [ref=e31]:
+              - listitem "Northstar Flight Operations" [ref=e32]:
+                - generic [ref=e33]:
+                  - generic [ref=e34]: NORTHSTAR
+                  - generic [ref=e35]: FLIGHT OPS
+              - listitem "Meridian Industrial" [ref=e36]:
+                - generic [ref=e37]: Meridian
+              - listitem "Orbital Sensing Consortium" [ref=e38]:
+                - generic [ref=e39]:
+                  - generic [aria-hidden] [ref=e40]: OS
+                  - generic [ref=e41]:
+                    - generic [ref=e42]: ORBITAL
+                    - generic [ref=e43]: SENSING
+              - listitem "Helios Labs" [ref=e44]:
+                - generic [ref=e45]:
+                  - generic [ref=e46]: HELIOS
+                  - generic [ref=e47]: LABS
+              - listitem "Kestrel Dynamics" [ref=e48]:
+                - generic [ref=e49]:
+                  - generic [ref=e50]: KESTREL
+                  - generic [ref=e51]: DYNAMICS
+              - listitem "Aether Systems" [ref=e52]:
+                - generic [ref=e53]: AETHER
+    - region "We build practical technology and AI solutions for complex problems— and keep exploring what comes next." [ref=e54]:
+      - generic [ref=e55]:
+        - generic:
+          - paragraph:
+            - generic: GROUNDED ENGINEERING
+            - generic: DESIGNED TO SCALE
+            - generic: YOUR OPERATIONS.
+        - heading "We build practical technology and AI solutions for complex problems— and keep exploring what comes next." [level=2] [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e60]:
+              - generic [ref=e61]: W
+              - generic [ref=e62]: e
+            - generic [ref=e64]:
+              - generic [ref=e65]: b
+              - generic [ref=e66]: u
+              - generic [ref=e67]: i
+              - generic [ref=e68]: l
+              - generic [ref=e69]: d
+            - generic [ref=e71]:
+              - generic [ref=e72]: p
+              - generic [ref=e73]: r
+              - generic [ref=e74]: a
+              - generic [ref=e75]: c
+              - generic [ref=e76]: t
+              - generic [ref=e77]: i
+              - generic [ref=e78]: c
+              - generic [ref=e79]: a
+              - generic [ref=e80]: l
+            - generic [ref=e82]:
+              - generic [ref=e83]: t
+              - generic [ref=e84]: e
+              - generic [ref=e85]: c
+              - generic [ref=e86]: h
+              - generic [ref=e87]: "n"
+              - generic [ref=e88]: o
+              - generic [ref=e89]: l
+              - generic [ref=e90]: o
+              - generic [ref=e91]: g
+              - generic [ref=e92]: "y"
+            - generic [ref=e94]:
+              - generic [ref=e95]: a
+              - generic [ref=e96]: "n"
+              - generic [ref=e97]: d
+          - generic [ref=e98]:
+            - generic [ref=e100]:
+              - generic [ref=e101]: A
+              - generic [ref=e102]: I
+            - generic [ref=e104]:
+              - generic [ref=e105]: s
+              - generic [ref=e106]: o
+              - generic [ref=e107]: l
+              - generic [ref=e108]: u
+              - generic [ref=e109]: t
+              - generic [ref=e110]: i
+              - generic [ref=e111]: o
+              - generic [ref=e112]: "n"
+              - generic [ref=e113]: s
+            - generic [ref=e115]:
+              - generic [ref=e116]: f
+              - generic [ref=e117]: o
+              - generic [ref=e118]: r
+            - generic [ref=e120]:
+              - generic [ref=e121]: c
+              - generic [ref=e122]: o
+              - generic [ref=e123]: m
+              - generic [ref=e124]: p
+              - generic [ref=e125]: l
+              - generic [ref=e126]: e
+              - generic [ref=e127]: x
+            - generic [ref=e129]:
+              - generic [ref=e130]: p
+              - generic [ref=e131]: r
+              - generic [ref=e132]: o
+              - generic [ref=e133]: b
+              - generic [ref=e134]: l
+              - generic [ref=e135]: e
+              - generic [ref=e136]: m
+              - generic [ref=e137]: s
+              - generic [ref=e138]: —
+          - generic [ref=e139]:
+            - generic [ref=e141]:
+              - generic [ref=e142]: a
+              - generic [ref=e143]: "n"
+              - generic [ref=e144]: d
+            - generic [ref=e146]:
+              - generic [ref=e147]: k
+              - generic [ref=e148]: e
+              - generic [ref=e149]: e
+              - generic [ref=e150]: p
+            - generic [ref=e152]:
+              - generic [ref=e153]: e
+              - generic [ref=e154]: x
+              - generic [ref=e155]: p
+              - generic [ref=e156]: l
+              - generic [ref=e157]: o
+              - generic [ref=e158]: r
+              - generic [ref=e159]: i
+              - generic [ref=e160]: "n"
+              - generic [ref=e161]: g
+            - generic [ref=e163]:
+              - generic [ref=e164]: w
+              - generic [ref=e165]: h
+              - generic [ref=e166]: a
+              - generic [ref=e167]: t
+            - generic [ref=e169]:
+              - generic [ref=e170]: c
+              - generic [ref=e171]: o
+              - generic [ref=e172]: m
+              - generic [ref=e173]: e
+              - generic [ref=e174]: s
+            - generic [ref=e176]:
+              - generic [ref=e177]: "n"
+              - generic [ref=e178]: e
+              - generic [ref=e179]: x
+              - generic [ref=e180]: t
+              - generic [ref=e181]: .

@@ -17,13 +17,13 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #05080F;
-    color: #FFFFFF;
+    background-color: #ffffff;
+    color: #171717;
   }
 
   body {
-    background-color: #05080F;
-    color: #FFFFFF;
+    background-color: #ffffff;
+    color: #171717;
     font-family: var(--font-sans);
     overflow-x: clip;
     -webkit-font-smoothing: antialiased;
@@ -31,12 +31,12 @@
   }
 
   ::selection {
-    background-color: rgba(229, 169, 111, 0.28);
-    color: #FFFFFF;
+    background-color: #e5e5e5;
+    color: #171717;
   }
 
   :focus-visible {
-    outline: 2px solid #E5A96F;
+    outline: 2px solid #525252;
     outline-offset: 3px;
   }
 }

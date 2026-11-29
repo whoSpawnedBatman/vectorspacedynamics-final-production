@@ -1,0 +1,177 @@
+.section {
+  scroll-margin-top: 5rem;
+  background: #000;
+  color: #fff;
+  padding: clamp(3rem, 7vw, 7rem) 1.25rem;
+}
+
+.inner {
+  max-width: 82rem;
+  margin-inline: auto;
+}
+
+.heading {
+  margin-bottom: 1.75rem;
+  font-family: var(--font-hero);
+  font-size: clamp(2rem, 4.25vw, 3.25rem);
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.grid {
+  display: grid;
+  gap: 0.875rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 5 / 7;
+  padding: clamp(1.25rem, 2.1vw, 1.875rem);
+  background-color: #04090e;
+  box-shadow: inset 0 0 0 1px rgb(176 219 255 / 10%);
+}
+
+.artwork {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.artwork::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 42%, rgb(0 7 14 / 37%) 65%, #040a11);
+}
+
+.copy h3 {
+  font-family: var(--font-hero);
+  font-size: clamp(1.4rem, 2vw, 1.85rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.copy p {
+  max-width: 23ch;
+  margin-top: 0.75rem;
+  color: #c0d2e1;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.compute .artwork {
+  background: #072035;
+}
+
+.computeImage {
+  object-fit: cover;
+  object-position: 65% center;
+  mix-blend-mode: luminosity;
+}
+
+.vector .artwork {
+  background:
+    radial-gradient(ellipse at 0 100%, #5a97c0 0%, transparent 46%),
+    linear-gradient(150deg, #28658a, #10334b 50%, #040c13 88%);
+}
+
+.vector .artwork::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 65% 30%, #d3efff 0 1px, #a6dbfa 2px, transparent 6px),
+    linear-gradient(0deg, transparent 69.8%, #9ac9e666 70%, transparent 70.3%),
+    linear-gradient(112deg, transparent 49.65%, #9ac9e666 50%, transparent 50.35%);
+}
+
+.vector .copy {
+  margin-left: auto;
+  text-align: right;
+}
+
+.vector .copy p {
+  margin-left: auto;
+}
+
+.signal {
+  background: #020406;
+}
+
+.signal .artwork::before {
+  content: '';
+  position: absolute;
+  inset: 18% 14% 37%;
+  background:
+    linear-gradient(90deg, transparent, #7dd1ff 43%, #e1f6ff 50%, #4fa8da 58%, transparent) center 46% / 96% 3% no-repeat,
+    linear-gradient(180deg, #7fc2ec, #e8faff 48%, #246487 68%, transparent) 50% 32% / 3% 72% no-repeat,
+    linear-gradient(45deg, transparent 48%, #568eb6 49%, #b4e4ff 50%, transparent 52%);
+  mask-image: radial-gradient(ellipse, #000 15%, transparent 70%);
+  filter: blur(1px) drop-shadow(0 0 12px #43a9e6);
+}
+
+.signal .copy,
+.horizon .copy {
+  width: 100%;
+  text-align: center;
+}
+
+.signal .copy p,
+.horizon .copy p {
+  margin-inline: auto;
+}
+
+.horizon .artwork {
+  background:
+    radial-gradient(ellipse 3% 23% at 50% 35%, #e5f7ff 0%, #a6dafe 32%, transparent 100%),
+    radial-gradient(ellipse at 50% 41%, #59b5ef, #173f5c 52%, #02060b 88%);
+}
+
+.horizon .artwork::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(from 144deg at 50% 46%, transparent 0deg, #061220 18deg, #010408 36deg, #061220 53deg, transparent 72deg);
+  filter: blur(6px);
+}
+
+.brand .artwork {
+  background: radial-gradient(ellipse at 60% 42%, #205477, #0a1d2e 48%, #02060b 80%);
+}
+
+.brand .artwork::before {
+  content: '';
+  position: absolute;
+  inset: 20% 12% 37%;
+  background:
+    linear-gradient(140deg, #193e56, #a7dcff 46%, #3779a0 47% 51%, #102b40 66%, #569ec8 86%);
+  clip-path: polygon(50% 0, 100% 54%, 50% 100%, 0 54%, 50% 0, 50% 13%, 14% 54%, 50% 86%, 86% 54%, 50% 13%);
+}
+
+@media (min-width: 640px) {
+  .section { padding-inline: 2rem; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card { aspect-ratio: 7 / 10; }
+}
+
+@media (min-width: 1024px) {
+  .section { padding-inline: 2.5rem; }
+  .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .card { grid-column: span 2; }
+  .card:nth-child(4) { grid-column: 2 / span 2; }
+}
+
+@media (min-width: 1200px) {
+  .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .card, .card:nth-child(4) { grid-column: auto; }
+  .card { aspect-ratio: 1 / 1.92; }
+}

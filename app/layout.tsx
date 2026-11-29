@@ -65,7 +65,7 @@ export default function RootLayout({
     >
       <body
         suppressHydrationWarning
-        className="bg-[#05080F] text-white font-sans antialiased selection:bg-[#E5A96F]/30"
+        className="bg-black text-white font-sans antialiased"
       >
         {children}
       </body>

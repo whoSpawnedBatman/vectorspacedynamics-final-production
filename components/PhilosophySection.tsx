@@ -1,7 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef } from 'react';
-import Image from 'next/image';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   motion,
   useMotionValueEvent,
@@ -10,7 +9,7 @@ import {
   useSpring,
   useTransform,
 } from 'motion/react';
-import { Plus } from 'lucide-react';
+import PlasmaWave from '@/components/PlasmaWave';
 
 interface StatementLine {
   id: string;
@@ -20,7 +19,7 @@ interface StatementLine {
 
 const STATEMENT_LINES: StatementLine[] = [
   { id: 'line-1', text: 'We build practical technology and' },
-  { id: 'line-2', text: 'AI solutions for complex problems—' },
+  { id: 'line-2', text: 'AI solutions for complex problems' },
   {
     id: 'line-3',
     text: 'and keep exploring what comes next.',
@@ -84,6 +83,7 @@ export default function PhilosophySection() {
   const sectionRef = useRef<HTMLElement>(null);
   const charRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const prefersReducedMotion = useReducedMotion();
+  const [waveVisible, setWaveVisible] = useState(false);
 
   const { parsed, totalChars } = useMemo(() => parseLines(STATEMENT_LINES), []);
 
@@ -98,8 +98,8 @@ export default function PhilosophySection() {
     mass: 0.25,
   });
 
-  // Subtle atmospheric rim intensification along the lunar dome as letters illuminate
-  const rimGlowOpacity = useTransform(smoothProgress, [0, 0.5, 1], [0.55, 0.8, 1]);
+  const waveScale = useTransform(smoothProgress, [0.88, 1], [1, 1.22]);
+  const statementScale = useTransform(smoothProgress, [0.88, 1], [1, 1.06]);
 
   const paintCharacters = (progress: number, instantFull: boolean) => {
     const startWindow = 0.03;
@@ -112,13 +112,9 @@ export default function PhilosophySection() {
       const el = charRefs.current[i];
       if (!el) continue;
 
-      const isAccent = el.dataset.accent === '1';
-
       if (instantFull) {
         el.style.opacity = '1';
-        el.style.color = isAccent ? '#E2DCFF' : '#FFFFFF';
-        el.style.textShadow = 'none';
-        el.style.filter = 'none';
+        el.style.textShadow = '0 0 12px rgba(255, 255, 255, 0.35), 0 0 28px rgba(167, 139, 250, 0.25)';
         continue;
       }
 
@@ -134,19 +130,20 @@ export default function PhilosophySection() {
       const dist = (progress - charThreshold) / shineSigma;
       const shine = progress > 0.005 ? Math.exp(-(dist * dist)) : 0;
 
-      const opacity = 0.2 + lit * 0.8;
+      const opacity = 0.42 + Math.max(lit, shine * 0.8) * 0.58;
       el.style.opacity = opacity.toFixed(3);
 
-      if (shine > 0.04) {
-        if (isAccent) {
-          el.style.color = shine > 0.35 ? '#FFFFFF' : '#EBE5FF';
-          el.style.textShadow = `0 0 ${(24 * shine).toFixed(1)}px rgba(196, 181, 253, ${(0.95 * shine).toFixed(2)}), 0 0 ${(10 * shine).toFixed(1)}px rgba(255, 255, 255, ${(0.95 * shine).toFixed(2)})`;
-        } else {
-          el.style.color = '#FFFFFF';
-          el.style.textShadow = `0 0 ${(22 * shine).toFixed(1)}px rgba(191, 219, 254, ${(0.9 * shine).toFixed(2)}), 0 0 ${(8 * shine).toFixed(1)}px rgba(255, 255, 255, ${(0.98 * shine).toFixed(2)})`;
-        }
+      if (shine > 0.02) {
+        const whiteAlpha = (shine * 0.95).toFixed(3);
+        const amberAlpha = (shine * 0.75).toFixed(3);
+        const purpleAlpha = (shine * 0.65).toFixed(3);
+        const blur1 = (8 + shine * 12).toFixed(1);
+        const blur2 = (18 + shine * 22).toFixed(1);
+        const blur3 = (32 + shine * 36).toFixed(1);
+        el.style.textShadow = `0 0 ${blur1}px rgba(255, 255, 255, ${whiteAlpha}), 0 0 ${blur2}px rgba(245, 194, 138, ${amberAlpha}), 0 0 ${blur3}px rgba(168, 85, 247, ${purpleAlpha})`;
+      } else if (lit > 0.1) {
+        el.style.textShadow = `0 0 10px rgba(255, 255, 255, ${(lit * 0.2).toFixed(3)}), 0 0 22px rgba(168, 85, 247, ${(lit * 0.14).toFixed(3)})`;
       } else {
-        el.style.color = isAccent ? '#E2DCFF' : '#FFFFFF';
         el.style.textShadow = 'none';
       }
     }
@@ -159,6 +156,7 @@ export default function PhilosophySection() {
 
   useMotionValueEvent(smoothProgress, 'change', (latest) => {
     paintCharacters(latest, Boolean(prefersReducedMotion));
+    setWaveVisible(latest >= 0.03);
   });
 
   return (
@@ -166,93 +164,48 @@ export default function PhilosophySection() {
       ref={sectionRef}
       id="philosophy"
       aria-labelledby="philosophy-heading"
-      className="relative w-full h-[300svh] bg-[#161B3F]"
+      className="relative w-full h-[300svh] bg-black"
     >
       {/* Sticky full-viewport stage: holds while letters shine, then releases cleanly into body scroll */}
-      <div className="sticky top-0 h-[100svh] min-h-[600px] w-full overflow-hidden bg-[#191E45] text-white select-none">
-        {/* Base vertical twilight-indigo gradient (periwinkle sky -> misty slate -> deep midnight navy) */}
-        <div
+      <div className="sticky top-0 h-[100svh] min-h-[600px] w-full overflow-hidden bg-black text-white select-none">
+        {/* Centered PlasmaWave behind text, fades in once philosophy is fully revealed */}
+        <motion.div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(180deg, #6E82F6 0%, #6374D8 22%, #474F8E 48%, #252954 74%, #101435 100%)',
-          }}
-        />
-
-        {/* Volumetric ethereal cloud-mesh light fields matching the soft painterly atmospheric plumes */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background: [
-              'radial-gradient(ellipse 46% 36% at 32% 6%, rgba(204, 214, 255, 0.72) 0%, rgba(164, 178, 250, 0.34) 48%, transparent 78%)',
-              'radial-gradient(ellipse 42% 38% at 54% 16%, rgba(190, 198, 248, 0.56) 0%, rgba(138, 150, 232, 0.22) 52%, transparent 80%)',
-              'radial-gradient(ellipse 38% 34% at 4% 22%, rgba(92, 118, 248, 0.78) 0%, rgba(78, 102, 232, 0.32) 55%, transparent 82%)',
-              'radial-gradient(ellipse 36% 30% at 74% 8%, rgba(112, 110, 244, 0.76) 0%, rgba(98, 96, 224, 0.28) 54%, transparent 80%)',
-              'radial-gradient(ellipse 44% 38% at 96% 24%, rgba(188, 184, 242, 0.58) 0%, rgba(136, 136, 212, 0.24) 52%, transparent 82%)',
-              'radial-gradient(ellipse 48% 42% at 6% 94%, rgba(6, 12, 54, 0.92) 0%, rgba(12, 20, 68, 0.56) 52%, transparent 84%)',
-              'radial-gradient(ellipse 46% 40% at 94% 92%, rgba(20, 18, 48, 0.88) 0%, rgba(30, 28, 62, 0.45) 54%, transparent 84%)',
-            ].join(', '),
-          }}
-        />
-
-        {/* Soft diagonal atmospheric mist veil for seamless painterly diffusion */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background: [
-              'radial-gradient(ellipse 44% 34% at 42% 24%, rgba(198, 206, 252, 0.34) 0%, rgba(198, 206, 252, 0.12) 45%, transparent 78%)',
-              'radial-gradient(ellipse 40% 34% at 86% 34%, rgba(176, 174, 236, 0.3) 0%, rgba(176, 174, 236, 0.1) 46%, transparent 78%)',
-              'radial-gradient(ellipse 48% 36% at 18% 58%, rgba(56, 68, 148, 0.38) 0%, rgba(56, 68, 148, 0.12) 48%, transparent 80%)',
-            ].join(', '),
-          }}
-        />
-
-        {/* Delicate top-edge depth transition from the obsidian hero */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 h-px bg-white/15"
-        />
-
-        {/* Top-Right Architectural Framing Corner, Crosshair & Micro-Note */}
-        <div className="pointer-events-none absolute top-[clamp(4rem,8.5svh,5.5rem)] right-[clamp(1.25rem,4.5vw,5rem)] z-20 flex items-start gap-3 sm:gap-4">
-          {/* L-shaped architectural corner bracket */}
-          <span
-            aria-hidden="true"
-            className="hidden sm:block w-4 h-4 border-t border-l border-white/45 -mt-1.5"
-          />
-          <p className="font-sans text-[8.5px] sm:text-[10px] font-medium tracking-[0.17em] leading-[1.68] text-white/90 uppercase text-center">
-            <span className="block">GROUNDED ENGINEERING</span>
-            <span className="block">DESIGNED TO SCALE</span>
-            <span className="block">YOUR OPERATIONS.</span>
-          </p>
-        </div>
-
-        {/* Far Top-Right Faint Registration Crosshair */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none hidden sm:flex absolute top-[clamp(3.6rem,7.8svh,5rem)] right-[clamp(0.9rem,1.9vw,2rem)] z-20 text-white/45"
+          style={{ scale: waveScale }}
+          className={`pointer-events-none absolute inset-0 z-10 transition-opacity duration-700 motion-reduce:transform-none! motion-reduce:opacity-100! ${waveVisible ? 'opacity-100' : 'opacity-0'
+            }`}
         >
-          <Plus className="w-3.5 h-3.5 stroke-[1.15]" />
-        </div>
-
+          <PlasmaWave
+            colors={['#A855F7', '#06B6D4']}
+            speed={1}
+            bend1={1}
+            bend2={0.5}
+            thickness={0.3}
+            focalLength={0.75}
+            glow={1}
+            core={0.6}
+            brightness={0.85}
+            fade={0.35}
+            opacity={0.45}
+            mouseInteraction={true}
+          />
+        </motion.div>
         {/* Center Editorial Composition: 3-Line Illuminated Statement */}
-        <div className="relative z-20 h-full w-full max-w-[1440px] mx-auto px-5 sm:px-10 flex flex-col items-center justify-center pb-[clamp(7rem,19svh,13rem)] pt-[clamp(4rem,9svh,5.75rem)]">
+        <div className="relative z-20 h-full w-full max-w-[1440px] mx-auto px-5 sm:px-10 flex flex-col items-center justify-center py-16">
           {/* Primary 3-Line Statement with Per-Letter Scroll Shine */}
-          <h2
+          <motion.h2
             id="philosophy-heading"
-            aria-label="We build practical technology and AI solutions for complex problems— and keep exploring what comes next."
-            className="text-center max-w-[min(94vw,1080px)]"
+            aria-label="We build practical technology and AI solutions for complex problems and keep exploring what comes next."
+            style={{ scale: statementScale }}
+            className="text-center max-w-[min(94vw,900px)] motion-reduce:transform-none!"
           >
             {parsed.map((line) => (
               <span
                 key={line.id}
                 className={
                   line.isAccentSerif
-                    ? 'block font-serif italic font-normal text-[clamp(1.65rem,min(4.05vw,6.8svh),3.65rem)] leading-[1.18] tracking-[-0.01em] mt-[0.06em] md:whitespace-nowrap'
-                    : 'block font-sans font-light text-[clamp(1.55rem,min(3.85vw,6.4svh),3.45rem)] leading-[1.18] tracking-[-0.025em] md:whitespace-nowrap'
+                    ? 'block font-serif italic font-normal text-[clamp(1.35rem,min(2.8vw,4.5svh),2.45rem)] leading-[1.22] tracking-[-0.01em] mt-[0.06em] md:whitespace-nowrap'
+                    : 'block font-sans font-light text-[clamp(1.25rem,min(2.6vw,4.2svh),2.25rem)] leading-[1.22] tracking-[-0.025em] md:whitespace-nowrap'
                 }
               >
                 {line.words.map((word) => (
@@ -264,12 +217,11 @@ export default function PhilosophySection() {
                           ref={(node) => {
                             charRefs.current[token.globalIndex] = node;
                           }}
-                          data-accent={token.isAccent ? '1' : '0'}
                           style={{
-                            opacity: prefersReducedMotion ? 1 : 0.2,
-                            color: token.isAccent ? '#E2DCFF' : '#FFFFFF',
+                            opacity: 0.58,
+                            color: token.isAccent ? '#a3a3a3' : 'inherit',
                           }}
-                          className="inline-block transition-none will-change-[opacity,color]"
+                          className="inline-block transition-none will-change-opacity motion-reduce:opacity-100!"
                         >
                           {token.char}
                         </span>
@@ -280,7 +232,6 @@ export default function PhilosophySection() {
                         ref={(node) => {
                           charRefs.current[word.trailingSpaceIndex!] = node;
                         }}
-                        data-accent={line.isAccentSerif ? '1' : '0'}
                       >
                         {' '}
                       </span>
@@ -289,39 +240,7 @@ export default function PhilosophySection() {
                 ))}
               </span>
             ))}
-          </h2>
-        </div>
-
-        {/* Atmospheric Rim Bloom Behind Lunar Horizon Dome */}
-        <motion.div
-          aria-hidden="true"
-          style={{ opacity: prefersReducedMotion ? 0.9 : rimGlowOpacity }}
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[36svh] z-10"
-        >
-          <div
-            className="w-full h-full"
-            style={{
-              background:
-                'radial-gradient(ellipse 46% 52% at 50% 100%, rgba(139, 92, 246, 0.34) 0%, rgba(165, 180, 252, 0.16) 46%, transparent 78%)',
-            }}
-          />
-        </motion.div>
-
-        {/* Bottom Photorealistic Cratered Lunar Horizon Dome */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-10 flex justify-center overflow-hidden"
-        >
-          <div className="relative w-[142%] sm:w-[116%] lg:w-[102%] max-w-[1920px] aspect-[1272/575] shrink-0 vsd-lunar-dome-mask">
-            <Image
-              src="/assets/aistudio/image_7b735b0d.png"
-              alt=""
-              fill
-              sizes="(max-width: 640px) 145vw, (max-width: 1024px) 118vw, 102vw"
-              referrerPolicy="no-referrer"
-              className="object-cover object-bottom"
-            />
-          </div>
+          </motion.h2>
         </div>
       </div>
     </section>
