@@ -8,7 +8,7 @@ import SpecularButton from '@/components/SpecularButton';
 
 const NAV_LINKS = [
   { label: 'Work', href: '#philosophy' },
-  { label: 'Services', href: '#services' },
+  { label: 'Services' },
   { label: 'About', href: '#philosophy' },
   { label: 'Research', href: '#philosophy' },
 ];
@@ -44,9 +44,9 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 font-hero text-white ${scrolled
-          ? 'bg-black/90 backdrop-blur-xl border-b border-neutral-800 py-2.5 sm:py-3'
-          : 'bg-black/60 backdrop-blur-md py-2.5 sm:py-[11px]'
+        className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 font-sans text-white ${scrolled
+          ? 'bg-black/75 backdrop-blur-xl border-b border-white/10 py-2'
+          : 'bg-transparent py-2.5'
           }`}
       >
         <div className="relative w-full max-w-[1920px] mx-auto px-5 sm:px-7 lg:px-8 flex items-center justify-between gap-6">
@@ -54,21 +54,21 @@ export default function Navbar() {
           <a
             href="#top"
             aria-label="VSD — Vector Space Dynamics"
-            className="inline-flex items-center gap-2.5 shrink-0 group py-1"
+            className="inline-flex items-center gap-2 shrink-0 group py-0.5"
           >
             <Image
               src="/vsd-logo.webp?v=2"
               alt="Vector Space Dynamics"
-              width={32}
-              height={32}
+              width={24}
+              height={24}
               unoptimized
-              className="size-7 sm:size-8 object-contain shrink-0"
+              className="size-5 sm:size-6 object-contain shrink-0"
             />
-            <span className="text-[17px] sm:text-[18px] font-semibold tracking-[-0.025em] leading-none whitespace-nowrap">
+            <span className="text-[15px] sm:text-[16px] font-semibold tracking-[-0.025em] leading-none whitespace-nowrap">
               VSD
             </span>
-            <span aria-hidden="true" className="h-5 w-px bg-white/40 shrink-0" />
-            <span className="flex flex-col text-[7px] sm:text-[7.5px] font-medium tracking-[0.22em] leading-[1.2] uppercase text-white/90 whitespace-nowrap">
+            <span aria-hidden="true" className="h-4 w-px bg-white/35 shrink-0" />
+            <span className="flex flex-col text-[6px] sm:text-[6.5px] font-medium tracking-[0.22em] leading-[1.2] uppercase text-white/85 whitespace-nowrap">
               <span>VECTOR</span>
               <span>SPACE</span>
               <span>DYNAMICS</span>
@@ -89,7 +89,7 @@ export default function Navbar() {
                   onMouseEnter={() => setDrawerOpen(true)}
                   aria-expanded={drawerOpen}
                   aria-controls="vsd-navigation-drawer"
-                  className="py-1 text-sm leading-5 font-normal tracking-normal text-white/80 hover:text-white transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  className="py-1 text-xs leading-none font-normal tracking-[0.01em] text-white/75 hover:text-white transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   {link.label}
                 </button>
@@ -98,7 +98,7 @@ export default function Navbar() {
                   key={link.label}
                   href={link.href}
                   onMouseEnter={() => setDrawerOpen(false)}
-                  className="py-1 text-sm leading-5 font-normal tracking-normal text-white/80 hover:text-white transition-colors whitespace-nowrap shrink-0"
+                  className="py-1 text-xs leading-none font-normal tracking-[0.01em] text-white/75 hover:text-white transition-colors whitespace-nowrap shrink-0"
                 >
                   {link.label}
                 </a>
@@ -127,17 +127,10 @@ export default function Navbar() {
               onClick={() => {
                 window.location.href = 'mailto:hello@vectorspacedynamics.com';
               }}
-              className="hidden sm:inline-flex h-[42px] min-w-32 px-5 text-sm leading-5 font-normal tracking-normal whitespace-nowrap shrink-0"
+              className="hidden sm:inline-flex !h-8 !px-4 !py-0 !text-xs leading-none font-normal tracking-normal whitespace-nowrap shrink-0"
             >
               Contact us
             </SpecularButton>
-
-            <a
-              href="#philosophy"
-              className="inline-flex items-center justify-center h-10 sm:h-[42px] sm:min-w-[115px] px-3.5 rounded-full bg-white hover:bg-neutral-200 text-neutral-950 text-[13px] sm:text-sm leading-5 font-medium tracking-normal transition-colors duration-150 whitespace-nowrap shrink-0"
-            >
-              Explore Work
-            </a>
 
             {/* Menu button for layouts without inline navigation */}
             <button
@@ -220,16 +213,7 @@ export default function Navbar() {
                   </div>
 
                   <div className="sm:col-span-6">
-                    <div className="mb-3.5 flex items-center justify-between gap-3">
-                      <p className="text-xs font-medium text-neutral-400">Services</p>
-                      <a
-                        href={NAV_LINKS.find((link) => link.label === 'Services')?.href}
-                        onClick={() => setDrawerOpen(false)}
-                        className="text-xs font-medium text-white/80 hover:text-white"
-                      >
-                        View all services
-                      </a>
-                    </div>
+                    <p className="mb-3.5 text-xs font-medium text-neutral-400">Services</p>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
                       <li>
                         <p className="text-sm font-medium text-white">AI Solutions</p>

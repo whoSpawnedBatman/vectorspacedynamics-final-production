@@ -84,24 +84,24 @@ export default function HeroSection() {
       <div className="relative z-10 w-full max-w-[1240px] mx-auto px-5 sm:px-8 py-16 flex flex-col items-center text-center font-hero">
         <div className="flex flex-col items-center w-full">
           {/* Primary Single-Line Display Headline */}
-          <h1 className="font-hero font-medium text-[clamp(2rem,3.3vw,3.375rem)] leading-[1.06] tracking-[-0.032em] text-balance mb-3">
+          <h1 className="font-hero font-medium text-[clamp(1.85rem,3vw,2.9rem)] leading-[1.08] tracking-[-0.032em] text-balance mb-3">
             Make ambitious ideas work.
           </h1>
 
-          <p className="font-hero font-medium text-[0.9375rem] sm:text-base leading-[1.4] tracking-[-0.012em] opacity-90 max-w-[680px] text-balance mb-6 sm:mb-7 lg:mb-10">
+          <p className="font-hero font-normal text-[0.875rem] sm:text-[0.95rem] leading-[1.45] tracking-[-0.01em] text-white/75 max-w-[600px] text-balance mb-7 lg:mb-9">
             We build AI and software that solve complex problems, simplify operations, and scale with your business.
           </p>
 
           <a
             href="#philosophy"
-            className="inline-flex items-center justify-center h-11 sm:h-[42px] px-6 sm:px-7 rounded-full text-[13.5px] sm:text-[14px] font-normal tracking-[-0.01em] transition-colors duration-200 whitespace-nowrap shrink-0 bg-white hover:bg-neutral-200 text-neutral-950"
+            className="inline-flex items-center justify-center h-10 px-6 rounded-full text-[13px] font-normal tracking-[-0.01em] transition-colors duration-200 whitespace-nowrap shrink-0 bg-white hover:bg-neutral-200 text-neutral-950"
           >
             Explore Our Work
           </a>
 
           {/* Trusted By Top Teams + Original VSD Partner Logos */}
-          <div className="w-full mt-10 sm:mt-12 lg:mt-16 flex flex-col items-center">
-            <p className="font-hero text-[13px] sm:text-[13.5px] font-medium tracking-[-0.005em] opacity-80 mb-5 sm:mb-6 lg:mb-9">
+          <div className="w-full mt-12 sm:mt-14 lg:mt-16 flex flex-col items-center">
+            <p className="font-hero text-xs font-medium tracking-[-0.005em] text-white/55 mb-5 sm:mb-6 lg:mb-8">
               Trusted by top teams
             </p>
             <HeroBrandMarquee />
