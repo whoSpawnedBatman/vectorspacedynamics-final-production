@@ -14,6 +14,23 @@
   --color-horizon-blue: #7CA5D0;
 }
 
+@layer components {
+  .landing-container {
+    width: 100%;
+    max-width: 1240px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 2rem);
+  }
+
+  .landing-heading {
+    font-family: var(--font-hero);
+    font-size: clamp(1.85rem, 3vw, 2.9rem);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.032em;
+  }
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -47,6 +64,18 @@
   }
   to {
     transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes bento-marquee {
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes bento-marquee-vertical {
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
   }
 }
 

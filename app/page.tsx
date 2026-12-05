@@ -1,7 +1,9 @@
-import Navbar from '@/components/Navbar';
+﻿import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import PhilosophySection from '@/components/PhilosophySection';
 import BentoDemo from '@/components/bento/bento-demo';
+
+import SelectedWork from '@/components/SelectedWork';
 
 export default function HomePage() {
   return (
@@ -11,7 +13,9 @@ export default function HomePage() {
         <HeroSection />
         <PhilosophySection />
         <BentoDemo />
+        <SelectedWork />
       </main>
     </div>
   );
 }
+

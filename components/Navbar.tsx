@@ -1,13 +1,13 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Image from 'next/image';
+import BrandLockup from './BrandLockup';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import SpecularButton from '@/components/SpecularButton';
 
 const NAV_LINKS = [
-  { label: 'Work', href: '#philosophy' },
+  { label: 'Work', href: '#work' },
   { label: 'Services' },
   { label: 'About', href: '#philosophy' },
   { label: 'Research', href: '#philosophy' },
@@ -50,30 +50,7 @@ export default function Navbar() {
           }`}
       >
         <div className="relative w-full max-w-[1920px] mx-auto px-5 sm:px-7 lg:px-8 flex items-center justify-between gap-6">
-          {/* Left Zone: Original VSD Sparkle Mark + Single-Line Wordmark */}
-          <a
-            href="#top"
-            aria-label="VSD — Vector Space Dynamics"
-            className="inline-flex items-center gap-2 shrink-0 group py-0.5"
-          >
-            <Image
-              src="/vsd-logo.webp?v=2"
-              alt="Vector Space Dynamics"
-              width={24}
-              height={24}
-              unoptimized
-              className="size-5 sm:size-6 object-contain shrink-0"
-            />
-            <span className="text-[15px] sm:text-[16px] font-semibold tracking-[-0.025em] leading-none whitespace-nowrap">
-              VSD
-            </span>
-            <span aria-hidden="true" className="h-4 w-px bg-white/35 shrink-0" />
-            <span className="flex flex-col text-[6px] sm:text-[6.5px] font-medium tracking-[0.22em] leading-[1.2] uppercase text-white/85 whitespace-nowrap">
-              <span>VECTOR</span>
-              <span>SPACE</span>
-              <span>DYNAMICS</span>
-            </span>
-          </a>
+          <BrandLockup />
 
           {/* Center Zone: Dead-Centered Quiet Single-Line Navigation Links (Reference Spacing & Type) */}
           <nav

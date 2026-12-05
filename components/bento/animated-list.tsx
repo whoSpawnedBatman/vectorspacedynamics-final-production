@@ -3,14 +3,16 @@
 import React, {
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ComponentPropsWithoutRef,
 } from "react"
-import { AnimatePresence, motion, type MotionProps } from "motion/react"
+import { motion, useInView, useReducedMotion, type MotionProps } from "motion/react"
 
 import { cn } from "@/lib/utils"
 
 export function AnimatedListItem({ children }: { children: React.ReactNode }) {
+  const prefersReducedMotion = useReducedMotion()
   const animations: MotionProps = {
     initial: { scale: 0, opacity: 0 },
     animate: { scale: 1, opacity: 1, originY: 0 },
@@ -19,7 +21,7 @@ export function AnimatedListItem({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <motion.div {...animations} layout className="mx-auto w-full">
+    <motion.div {...(prefersReducedMotion ? {} : animations)} layout={!prefersReducedMotion} className="mx-auto w-full">
       {children}
     </motion.div>
   )
@@ -32,6 +34,9 @@ export interface AnimatedListProps extends ComponentPropsWithoutRef<"div"> {
 
 export const AnimatedList = React.memo(
   ({ children, className, delay = 1000, ...props }: AnimatedListProps) => {
+    const listRef = useRef<HTMLDivElement>(null)
+    const isInView = useInView(listRef, { once: true })
+    const prefersReducedMotion = useReducedMotion()
     const [index, setIndex] = useState(0)
     const childrenArray = useMemo(
       () => React.Children.toArray(children),
@@ -39,38 +44,26 @@ export const AnimatedList = React.memo(
     )
 
     useEffect(() => {
-      let timeout: ReturnType<typeof setTimeout> | null = null
-
-      if (index < childrenArray.length - 1) {
-        timeout = setTimeout(() => {
-          setIndex((prevIndex) => (prevIndex + 1) % childrenArray.length)
-        }, delay)
-      }
-
-      return () => {
-        if (timeout !== null) {
-          clearTimeout(timeout)
-        }
-      }
-    }, [index, delay, childrenArray.length])
+      if (!isInView || prefersReducedMotion || index >= childrenArray.length - 1) return
+      const timeout = setTimeout(() => setIndex(index + 1), delay)
+      return () => clearTimeout(timeout)
+    }, [isInView, prefersReducedMotion, index, delay, childrenArray.length])
 
     const itemsToShow = useMemo(() => {
-      const result = childrenArray.slice(0, index + 1).reverse()
-      return result
-    }, [index, childrenArray])
+      return childrenArray.slice(0, prefersReducedMotion ? undefined : index + 1).reverse()
+    }, [index, prefersReducedMotion, childrenArray])
 
     return (
       <div
-        className={cn(`flex flex-col items-center gap-4`, className)}
+        className={cn("flex flex-col items-center gap-4", className)}
         {...props}
+        ref={listRef}
       >
-        <AnimatePresence>
-          {itemsToShow.map((item) => (
-            <AnimatedListItem key={(item as React.ReactElement).key}>
-              {item}
-            </AnimatedListItem>
-          ))}
-        </AnimatePresence>
+        {itemsToShow.map((item) => (
+          <AnimatedListItem key={(item as React.ReactElement).key}>
+            {item}
+          </AnimatedListItem>
+        ))}
       </div>
     )
   }

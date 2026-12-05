@@ -190,7 +190,7 @@ const SpecularButton = ({
   onClick,
   className = '',
   type = 'button',
-  style,
+  style = undefined,
   ...rest
 }) => {
   const buttonRef = useRef(null);

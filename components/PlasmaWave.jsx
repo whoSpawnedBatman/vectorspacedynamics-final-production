@@ -268,7 +268,7 @@ export default function PlasmaWave({
   opacity = 1,
   lightMode = false,
   paused = false,
-  dpr,
+  dpr = undefined,
   className = '',
   ...rest
 }) {

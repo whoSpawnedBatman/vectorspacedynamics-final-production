@@ -1,41 +1,77 @@
-import { BellIcon, CalendarIcon, FileTextIcon, Share2Icon } from "lucide-react"
+import { BrainCircuitIcon, MonitorSmartphoneIcon, PanelsTopLeftIcon, Share2Icon } from "lucide-react"
 
 import { cn } from "@/lib/utils"
-import { Calendar } from "./calendar"
+import WebsitePreview from "./website-preview"
 import AnimatedBeamMultipleOutputDemo from "./animated-beam-multiple-outputs"
 import AnimatedListDemo from "./animated-list-demo"
 import { BentoCard, BentoGrid } from "./bento-grid"
 import { Marquee } from "./marquee"
 import styles from "./bento-demo.module.css"
 
-const files = [
+const businessPreviews = [
   {
-    name: "bitcoin.pdf",
-    body: "Bitcoin is a cryptocurrency invented in 2008 by an unknown person or group of people using the name Satoshi Nakamoto.",
+    name: "Operations",
+    screen: (
+      <>
+        <p>Jobs this week</p>
+        <strong className="text-lg font-medium text-white">24</strong>
+        <div className="flex h-8 items-end gap-1 border-b border-white/10">
+          {[3, 5, 4, 7, 5].map((jobs, day) => (
+            <span key={day} className="flex-1 rounded-t-sm bg-horizon-blue/65" style={{ height: 4 * jobs }} />
+          ))}
+        </div>
+      </>
+    ),
   },
   {
-    name: "finances.xlsx",
-    body: "A spreadsheet or worksheet is a file made of rows and columns that help sort data, arrange data easily, and calculate numerical data.",
+    name: "Orders",
+    screen: (
+      <dl className="divide-y divide-white/10">
+        <div className="flex items-center justify-between py-2">
+          <dt>#104</dt><dd className="rounded bg-horizon-amber/15 px-1 text-horizon-amber">Packing</dd>
+        </div>
+        <div className="flex items-center justify-between py-2">
+          <dt>#103</dt><dd className="rounded bg-horizon-blue/15 px-1 text-horizon-blue">Sent</dd>
+        </div>
+      </dl>
+    ),
   },
   {
-    name: "logo.svg",
-    body: "Scalable Vector Graphics is an Extensible Markup Language-based vector image format for two-dimensional graphics with support for interactivity and animation.",
+    name: "Quote builder",
+    screen: (
+      <>
+        <p>Hours</p>
+        <div className="mt-1 flex justify-between rounded border border-white/10 px-2 py-1">
+          <span>&minus;</span><span className="text-white">3</span><span>+</span>
+        </div>
+        <p className="mt-2 flex justify-between"><span>Total</span><strong className="text-horizon-amber">$150</strong></p>
+      </>
+    ),
   },
   {
-    name: "keys.gpg",
-    body: "GPG keys are used to encrypt and decrypt email, files, directories, and whole disk partitions and to authenticate messages.",
-  },
-  {
-    name: "seed.txt",
-    body: "A seed phrase, seed recovery phrase or backup seed phrase is a list of words which store all the information needed to recover Bitcoin funds on-chain.",
+    name: "Workflow",
+    screen: (
+      <ol className="space-y-1.5">
+        {["Draft quote", "Get approval", "Book visit"].map((step, index) => (
+          <li key={step} className="flex items-center gap-2">
+            <span className={cn("size-2 rounded-full border", [
+              "border-horizon-blue bg-horizon-blue",
+              "border-horizon-amber",
+              "border-white/30",
+            ][index])} />
+            {step}
+          </li>
+        ))}
+      </ol>
+    ),
   },
 ]
 
 const features = [
   {
-    Icon: FileTextIcon,
-    name: "Save your files",
-    description: "We automatically save your files as you type.",
+    Icon: PanelsTopLeftIcon,
+    name: "Engineering",
+    description: "Custom software built around the way your business works.",
     href: "#",
     cta: "Learn more",
     className: "col-span-3 lg:col-span-1",
@@ -45,31 +81,25 @@ const features = [
         aria-hidden="true"
         className="absolute inset-x-0 top-10 [mask-image:linear-gradient(to_top,transparent_28%,#000_92%)] [--duration:20s]"
       >
-        {files.map((f) => (
+        {businessPreviews.map(({ name, screen }) => (
           <figure
-            key={f.name}
+            key={name}
             className={cn(
-              "relative w-32 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-white/5 p-4 hover:bg-white/10",
+              "relative w-32 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-neutral-900 p-4 hover:bg-neutral-800",
               "transform-gpu blur-[1px] transition-all duration-300 ease-out hover:blur-none motion-reduce:transition-none"
             )}
           >
-            <div className="flex flex-row items-center gap-2">
-              <div className="flex flex-col">
-                <figcaption className="text-sm font-medium text-white">
-                  {f.name}
-                </figcaption>
-              </div>
-            </div>
-            <blockquote className="mt-2 text-xs text-neutral-300">{f.body}</blockquote>
+            <figcaption className="text-sm font-medium text-white">{name}</figcaption>
+            <div className="mt-2 text-xs text-neutral-300">{screen}</div>
           </figure>
         ))}
       </Marquee>
     ),
   },
   {
-    Icon: BellIcon,
-    name: "Notifications",
-    description: "Get notified when something happens.",
+    Icon: BrainCircuitIcon,
+    name: "Intelligence",
+    description: "AI that simplifies work and makes everyday decisions smarter.",
     href: "#",
     cta: "Learn more",
     className: "col-span-3 lg:col-span-2",
@@ -79,8 +109,8 @@ const features = [
   },
   {
     Icon: Share2Icon,
-    name: "Integrations",
-    description: "Supports 100+ integrations and counting.",
+    name: "Platforms",
+    description: "Connect your people, processes and business in one place.",
     href: "#",
     cta: "Learn more",
     className: "col-span-3 lg:col-span-2",
@@ -89,26 +119,37 @@ const features = [
     ),
   },
   {
-    Icon: CalendarIcon,
-    name: "Calendar",
-    description: "Use the calendar to filter your files by date.",
+    Icon: MonitorSmartphoneIcon,
+    name: "Experiences",
+    description: "Beautiful digital experiences that connect people with your brand.",
     className: "col-span-3 lg:col-span-1",
     href: "#",
     cta: "Learn more",
     background: (
-      <Calendar className={cn(styles.preview, "right-2 origin-top-right scale-75 motion-safe:group-hover:scale-90")} />
+      <WebsitePreview className={cn(styles.preview, "inset-x-0 origin-top scale-75 motion-safe:group-hover:scale-90")} />
     ),
   },
 ]
 
 export default function BentoDemo() {
   return (
-    <section id="bento-demo" aria-label="Feature demos" className="scroll-mt-20 bg-black px-5 py-16 sm:px-8 sm:py-24">
-      <BentoGrid className="mx-auto max-w-6xl">
-        {features.map((feature) => (
-          <BentoCard key={feature.name} {...feature} />
-        ))}
-      </BentoGrid>
+    <section id="bento-demo" aria-labelledby="bento-heading" className="scroll-mt-20 py-[clamp(4rem,7vw,7rem)]">
+      <div className="landing-container grid items-start gap-10 xl:grid-cols-[minmax(0,3fr)_minmax(0,7fr)] xl:gap-14">
+        <div>
+          <h2 id="bento-heading" className="landing-heading">
+            How can <span className="xl:block">we help?</span>
+          </h2>
+          <p className="mt-4 max-w-[36ch] font-hero text-[0.95rem] leading-relaxed text-pretty text-white/70">
+            From AI workflows to custom software, we build around the way your team works.
+          </p>
+        </div>
+
+        <BentoGrid>
+          {features.map((feature) => (
+            <BentoCard key={feature.name} {...feature} />
+          ))}
+        </BentoGrid>
+      </div>
     </section>
   )
 }

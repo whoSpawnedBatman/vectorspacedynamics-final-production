@@ -1,0 +1,431 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "VSD — Vector Space Dynamics" [ref=e5] [cursor=pointer]:
+        - /url: "#top"
+        - img "Vector Space Dynamics" [ref=e6]
+        - generic [ref=e7]: VSD
+        - generic [ref=e9]:
+          - generic [ref=e10]: VECTOR
+          - generic [ref=e11]: SPACE
+          - generic [ref=e12]: DYNAMICS
+      - navigation "Primary navigation" [ref=e13]:
+        - link "Work" [ref=e14] [cursor=pointer]:
+          - /url: "#work"
+        - button "Services" [ref=e15] [cursor=pointer]
+        - link "About" [ref=e16] [cursor=pointer]:
+          - /url: "#philosophy"
+        - link "Research" [ref=e17] [cursor=pointer]:
+          - /url: "#philosophy"
+      - button "Contact us" [ref=e19] [cursor=pointer]
+  - main [ref=e21]:
+    - region "Vector Space Dynamics introduction" [ref=e22]:
+      - generic [ref=e24]:
+        - heading "Make ambitious ideas work." [level=1] [ref=e25]
+        - paragraph [ref=e26]: We build AI and software that solve complex problems, simplify operations, and scale with your business.
+        - link "Explore Our Work" [ref=e27] [cursor=pointer]:
+          - /url: "#philosophy"
+        - generic [ref=e28]:
+          - paragraph [ref=e29]: Trusted by top teams
+          - generic "Partner organizations and clients" [ref=e30]:
+            - generic [ref=e31]:
+              - list [ref=e32]:
+                - listitem "Northstar Flight Operations" [ref=e33]:
+                  - generic [ref=e34]:
+                    - generic [ref=e35]: NORTHSTAR
+                    - generic [ref=e36]: FLIGHT OPS
+                - listitem "Meridian Industrial" [ref=e37]:
+                  - generic [ref=e38]: Meridian
+                - listitem "Orbital Sensing Consortium" [ref=e39]:
+                  - generic [ref=e40]:
+                    - generic [aria-hidden] [ref=e41]: OS
+                    - generic [ref=e42]:
+                      - generic [ref=e43]: ORBITAL
+                      - generic [ref=e44]: SENSING
+                - listitem "Helios Labs" [ref=e45]:
+                  - generic [ref=e46]:
+                    - generic [ref=e47]: HELIOS
+                    - generic [ref=e48]: LABS
+                - listitem "Kestrel Dynamics" [ref=e49]:
+                  - generic [ref=e50]:
+                    - generic [ref=e51]: KESTREL
+                    - generic [ref=e52]: DYNAMICS
+                - listitem "Aether Systems" [ref=e53]:
+                  - generic [ref=e54]: AETHER
+              - list [aria-hidden] [ref=e55]:
+                - listitem [ref=e56]:
+                  - generic [ref=e57]:
+                    - generic [ref=e58]: NORTHSTAR
+                    - generic [ref=e59]: FLIGHT OPS
+                - listitem [ref=e60]:
+                  - generic [ref=e61]: Meridian
+                - listitem [ref=e62]:
+                  - generic [ref=e63]:
+                    - generic [aria-hidden] [ref=e64]: OS
+                    - generic [ref=e65]:
+                      - generic [ref=e66]: ORBITAL
+                      - generic [ref=e67]: SENSING
+                - listitem [ref=e68]:
+                  - generic [ref=e69]:
+                    - generic [ref=e70]: HELIOS
+                    - generic [ref=e71]: LABS
+                - listitem [ref=e72]:
+                  - generic [ref=e73]:
+                    - generic [ref=e74]: KESTREL
+                    - generic [ref=e75]: DYNAMICS
+                - listitem [ref=e76]:
+                  - generic [ref=e77]: AETHER
+    - region "We build practical technology and AI solutions for complex problems and keep exploring what comes next." [ref=e78]:
+      - heading "We build practical technology and AI solutions for complex problems and keep exploring what comes next." [level=2] [ref=e81]:
+        - generic [ref=e82]:
+          - generic [ref=e84]:
+            - generic [ref=e85]: W
+            - generic [ref=e86]: e
+          - generic [ref=e88]:
+            - generic [ref=e89]: b
+            - generic [ref=e90]: u
+            - generic [ref=e91]: i
+            - generic [ref=e92]: l
+            - generic [ref=e93]: d
+          - generic [ref=e95]:
+            - generic [ref=e96]: p
+            - generic [ref=e97]: r
+            - generic [ref=e98]: a
+            - generic [ref=e99]: c
+            - generic [ref=e100]: t
+            - generic [ref=e101]: i
+            - generic [ref=e102]: c
+            - generic [ref=e103]: a
+            - generic [ref=e104]: l
+          - generic [ref=e106]:
+            - generic [ref=e107]: t
+            - generic [ref=e108]: e
+            - generic [ref=e109]: c
+            - generic [ref=e110]: h
+            - generic [ref=e111]: "n"
+            - generic [ref=e112]: o
+            - generic [ref=e113]: l
+            - generic [ref=e114]: o
+            - generic [ref=e115]: g
+            - generic [ref=e116]: "y"
+          - generic [ref=e118]:
+            - generic [ref=e119]: a
+            - generic [ref=e120]: "n"
+            - generic [ref=e121]: d
+        - generic [ref=e122]:
+          - generic [ref=e124]:
+            - generic [ref=e125]: A
+            - generic [ref=e126]: I
+          - generic [ref=e128]:
+            - generic [ref=e129]: s
+            - generic [ref=e130]: o
+            - generic [ref=e131]: l
+            - generic [ref=e132]: u
+            - generic [ref=e133]: t
+            - generic [ref=e134]: i
+            - generic [ref=e135]: o
+            - generic [ref=e136]: "n"
+            - generic [ref=e137]: s
+          - generic [ref=e139]:
+            - generic [ref=e140]: f
+            - generic [ref=e141]: o
+            - generic [ref=e142]: r
+          - generic [ref=e144]:
+            - generic [ref=e145]: c
+            - generic [ref=e146]: o
+            - generic [ref=e147]: m
+            - generic [ref=e148]: p
+            - generic [ref=e149]: l
+            - generic [ref=e150]: e
+            - generic [ref=e151]: x
+          - generic [ref=e153]:
+            - generic [ref=e154]: p
+            - generic [ref=e155]: r
+            - generic [ref=e156]: o
+            - generic [ref=e157]: b
+            - generic [ref=e158]: l
+            - generic [ref=e159]: e
+            - generic [ref=e160]: m
+            - generic [ref=e161]: s
+        - generic [ref=e162]:
+          - generic [ref=e164]:
+            - generic [ref=e165]: a
+            - generic [ref=e166]: "n"
+            - generic [ref=e167]: d
+          - generic [ref=e169]:
+            - generic [ref=e170]: k
+            - generic [ref=e171]: e
+            - generic [ref=e172]: e
+            - generic [ref=e173]: p
+          - generic [ref=e175]:
+            - generic [ref=e176]: e
+            - generic [ref=e177]: x
+            - generic [ref=e178]: p
+            - generic [ref=e179]: l
+            - generic [ref=e180]: o
+            - generic [ref=e181]: r
+            - generic [ref=e182]: i
+            - generic [ref=e183]: "n"
+            - generic [ref=e184]: g
+          - generic [ref=e186]:
+            - generic [ref=e187]: w
+            - generic [ref=e188]: h
+            - generic [ref=e189]: a
+            - generic [ref=e190]: t
+          - generic [ref=e192]:
+            - generic [ref=e193]: c
+            - generic [ref=e194]: o
+            - generic [ref=e195]: m
+            - generic [ref=e196]: e
+            - generic [ref=e197]: s
+          - generic [ref=e199]:
+            - generic [ref=e200]: "n"
+            - generic [ref=e201]: e
+            - generic [ref=e202]: x
+            - generic [ref=e203]: t
+            - generic [ref=e204]: .
+    - region "How can we help?" [ref=e205]:
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - heading "How can we help?" [level=2] [ref=e208]:
+            - text: How can
+            - generic [ref=e209]: we help?
+          - paragraph [ref=e210]: From AI workflows to custom software, we build around the way your team works.
+        - generic [ref=e211]:
+          - article [ref=e212]:
+            - generic [aria-hidden] [ref=e213]:
+              - generic [ref=e214]:
+                - figure [ref=e215]:
+                  - generic [ref=e216]: bitcoin.pdf
+                  - blockquote [ref=e219]: Bitcoin is a cryptocurrency invented in 2008 by an unknown person or group of people using the name Satoshi Nakamoto.
+                - figure [ref=e220]:
+                  - generic [ref=e221]: finances.xlsx
+                  - blockquote [ref=e224]: A spreadsheet or worksheet is a file made of rows and columns that help sort data, arrange data easily, and calculate numerical data.
+                - figure [ref=e225]:
+                  - generic [ref=e226]: logo.svg
+                  - blockquote [ref=e229]: Scalable Vector Graphics is an Extensible Markup Language-based vector image format for two-dimensional graphics with support for interactivity and animation.
+                - figure [ref=e230]:
+                  - generic [ref=e231]: keys.gpg
+                  - blockquote [ref=e234]: GPG keys are used to encrypt and decrypt email, files, directories, and whole disk partitions and to authenticate messages.
+                - figure [ref=e235]:
+                  - generic [ref=e236]: seed.txt
+                  - blockquote [ref=e239]: A seed phrase, seed recovery phrase or backup seed phrase is a list of words which store all the information needed to recover Bitcoin funds on-chain.
+              - generic [ref=e240]:
+                - figure [ref=e241]:
+                  - generic [ref=e242]: bitcoin.pdf
+                  - blockquote [ref=e245]: Bitcoin is a cryptocurrency invented in 2008 by an unknown person or group of people using the name Satoshi Nakamoto.
+                - figure [ref=e246]:
+                  - generic [ref=e247]: finances.xlsx
+                  - blockquote [ref=e250]: A spreadsheet or worksheet is a file made of rows and columns that help sort data, arrange data easily, and calculate numerical data.
+                - figure [ref=e251]:
+                  - generic [ref=e252]: logo.svg
+                  - blockquote [ref=e255]: Scalable Vector Graphics is an Extensible Markup Language-based vector image format for two-dimensional graphics with support for interactivity and animation.
+                - figure [ref=e256]:
+                  - generic [ref=e257]: keys.gpg
+                  - blockquote [ref=e260]: GPG keys are used to encrypt and decrypt email, files, directories, and whole disk partitions and to authenticate messages.
+                - figure [ref=e261]:
+                  - generic [ref=e262]: seed.txt
+                  - blockquote [ref=e265]: A seed phrase, seed recovery phrase or backup seed phrase is a list of words which store all the information needed to recover Bitcoin funds on-chain.
+              - generic [ref=e266]:
+                - figure [ref=e267]:
+                  - generic [ref=e268]: bitcoin.pdf
+                  - blockquote [ref=e271]: Bitcoin is a cryptocurrency invented in 2008 by an unknown person or group of people using the name Satoshi Nakamoto.
+                - figure [ref=e272]:
+                  - generic [ref=e273]: finances.xlsx
+                  - blockquote [ref=e276]: A spreadsheet or worksheet is a file made of rows and columns that help sort data, arrange data easily, and calculate numerical data.
+                - figure [ref=e277]:
+                  - generic [ref=e278]: logo.svg
+                  - blockquote [ref=e281]: Scalable Vector Graphics is an Extensible Markup Language-based vector image format for two-dimensional graphics with support for interactivity and animation.
+                - figure [ref=e282]:
+                  - generic [ref=e283]: keys.gpg
+                  - blockquote [ref=e286]: GPG keys are used to encrypt and decrypt email, files, directories, and whole disk partitions and to authenticate messages.
+                - figure [ref=e287]:
+                  - generic [ref=e288]: seed.txt
+                  - blockquote [ref=e291]: A seed phrase, seed recovery phrase or backup seed phrase is a list of words which store all the information needed to recover Bitcoin funds on-chain.
+              - generic [ref=e292]:
+                - figure [ref=e293]:
+                  - generic [ref=e294]: bitcoin.pdf
+                  - blockquote [ref=e297]: Bitcoin is a cryptocurrency invented in 2008 by an unknown person or group of people using the name Satoshi Nakamoto.
+                - figure [ref=e298]:
+                  - generic [ref=e299]: finances.xlsx
+                  - blockquote [ref=e302]: A spreadsheet or worksheet is a file made of rows and columns that help sort data, arrange data easily, and calculate numerical data.
+                - figure [ref=e303]:
+                  - generic [ref=e304]: logo.svg
+                  - blockquote [ref=e307]: Scalable Vector Graphics is an Extensible Markup Language-based vector image format for two-dimensional graphics with support for interactivity and animation.
+                - figure [ref=e308]:
+                  - generic [ref=e309]: keys.gpg
+                  - blockquote [ref=e312]: GPG keys are used to encrypt and decrypt email, files, directories, and whole disk partitions and to authenticate messages.
+                - figure [ref=e313]:
+                  - generic [ref=e314]: seed.txt
+                  - blockquote [ref=e317]: A seed phrase, seed recovery phrase or backup seed phrase is a list of words which store all the information needed to recover Bitcoin funds on-chain.
+            - generic:
+              - generic:
+                - heading "Save your files" [level=3]
+                - paragraph: We automatically save your files as you type.
+              - link "Learn more" [ref=e318] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=e321]:
+            - generic:
+              - generic:
+                - heading "Notifications" [level=3]
+                - paragraph: Get notified when something happens.
+              - link "Learn more" [ref=e324] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=e327]:
+            - generic:
+              - generic:
+                - heading "Integrations" [level=3]
+                - paragraph: Supports 100+ integrations and counting.
+              - link "Learn more" [ref=e390] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=e393]:
+            - generic [ref=e395]:
+              - navigation "Navigation bar" [ref=e396]:
+                - button "Go to the Previous Month" [ref=e397] [cursor=pointer]
+                - button "Go to the Next Month" [ref=e400] [cursor=pointer]
+              - generic [ref=e403]:
+                - status [ref=e405]: May 2022
+                - grid "May 2022" [ref=e406]:
+                  - rowgroup [aria-hidden] [ref=e407]:
+                    - row [ref=e408]:
+                      - columnheader [ref=e409]: Su
+                      - columnheader [ref=e410]: Mo
+                      - columnheader [ref=e411]: Tu
+                      - columnheader [ref=e412]: We
+                      - columnheader [ref=e413]: Th
+                      - columnheader [ref=e414]: Fr
+                      - columnheader [ref=e415]: Sa
+                  - rowgroup [ref=e416]:
+                    - row [ref=e417]:
+                      - gridcell [ref=e418]:
+                        - button "Sunday, May 1st, 2022" [ref=e419] [cursor=pointer]: "1"
+                      - gridcell [ref=e420]:
+                        - button "Monday, May 2nd, 2022" [ref=e421] [cursor=pointer]: "2"
+                      - gridcell [ref=e422]:
+                        - button "Tuesday, May 3rd, 2022" [ref=e423] [cursor=pointer]: "3"
+                      - gridcell [ref=e424]:
+                        - button "Wednesday, May 4th, 2022" [ref=e425] [cursor=pointer]: "4"
+                      - gridcell [ref=e426]:
+                        - button "Thursday, May 5th, 2022" [ref=e427] [cursor=pointer]: "5"
+                      - gridcell [ref=e428]:
+                        - button "Friday, May 6th, 2022" [ref=e429] [cursor=pointer]: "6"
+                      - gridcell [ref=e430]:
+                        - button "Saturday, May 7th, 2022" [ref=e431] [cursor=pointer]: "7"
+                    - row [ref=e432]:
+                      - gridcell [ref=e433]:
+                        - button "Sunday, May 8th, 2022" [ref=e434] [cursor=pointer]: "8"
+                      - gridcell [ref=e435]:
+                        - button "Monday, May 9th, 2022" [ref=e436] [cursor=pointer]: "9"
+                      - gridcell [ref=e437]:
+                        - button "Tuesday, May 10th, 2022" [ref=e438] [cursor=pointer]: "10"
+                      - gridcell [selected] [ref=e439]:
+                        - button "Wednesday, May 11th, 2022, selected" [ref=e440] [cursor=pointer]: "11"
+                      - gridcell [ref=e441]:
+                        - button "Thursday, May 12th, 2022" [ref=e442] [cursor=pointer]: "12"
+                      - gridcell [ref=e443]:
+                        - button "Friday, May 13th, 2022" [ref=e444] [cursor=pointer]: "13"
+                      - gridcell [ref=e445]:
+                        - button "Saturday, May 14th, 2022" [ref=e446] [cursor=pointer]: "14"
+                    - row [ref=e447]:
+                      - gridcell [ref=e448]:
+                        - button "Sunday, May 15th, 2022" [ref=e449] [cursor=pointer]: "15"
+                      - gridcell [ref=e450]:
+                        - button "Monday, May 16th, 2022" [ref=e451] [cursor=pointer]: "16"
+                      - gridcell [ref=e452]:
+                        - button "Tuesday, May 17th, 2022" [ref=e453] [cursor=pointer]: "17"
+                      - gridcell [ref=e454]:
+                        - button "Wednesday, May 18th, 2022" [ref=e455] [cursor=pointer]: "18"
+                      - gridcell [ref=e456]:
+                        - button "Thursday, May 19th, 2022" [ref=e457] [cursor=pointer]: "19"
+                      - gridcell [ref=e458]:
+                        - button "Friday, May 20th, 2022" [ref=e459] [cursor=pointer]: "20"
+                      - gridcell [ref=e460]:
+                        - button "Saturday, May 21st, 2022" [ref=e461] [cursor=pointer]: "21"
+                    - row [ref=e462]:
+                      - gridcell [ref=e463]:
+                        - button "Sunday, May 22nd, 2022" [ref=e464] [cursor=pointer]: "22"
+                      - gridcell [ref=e465]:
+                        - button "Monday, May 23rd, 2022" [ref=e466] [cursor=pointer]: "23"
+                      - gridcell [ref=e467]:
+                        - button "Tuesday, May 24th, 2022" [ref=e468] [cursor=pointer]: "24"
+                      - gridcell [ref=e469]:
+                        - button "Wednesday, May 25th, 2022" [ref=e470] [cursor=pointer]: "25"
+                      - gridcell [ref=e471]:
+                        - button "Thursday, May 26th, 2022" [ref=e472] [cursor=pointer]: "26"
+                      - gridcell [ref=e473]:
+                        - button "Friday, May 27th, 2022" [ref=e474] [cursor=pointer]: "27"
+                      - gridcell [ref=e475]:
+                        - button "Saturday, May 28th, 2022" [ref=e476] [cursor=pointer]: "28"
+                    - row [ref=e477]:
+                      - gridcell [ref=e478]:
+                        - button "Sunday, May 29th, 2022" [ref=e479] [cursor=pointer]: "29"
+                      - gridcell [ref=e480]:
+                        - button "Monday, May 30th, 2022" [ref=e481] [cursor=pointer]: "30"
+                      - gridcell [ref=e482]:
+                        - button "Tuesday, May 31st, 2022" [ref=e483] [cursor=pointer]: "31"
+                      - gridcell [ref=e484]:
+                        - button "Wednesday, June 1st, 2022" [ref=e485] [cursor=pointer]: "1"
+                      - gridcell [ref=e486]:
+                        - button "Thursday, June 2nd, 2022" [ref=e487] [cursor=pointer]: "2"
+                      - gridcell [ref=e488]:
+                        - button "Friday, June 3rd, 2022" [ref=e489] [cursor=pointer]: "3"
+                      - gridcell [ref=e490]:
+                        - button "Saturday, June 4th, 2022" [ref=e491] [cursor=pointer]: "4"
+            - generic:
+              - generic:
+                - heading "Calendar" [level=3]
+                - paragraph: Use the calendar to filter your files by date.
+              - link "Learn more" [ref=e492] [cursor=pointer]:
+                - /url: "#"
+    - region "Selected Work." [ref=e495]:
+      - generic [ref=e496]:
+        - generic [ref=e497]:
+          - generic [ref=e498]:
+            - paragraph [ref=e499]: Case studies
+            - heading "Selected Work." [level=2] [ref=e500]: SelectedWork.
+          - paragraph [ref=e501]: A closer look at the products, platforms and experiences we’ve built with our partners.
+        - generic [ref=e502]:
+          - article [ref=e503]:
+            - paragraph [ref=e504]: 01 / Digital presence
+            - heading "Zuriel Groups" [level=3] [ref=e505]
+            - paragraph [ref=e506]: A digital presence for a growing real-estate group.
+            - button "View case study for Zuriel Groups" [ref=e507] [cursor=pointer]: View Case Study
+          - article [ref=e511]:
+            - paragraph [ref=e512]: 02 / AI system
+            - heading "Real-estate AI Chatbot" [level=3] [ref=e513]
+            - paragraph [ref=e514]: Automated inquiry handling and lead routing with <1s responses.
+            - button "View case study for Real-estate AI Chatbot" [ref=e515] [cursor=pointer]: View Case Study
+          - article [ref=e519]:
+            - paragraph [ref=e520]: 03 / Productivity
+            - heading "Meeting Copilot (MVP)" [level=3] [ref=e521]
+            - paragraph [ref=e522]: Scheduling, transcription, summarization and action items.
+            - button "View case study for Meeting Copilot (MVP)" [ref=e523] [cursor=pointer]: View Case Study
+        - generic [ref=e527]:
+          - paragraph [ref=e528]: Brands we’ve collaborated with
+          - list [ref=e529]:
+            - listitem [ref=e530]: ZurielGroups
+            - listitem [ref=e531]: JalebiStudios
+            - listitem [ref=e532]: ◕ Comfinity
+            - listitem [ref=e533]: TimbuckdoInnovations
+            - listitem [ref=e534]: ✧ ICEAS
+      - generic [ref=e535]:
+        - heading "Let’s build what’s next." [level=2] [ref=e536]: Let’s buildwhat’s next.
+        - paragraph [ref=e537]: Have an idea, a problem or a project in mind? Let’s talk.
+        - link "Start a Conversation" [ref=e538] [cursor=pointer]:
+          - /url: mailto:hello@vectorspacedynamics.com
+      - generic [ref=e541]:
+        - generic [ref=e542]:
+          - link [ref=e543] [cursor=pointer]:
+            - /url: "#top"
+            - text: VSD
+            - generic [ref=e544]: VectorSpaceDynamics
+          - navigation "Footer" [ref=e545]:
+            - link "Work" [ref=e546] [cursor=pointer]:
+              - /url: "#work"
+            - link "Capabilities" [ref=e547] [cursor=pointer]:
+              - /url: "#bento-demo"
+            - link "Research" [ref=e548] [cursor=pointer]:
+              - /url: "#philosophy"
+          - link "Email Vector Space Dynamics" [ref=e549] [cursor=pointer]:
+            - /url: mailto:hello@vectorspacedynamics.com
+        - text: © 2026 Vector Space Dynamics. All rights reserved.

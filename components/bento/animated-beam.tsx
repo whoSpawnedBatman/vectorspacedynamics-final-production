@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useId, useState, type RefObject } from "react"
-import { motion } from "motion/react"
+import { motion, useReducedMotion } from "motion/react"
 
 import { cn } from "@/lib/utils"
 
@@ -49,6 +49,7 @@ export const AnimatedBeam: React.FC<AnimatedBeamProps> = ({
   endYOffset = 0,
 }) => {
   const id = useId()
+  const prefersReducedMotion = useReducedMotion()
   const [pathD, setPathD] = useState("")
   const [svgDimensions, setSvgDimensions] = useState({ width: 0, height: 0 })
 
@@ -74,18 +75,21 @@ export const AnimatedBeam: React.FC<AnimatedBeamProps> = ({
         const rectA = fromRef.current.getBoundingClientRect()
         const rectB = toRef.current.getBoundingClientRect()
 
-        const svgWidth = containerRect.width
-        const svgHeight = containerRect.height
+        const svgWidth = containerRef.current.clientWidth
+        const svgHeight = containerRef.current.clientHeight
+        if (!svgWidth || !svgHeight) return
+        const scaleX = containerRect.width / svgWidth
+        const scaleY = containerRect.height / svgHeight
         setSvgDimensions({ width: svgWidth, height: svgHeight })
 
         const startX =
-          rectA.left - containerRect.left + rectA.width / 2 + startXOffset
+          (rectA.left - containerRect.left + rectA.width / 2) / scaleX + startXOffset
         const startY =
-          rectA.top - containerRect.top + rectA.height / 2 + startYOffset
+          (rectA.top - containerRect.top + rectA.height / 2) / scaleY + startYOffset
         const endX =
-          rectB.left - containerRect.left + rectB.width / 2 + endXOffset
+          (rectB.left - containerRect.left + rectB.width / 2) / scaleX + endXOffset
         const endY =
-          rectB.top - containerRect.top + rectB.height / 2 + endYOffset
+          (rectB.top - containerRect.top + rectB.height / 2) / scaleY + endYOffset
 
         const controlY = startY - curvature
         const d = `M ${startX},${startY} Q ${
@@ -142,14 +146,14 @@ export const AnimatedBeam: React.FC<AnimatedBeamProps> = ({
         strokeOpacity={pathOpacity}
         strokeLinecap="round"
       />
-      <path
+      {!prefersReducedMotion && <path
         d={pathD}
         strokeWidth={pathWidth}
         stroke={`url(#${id})`}
         strokeOpacity="1"
         strokeLinecap="round"
-      />
-      <defs>
+      />}
+      {!prefersReducedMotion && <defs>
         <motion.linearGradient
           className="transform-gpu"
           id={id}
@@ -183,7 +187,7 @@ export const AnimatedBeam: React.FC<AnimatedBeamProps> = ({
             stopOpacity="0"
           ></stop>
         </motion.linearGradient>
-      </defs>
+      </defs>}
     </svg>
   )
 }
