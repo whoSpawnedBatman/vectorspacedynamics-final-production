@@ -172,7 +172,7 @@ export default function PhilosophySection() {
         <motion.div
           aria-hidden="true"
           style={{ scale: waveScale }}
-          className={`pointer-events-none absolute inset-0 z-10 transition-opacity duration-700 motion-reduce:transform-none! motion-reduce:opacity-100! ${waveVisible ? 'opacity-100' : 'opacity-0'
+          className={`pointer-events-none absolute inset-0 z-10 transition-opacity duration-700 motion-reduce:transform-none! motion-reduce:opacity-100! ${waveVisible ? 'opacity-100' : 'opacity-[var(--philosophy-arrival,0)]'
             }`}
         >
           <PlasmaWave
