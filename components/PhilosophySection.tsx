@@ -2,12 +2,10 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  motion,
   useMotionValueEvent,
   useReducedMotion,
   useScroll,
   useSpring,
-  useTransform,
 } from 'motion/react';
 import PlasmaWave from '@/components/PlasmaWave';
 
@@ -98,12 +96,9 @@ export default function PhilosophySection() {
     mass: 0.25,
   });
 
-  const waveScale = useTransform(smoothProgress, [0.88, 1], [1, 1.22]);
-  const statementScale = useTransform(smoothProgress, [0.88, 1], [1, 1.06]);
-
   const paintCharacters = (progress: number, instantFull: boolean) => {
     const startWindow = 0.03;
-    const endWindow = 0.87;
+    const endWindow = 0.78;
     const span = endWindow - startWindow;
     const revealBand = 0.05;
     const shineSigma = 0.026;
@@ -164,14 +159,13 @@ export default function PhilosophySection() {
       ref={sectionRef}
       id="philosophy"
       aria-labelledby="philosophy-heading"
-      className="relative w-full h-[300svh] bg-black"
+      className="relative z-[1] w-full h-[195svh] bg-black"
     >
-      {/* Sticky full-viewport stage: holds while letters shine, then releases cleanly into body scroll */}
+      {/* Sticky full-viewport stage: holds while letters shine, then dissolves cleanly into services */}
       <div className="sticky top-0 h-[100svh] min-h-[600px] w-full overflow-hidden bg-black text-white select-none">
-        {/* Centered PlasmaWave behind text, fades in once philosophy is fully revealed */}
-        <motion.div
+        <div
           aria-hidden="true"
-          style={{ scale: waveScale }}
+          data-philosophy-wave
           className={`pointer-events-none absolute inset-0 z-10 transition-opacity duration-700 motion-reduce:transform-none! motion-reduce:opacity-100! ${waveVisible ? 'opacity-100' : 'opacity-[var(--philosophy-arrival,0)]'
             }`}
         >
@@ -189,59 +183,59 @@ export default function PhilosophySection() {
             opacity={0.45}
             mouseInteraction={true}
           />
-        </motion.div>
+        </div>
         {/* Center Editorial Composition: 3-Line Illuminated Statement */}
         <div className="relative z-20 h-full w-full max-w-[1440px] mx-auto px-5 sm:px-10 flex flex-col items-center justify-center py-16">
           {/* Primary 3-Line Statement with Per-Letter Scroll Shine */}
-          <motion.h2
+          <h2
             id="philosophy-heading"
+            data-philosophy-statement
             aria-label="We build practical technology and AI solutions for complex problems and keep exploring what comes next."
-            style={{ scale: statementScale }}
             className="text-center max-w-[min(94vw,900px)] motion-reduce:transform-none!"
           >
-            {parsed.map((line) => (
-              <span
-                key={line.id}
-                className={
-                  line.isAccentSerif
-                    ? 'block font-serif italic font-normal text-[clamp(1.35rem,min(2.8vw,4.5svh),2.45rem)] leading-[1.22] tracking-[-0.01em] mt-[0.06em] md:whitespace-nowrap'
-                    : 'block font-sans font-light text-[clamp(1.25rem,min(2.6vw,4.2svh),2.25rem)] leading-[1.22] tracking-[-0.025em] md:whitespace-nowrap'
-                }
-              >
-                {line.words.map((word) => (
-                  <span key={`${line.id}-w-${word.wordIndex}`}>
-                    <span className="inline-block whitespace-nowrap">
-                      {word.chars.map((token) => (
-                        <span
-                          key={token.globalIndex}
-                          ref={(node) => {
-                            charRefs.current[token.globalIndex] = node;
-                          }}
-                          style={{
-                            opacity: 0.58,
-                            color: token.isAccent ? '#a3a3a3' : 'inherit',
-                          }}
-                          className="inline-block transition-none will-change-opacity motion-reduce:opacity-100!"
-                        >
-                          {token.char}
-                        </span>
-                      ))}
-                    </span>
-                    {word.trailingSpaceIndex !== null && (
-                      <span
-                        ref={(node) => {
-                          charRefs.current[word.trailingSpaceIndex!] = node;
-                        }}
-                      >
-                        {' '}
+              {parsed.map((line) => (
+                <span
+                  key={line.id}
+                  className={
+                    line.isAccentSerif
+                      ? 'block font-serif italic font-normal text-[clamp(1.35rem,min(2.8vw,4.5svh),2.45rem)] leading-[1.22] tracking-[-0.01em] mt-[0.06em] md:whitespace-nowrap'
+                      : 'block font-sans font-light text-[clamp(1.25rem,min(2.6vw,4.2svh),2.25rem)] leading-[1.22] tracking-[-0.025em] md:whitespace-nowrap'
+                  }
+                >
+                  {line.words.map((word) => (
+                    <span key={`${line.id}-w-${word.wordIndex}`}>
+                      <span className="inline-block whitespace-nowrap">
+                        {word.chars.map((token) => (
+                          <span
+                            key={token.globalIndex}
+                            ref={(node) => {
+                              charRefs.current[token.globalIndex] = node;
+                            }}
+                            style={{
+                              opacity: 0.58,
+                              color: token.isAccent ? '#a3a3a3' : 'inherit',
+                            }}
+                            className="inline-block transition-none will-change-opacity motion-reduce:opacity-100!"
+                          >
+                            {token.char}
+                          </span>
+                        ))}
                       </span>
-                    )}
-                  </span>
-                ))}
-              </span>
-            ))}
-          </motion.h2>
-        </div>
+                      {word.trailingSpaceIndex !== null && (
+                        <span
+                          ref={(node) => {
+                            charRefs.current[word.trailingSpaceIndex!] = node;
+                          }}
+                        >
+                          {' '}
+                        </span>
+                      )}
+                    </span>
+                  ))}
+                </span>
+              ))}
+            </h2>
+          </div>
       </div>
     </section>
   );

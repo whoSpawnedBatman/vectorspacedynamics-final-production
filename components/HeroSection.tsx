@@ -38,7 +38,7 @@ export default function HeroSection() {
     const media = gsap.matchMedia();
     media.add('(min-width: 900px) and (min-height: 600px) and (pointer: fine)', () => {
       // The next section reaches the viewport top exactly as the hero pin releases.
-      gsap.set(section, { height: '64svh', zIndex: 1, pointerEvents: 'none' });
+      gsap.set(section, { height: '64svh', zIndex: 3, pointerEvents: 'none' });
       gsap.set(philosophy, { '--philosophy-arrival': 0.36 });
 
       gsap.timeline({

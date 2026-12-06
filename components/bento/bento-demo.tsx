@@ -1,4 +1,14 @@
+'use client';
+
+import { useRef } from "react"
+import { useGSAP } from "@gsap/react"
+import { gsap } from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { BrainCircuitIcon, MonitorSmartphoneIcon, PanelsTopLeftIcon, Share2Icon } from "lucide-react"
+
+if (typeof window !== "undefined") {
+  gsap.registerPlugin(useGSAP, ScrollTrigger)
+}
 
 import { cn } from "@/lib/utils"
 import WebsitePreview from "./website-preview"
@@ -132,10 +142,105 @@ const features = [
 ]
 
 export default function BentoDemo() {
+  const sectionRef = useRef<HTMLElement>(null)
+
+  useGSAP(
+    () => {
+      const section = sectionRef.current
+      if (!section) return
+
+      const media = gsap.matchMedia()
+      media.add("(min-width: 768px) and (prefers-reduced-motion: no-preference)", () => {
+        const philosophyWave = document.querySelector("[data-philosophy-wave]")
+        const philosophyStatement = document.querySelector("[data-philosophy-statement]")
+
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: section,
+            start: "top 92%",
+            end: "top 28%",
+            scrub: 0.55,
+            invalidateOnRefresh: true,
+          },
+        })
+
+        if (philosophyStatement) {
+          tl.to(
+            philosophyStatement,
+            { scale: 0.96, autoAlpha: 0.08, duration: 0.5, ease: "power2.inOut" },
+            0
+          )
+        }
+
+        if (philosophyWave) {
+          tl.to(
+            philosophyWave,
+            { scale: 1.12, autoAlpha: 0.14, duration: 0.55, ease: "power2.out" },
+            0
+          )
+        }
+
+        tl.fromTo(
+          "[data-bento-atmosphere]",
+          { autoAlpha: 0, scale: 0.94 },
+          { autoAlpha: 1, scale: 1, duration: 0.6, ease: "power2.out" },
+          0
+        )
+
+        tl.fromTo(
+          "[data-bento-heading]",
+          { y: 24, autoAlpha: 0.2 },
+          { y: 0, autoAlpha: 1, duration: 0.55, ease: "power2.out" },
+          0.05
+        )
+
+        tl.fromTo(
+          "[data-bento-card]",
+          { y: 28, scale: 0.98, autoAlpha: 0.25 },
+          { y: 0, scale: 1, autoAlpha: 1, stagger: 0.06, duration: 0.6, ease: "power2.out" },
+          0.08
+        )
+      }, section)
+
+      media.add("(max-width: 767px) and (prefers-reduced-motion: no-preference)", () => {
+        gsap.fromTo(
+          ["[data-bento-heading]", "[data-bento-card]"],
+          { y: 18, autoAlpha: 0.35 },
+          {
+            y: 0,
+            autoAlpha: 1,
+            stagger: 0.06,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: section,
+              start: "top 88%",
+              end: "top 45%",
+              scrub: 0.45,
+              invalidateOnRefresh: true,
+            },
+          }
+        )
+      }, section)
+
+      return () => media.revert()
+    },
+    { scope: sectionRef }
+  )
+
   return (
-    <section id="bento-demo" aria-labelledby="bento-heading" className="scroll-mt-20 py-[clamp(4rem,7vw,7rem)]">
-      <div className="landing-container grid items-start gap-10 xl:grid-cols-[minmax(0,3fr)_minmax(0,7fr)] xl:gap-14">
-        <div>
+    <section
+      ref={sectionRef}
+      id="bento-demo"
+      aria-labelledby="bento-heading"
+      className="relative z-[2] md:-mt-[32svh] overflow-x-clip scroll-mt-20 bg-[linear-gradient(to_bottom,transparent_0%,rgba(0,0,0,0.85)_16%,black_34%)] py-[clamp(4rem,7vw,7rem)]"
+    >
+      <div
+        aria-hidden="true"
+        data-bento-atmosphere
+        className="pointer-events-none absolute -top-24 left-1/2 h-[340px] w-[min(90vw,960px)] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(168,85,247,0.14)_0%,rgba(6,182,212,0.06)_45%,transparent_75%)] blur-3xl"
+      />
+      <div className="landing-container relative z-10 grid items-start gap-10 xl:grid-cols-[minmax(0,3fr)_minmax(0,7fr)] xl:gap-14">
+        <div data-bento-heading>
           <h2 id="bento-heading" className="landing-heading">
             How can <span className="xl:block">we help?</span>
           </h2>
@@ -145,8 +250,12 @@ export default function BentoDemo() {
         </div>
 
         <BentoGrid>
-          {features.map((feature) => (
-            <BentoCard key={feature.name} {...feature} />
+          {features.map((feature, idx) => (
+            <BentoCard
+              key={feature.name}
+              data-bento-card={idx}
+              {...feature}
+            />
           ))}
         </BentoGrid>
       </div>
