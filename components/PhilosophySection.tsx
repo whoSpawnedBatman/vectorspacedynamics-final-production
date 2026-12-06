@@ -8,6 +8,7 @@ import {
   useSpring,
 } from 'motion/react';
 import PlasmaWave from '@/components/PlasmaWave';
+import { useThemeMode } from '@/components/ThemeToggle';
 
 interface StatementLine {
   id: string;
@@ -82,6 +83,8 @@ export default function PhilosophySection() {
   const charRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const prefersReducedMotion = useReducedMotion();
   const [waveVisible, setWaveVisible] = useState(false);
+  const theme = useThemeMode();
+  const isLight = theme === 'light';
 
   const { parsed, totalChars } = useMemo(() => parseLines(STATEMENT_LINES), []);
 
@@ -109,7 +112,9 @@ export default function PhilosophySection() {
 
       if (instantFull) {
         el.style.opacity = '1';
-        el.style.textShadow = '0 0 12px rgba(255, 255, 255, 0.35), 0 0 28px rgba(167, 139, 250, 0.25)';
+        el.style.textShadow = isLight
+          ? '0 0 14px rgba(109, 40, 217, 0.14)'
+          : '0 0 12px rgba(255, 255, 255, 0.35), 0 0 28px rgba(167, 139, 250, 0.25)';
         continue;
       }
 
@@ -129,15 +134,25 @@ export default function PhilosophySection() {
       el.style.opacity = opacity.toFixed(3);
 
       if (shine > 0.02) {
-        const whiteAlpha = (shine * 0.95).toFixed(3);
-        const amberAlpha = (shine * 0.75).toFixed(3);
-        const purpleAlpha = (shine * 0.65).toFixed(3);
-        const blur1 = (8 + shine * 12).toFixed(1);
-        const blur2 = (18 + shine * 22).toFixed(1);
-        const blur3 = (32 + shine * 36).toFixed(1);
-        el.style.textShadow = `0 0 ${blur1}px rgba(255, 255, 255, ${whiteAlpha}), 0 0 ${blur2}px rgba(245, 194, 138, ${amberAlpha}), 0 0 ${blur3}px rgba(168, 85, 247, ${purpleAlpha})`;
+        if (isLight) {
+          const indigoAlpha = (shine * 0.35).toFixed(3);
+          const purpleAlpha = (shine * 0.28).toFixed(3);
+          const blur1 = (8 + shine * 10).toFixed(1);
+          const blur2 = (20 + shine * 18).toFixed(1);
+          el.style.textShadow = `0 0 ${blur1}px rgba(109, 40, 217, ${indigoAlpha}), 0 0 ${blur2}px rgba(14, 165, 233, ${purpleAlpha})`;
+        } else {
+          const whiteAlpha = (shine * 0.95).toFixed(3);
+          const amberAlpha = (shine * 0.75).toFixed(3);
+          const purpleAlpha = (shine * 0.65).toFixed(3);
+          const blur1 = (8 + shine * 12).toFixed(1);
+          const blur2 = (18 + shine * 22).toFixed(1);
+          const blur3 = (32 + shine * 36).toFixed(1);
+          el.style.textShadow = `0 0 ${blur1}px rgba(255, 255, 255, ${whiteAlpha}), 0 0 ${blur2}px rgba(245, 194, 138, ${amberAlpha}), 0 0 ${blur3}px rgba(168, 85, 247, ${purpleAlpha})`;
+        }
       } else if (lit > 0.1) {
-        el.style.textShadow = `0 0 10px rgba(255, 255, 255, ${(lit * 0.2).toFixed(3)}), 0 0 22px rgba(168, 85, 247, ${(lit * 0.14).toFixed(3)})`;
+        el.style.textShadow = isLight
+          ? 'none'
+          : `0 0 10px rgba(255, 255, 255, ${(lit * 0.2).toFixed(3)}), 0 0 22px rgba(168, 85, 247, ${(lit * 0.14).toFixed(3)})`;
       } else {
         el.style.textShadow = 'none';
       }
@@ -147,7 +162,7 @@ export default function PhilosophySection() {
   useEffect(() => {
     paintCharacters(smoothProgress.get(), Boolean(prefersReducedMotion));
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [prefersReducedMotion]);
+  }, [prefersReducedMotion, isLight]);
 
   useMotionValueEvent(smoothProgress, 'change', (latest) => {
     paintCharacters(latest, Boolean(prefersReducedMotion));
@@ -159,10 +174,10 @@ export default function PhilosophySection() {
       ref={sectionRef}
       id="philosophy"
       aria-labelledby="philosophy-heading"
-      className="relative z-[1] w-full h-[195svh] bg-black"
+      className="relative z-[1] w-full h-[195svh] bg-[var(--bg-page)]"
     >
       {/* Sticky full-viewport stage: holds while letters shine, then dissolves cleanly into services */}
-      <div className="sticky top-0 h-[100svh] min-h-[600px] w-full overflow-hidden bg-black text-white select-none">
+      <div className="sticky top-0 h-[100svh] min-h-[600px] w-full overflow-hidden bg-[var(--bg-page)] text-[var(--text-primary)] select-none">
         <div
           aria-hidden="true"
           data-philosophy-wave
@@ -178,9 +193,10 @@ export default function PhilosophySection() {
             focalLength={0.75}
             glow={1}
             core={0.6}
-            brightness={0.85}
+            brightness={isLight ? 0.9 : 0.85}
             fade={0.35}
-            opacity={0.45}
+            opacity={isLight ? 0.26 : 0.45}
+            lightMode={isLight}
             mouseInteraction={true}
           />
         </div>
@@ -213,7 +229,7 @@ export default function PhilosophySection() {
                             }}
                             style={{
                               opacity: 0.58,
-                              color: token.isAccent ? '#a3a3a3' : 'inherit',
+                              color: token.isAccent ? (isLight ? '#6e6e73' : '#a3a3a3') : 'inherit',
                             }}
                             className="inline-block transition-none will-change-opacity motion-reduce:opacity-100!"
                           >

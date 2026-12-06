@@ -8,6 +8,8 @@ interface BentoGridProps extends ComponentPropsWithoutRef<"div"> {
   className?: string
 }
 
+type CapabilityTone = "lavender" | "blue" | "sage" | "rose"
+
 interface BentoCardProps extends ComponentPropsWithoutRef<"div"> {
   name: string
   className: string
@@ -16,6 +18,7 @@ interface BentoCardProps extends ComponentPropsWithoutRef<"div"> {
   description: string
   href: string
   cta: string
+  tone?: CapabilityTone
 }
 
 const BentoGrid = ({ children, className, ...props }: BentoGridProps) => {
@@ -40,11 +43,24 @@ const BentoCard = ({
   description,
   href,
   cta,
+  tone,
+  style,
   ...props
 }: BentoCardProps) => (
   <article
+    style={
+      tone
+        ? {
+            backgroundColor: `var(--cap-${tone}-bg)`,
+            borderColor: `var(--cap-${tone}-border)`,
+            boxShadow: "var(--shadow-card)",
+            ...style,
+          }
+        : style
+    }
     className={cn(
-      "group relative col-span-3 flex flex-col justify-end overflow-hidden rounded-xl border border-white/10 bg-neutral-950",
+      "group relative col-span-3 flex flex-col justify-end overflow-hidden rounded-xl border",
+      !tone && "border-[var(--border-subtle)] bg-[var(--bg-surface)]",
       className
     )}
     {...props}
@@ -52,16 +68,21 @@ const BentoCard = ({
     {background}
     <div className="pointer-events-none relative z-10 p-4">
       <div className="flex flex-col gap-1 motion-safe:transition-transform motion-safe:duration-300 lg:group-hover:-translate-y-8 lg:group-focus-within:-translate-y-8">
-        <Icon aria-hidden="true" className="size-7 origin-left text-neutral-400 motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-75" />
-        <h3 className="font-hero text-lg font-medium text-neutral-100">
+        <Icon
+          aria-hidden="true"
+          style={tone ? { color: `var(--cap-${tone}-accent)` } : undefined}
+          className="size-7 origin-left text-[var(--text-muted)] motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-75"
+        />
+        <h3 className="font-hero text-lg font-medium text-[var(--text-primary)]">
           {name}
         </h3>
-        <p className="max-w-lg text-sm leading-relaxed text-neutral-400">{description}</p>
+        <p className="max-w-lg text-sm leading-relaxed text-[var(--text-secondary)]">{description}</p>
       </div>
 
       <a
         href={href}
-        className="pointer-events-auto mt-2 inline-flex items-center gap-2 text-sm font-medium text-neutral-100 hover:underline focus-visible:outline-white motion-safe:transition-[opacity,translate] motion-safe:duration-300 lg:absolute lg:bottom-4 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100"
+        style={tone ? { color: `var(--cap-${tone}-accent)` } : undefined}
+        className="pointer-events-auto mt-2 inline-flex items-center gap-2 text-sm font-medium text-[var(--text-primary)] hover:underline focus-visible:outline-[var(--text-primary)] motion-safe:transition-[opacity,translate] motion-safe:duration-300 lg:absolute lg:bottom-4 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100"
       >
         {cta}
         <ArrowRightIcon aria-hidden="true" className="size-4 rtl:rotate-180" />

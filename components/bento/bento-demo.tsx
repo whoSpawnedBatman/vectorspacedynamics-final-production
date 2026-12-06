@@ -84,6 +84,7 @@ const features = [
     description: "Custom software built around the way your business works.",
     href: "#",
     cta: "Learn more",
+    tone: "lavender" as const,
     className: "col-span-3 lg:col-span-1",
     background: (
       <Marquee
@@ -95,12 +96,12 @@ const features = [
           <figure
             key={name}
             className={cn(
-              "relative w-32 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-neutral-900 p-4 hover:bg-neutral-800",
+              "relative w-32 shrink-0 overflow-hidden rounded-xl border border-[var(--cap-lavender-border)] bg-[var(--cap-lavender-surface)] p-4 hover:bg-white/10",
               "transform-gpu blur-[1px] transition-all duration-300 ease-out hover:blur-none motion-reduce:transition-none"
             )}
           >
-            <figcaption className="text-sm font-medium text-white">{name}</figcaption>
-            <div className="mt-2 text-xs text-neutral-300">{screen}</div>
+            <figcaption className="text-sm font-medium text-[var(--text-primary)]">{name}</figcaption>
+            <div className="mt-2 text-xs text-[var(--text-secondary)]">{screen}</div>
           </figure>
         ))}
       </Marquee>
@@ -112,6 +113,7 @@ const features = [
     description: "AI that simplifies work and makes everyday decisions smarter.",
     href: "#",
     cta: "Learn more",
+    tone: "blue" as const,
     className: "col-span-3 lg:col-span-2",
     background: (
       <AnimatedListDemo className={cn(styles.preview, "right-0 w-full scale-75 motion-safe:group-hover:scale-90")} />
@@ -123,6 +125,7 @@ const features = [
     description: "Connect your people, processes and business in one place.",
     href: "#",
     cta: "Learn more",
+    tone: "sage" as const,
     className: "col-span-3 lg:col-span-2",
     background: (
       <AnimatedBeamMultipleOutputDemo className={cn(styles.preview, "inset-x-0 w-full motion-safe:group-hover:scale-105")} />
@@ -132,6 +135,7 @@ const features = [
     Icon: MonitorSmartphoneIcon,
     name: "Experiences",
     description: "Beautiful digital experiences that connect people with your brand.",
+    tone: "rose" as const,
     className: "col-span-3 lg:col-span-1",
     href: "#",
     cta: "Learn more",
@@ -232,7 +236,8 @@ export default function BentoDemo() {
       ref={sectionRef}
       id="bento-demo"
       aria-labelledby="bento-heading"
-      className="relative z-[2] md:-mt-[32svh] overflow-x-clip scroll-mt-20 bg-[linear-gradient(to_bottom,transparent_0%,rgba(0,0,0,0.85)_16%,black_34%)] py-[clamp(4rem,7vw,7rem)]"
+      style={{ background: "var(--bento-fade)" }}
+      className="relative z-[2] md:-mt-[32svh] overflow-x-clip scroll-mt-20 py-[clamp(4rem,7vw,7rem)]"
     >
       <div
         aria-hidden="true"
@@ -241,10 +246,10 @@ export default function BentoDemo() {
       />
       <div className="landing-container relative z-10 grid items-start gap-10 xl:grid-cols-[minmax(0,3fr)_minmax(0,7fr)] xl:gap-14">
         <div data-bento-heading>
-          <h2 id="bento-heading" className="landing-heading">
+          <h2 id="bento-heading" className="landing-heading text-[var(--text-primary)]">
             How can <span className="xl:block">we help?</span>
           </h2>
-          <p className="mt-4 max-w-[36ch] font-hero text-[0.95rem] leading-relaxed text-pretty text-white/70">
+          <p className="mt-4 max-w-[36ch] font-hero text-[0.95rem] leading-relaxed text-pretty text-[var(--text-secondary)]">
             From AI workflows to custom software, we build around the way your team works.
           </p>
         </div>

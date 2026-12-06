@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { createRef, useRef, useState } from "react"
 import { Boxes, ContactRound, Receipt, ShoppingBag, UsersRound } from "lucide-react"
@@ -25,14 +25,14 @@ export default function AnimatedBeamMultipleOutputDemo({ className }: { classNam
         {[0, 1].map(side => (
           <div key={side} className={cn("row-start-1 flex flex-col gap-3", side === 0 ? "col-start-1 items-start" : "col-start-3 items-end")}>
             {departments.map(({ label, Icon }, index) => (index < 2) === (side === 0) && (
-              <div key={label} ref={nodes[index]} className="relative z-10 inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-neutral-900 px-2 py-1.5 text-xs text-neutral-200">
+              <div key={label} ref={nodes[index]} className="relative z-10 inline-flex items-center gap-1.5 rounded-lg border border-[var(--cap-sage-border)] bg-[var(--cap-sage-surface)] px-2 py-1.5 text-xs text-[var(--text-primary)] backdrop-blur-xs">
                 <Icon size={14} strokeWidth={1.6} className={side === 0 ? "text-horizon-amber" : "text-horizon-blue"} />
                 {label}
               </div>
             ))}
           </div>
         ))}
-        <div ref={platform} className="relative z-10 col-start-2 row-start-1 grid size-12 place-items-center rounded-full border border-white/15 bg-neutral-900 text-sm font-semibold">
+        <div ref={platform} className="relative z-10 col-start-2 row-start-1 grid size-12 place-items-center rounded-full border border-[var(--cap-sage-border)] bg-[var(--bg-surface)] text-sm font-semibold text-[var(--text-primary)]">
           VSD
         </div>
       </div>

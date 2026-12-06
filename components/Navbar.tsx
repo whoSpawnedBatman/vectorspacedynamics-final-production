@@ -5,6 +5,7 @@ import BrandLockup from './BrandLockup';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import SpecularButton from '@/components/SpecularButton';
+import ThemeToggle, { useThemeMode } from '@/components/ThemeToggle';
 
 const NAV_LINKS = [
   { label: 'Work', href: '#work' },
@@ -16,6 +17,9 @@ const NAV_LINKS = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const theme = useThemeMode();
+  const overHero = !scrolled && !drawerOpen;
+  const isLightChrome = theme === 'light' && !overHero;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -44,13 +48,23 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 font-sans text-white ${scrolled
-          ? 'bg-black/75 backdrop-blur-xl border-b border-white/10 py-2'
-          : 'bg-transparent py-2.5'
-          }`}
+        style={
+          overHero
+            ? undefined
+            : {
+                backgroundColor: 'var(--nav-bg-scrolled)',
+                borderColor: 'var(--border-subtle)',
+                color: 'var(--text-primary)',
+              }
+        }
+        className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 font-sans ${
+          overHero
+            ? 'bg-transparent text-white py-2.5'
+            : 'backdrop-blur-xl border-b py-2'
+        }`}
       >
         <div className="relative w-full max-w-[1920px] mx-auto px-5 sm:px-7 lg:px-8 flex items-center justify-between gap-6">
-          <BrandLockup />
+          <BrandLockup forceLight={overHero} />
 
           {/* Center Zone: Dead-Centered Quiet Single-Line Navigation Links (Reference Spacing & Type) */}
           <nav
@@ -66,7 +80,9 @@ export default function Navbar() {
                   onMouseEnter={() => setDrawerOpen(true)}
                   aria-expanded={drawerOpen}
                   aria-controls="vsd-navigation-drawer"
-                  className="py-1 text-xs leading-none font-normal tracking-[0.01em] text-white/75 hover:text-white transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  className={`py-1 text-xs leading-none font-normal tracking-[0.01em] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                    isLightChrome ? 'text-black/70 hover:text-black' : 'text-white/75 hover:text-white'
+                  }`}
                 >
                   {link.label}
                 </button>
@@ -75,7 +91,9 @@ export default function Navbar() {
                   key={link.label}
                   href={link.href}
                   onMouseEnter={() => setDrawerOpen(false)}
-                  className="py-1 text-xs leading-none font-normal tracking-[0.01em] text-white/75 hover:text-white transition-colors whitespace-nowrap shrink-0"
+                  className={`py-1 text-xs leading-none font-normal tracking-[0.01em] transition-colors whitespace-nowrap shrink-0 ${
+                    isLightChrome ? 'text-black/70 hover:text-black' : 'text-white/75 hover:text-white'
+                  }`}
                 >
                   {link.label}
                 </a>
@@ -83,16 +101,24 @@ export default function Navbar() {
             )}
           </nav>
 
-          {/* Right Zone: Translucent Secondary Pill + Solid High-Contrast Primary Pill (Reference Sizing) */}
-          <div className="flex items-center gap-2.5 shrink-0">
+          {/* Right Zone: Theme Toggle + Specular Contact Pill */}
+          <div className="flex items-center gap-2 shrink-0">
+            <ThemeToggle
+              className={
+                isLightChrome
+                  ? 'text-neutral-700 hover:text-black hover:bg-black/5'
+                  : 'text-white/80 hover:text-white hover:bg-white/10'
+              }
+            />
+
             <SpecularButton
               size="sm"
               radius={999}
-              tint="#ffffff"
-              tintOpacity={0.04}
-              textColor="#f5f5f5"
-              lineColor="#ffffff"
-              baseColor="#525252"
+              tint={isLightChrome ? '#000000' : '#ffffff'}
+              tintOpacity={isLightChrome ? 0.05 : 0.04}
+              textColor={isLightChrome ? '#1d1d1f' : '#f5f5f5'}
+              lineColor={isLightChrome ? '#1d1d1f' : '#ffffff'}
+              baseColor={isLightChrome ? '#a1a1aa' : '#525252'}
               intensity={1}
               idleIntensity={0.35}
               shineSize={10}
@@ -112,13 +138,15 @@ export default function Navbar() {
             {/* Menu button for layouts without inline navigation */}
             <button
               type="button"
-              onClick={() => {
-                window.location.href = 'mailto:hello@vectorspacedynamics.com';
-              }}
+              onClick={() => setDrawerOpen((prev) => !prev)}
               aria-label="Open navigation menu"
               aria-expanded={drawerOpen}
               aria-controls="vsd-navigation-drawer"
-              className="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors duration-150 shrink-0 cursor-pointer"
+              className={`lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full transition-colors duration-150 shrink-0 cursor-pointer ${
+                isLightChrome
+                  ? 'bg-black/5 hover:bg-black/10 text-neutral-900'
+                  : 'bg-white/10 hover:bg-white/20 text-white'
+              }`}
             >
               <Menu className="w-[17px] h-[17px] stroke-[1.75]" aria-hidden="true" />
             </button>
@@ -151,7 +179,12 @@ export default function Navbar() {
               exit={{ opacity: 0, y: -16 }}
               transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
               onMouseLeave={() => setDrawerOpen(false)}
-              className="relative z-10 w-full bg-black/75 backdrop-blur-2xl border-b border-white/10 text-white shadow-2xl"
+              style={{
+                backgroundColor: 'var(--menu-bg)',
+                borderColor: 'var(--border-subtle)',
+                color: 'var(--text-primary)',
+              }}
+              className="relative z-10 w-full backdrop-blur-2xl border-b shadow-2xl"
             >
               <div className="max-w-[1024px] mx-auto px-6 sm:px-10 py-9 sm:py-12">
                 <div className="flex justify-end sm:hidden mb-4">
@@ -159,7 +192,7 @@ export default function Navbar() {
                     type="button"
                     onClick={() => setDrawerOpen(false)}
                     aria-label="Close navigation menu"
-                    className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 text-white hover:bg-white/20 transition-colors cursor-pointer"
+                    className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-current/10 hover:bg-current/20 transition-colors cursor-pointer"
                   >
                     <X className="w-4 h-4" aria-hidden="true" />
                   </button>
@@ -167,7 +200,7 @@ export default function Navbar() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-12 gap-8 sm:gap-10">
                   <div className="sm:col-span-3">
-                    <p className="text-xs font-medium text-neutral-400 mb-3.5">
+                    <p className="text-xs font-medium text-[var(--text-muted)] mb-3.5">
                       Explore
                     </p>
                     <nav aria-label="Explore" className="flex flex-col gap-2.5">
@@ -181,7 +214,7 @@ export default function Navbar() {
                           key={item}
                           href={item === 'Start a Project' ? 'mailto:hello@vectorspacedynamics.com' : '#philosophy'}
                           onClick={() => setDrawerOpen(false)}
-                          className="text-2xl sm:text-[26px] font-medium tracking-[-0.02em] leading-snug text-white/90 hover:text-white transition-colors w-fit"
+                          className="text-2xl sm:text-[26px] font-medium tracking-[-0.02em] leading-snug opacity-85 hover:opacity-100 transition-opacity w-fit"
                         >
                           {item}
                         </a>
@@ -190,35 +223,35 @@ export default function Navbar() {
                   </div>
 
                   <div className="sm:col-span-6">
-                    <p className="mb-3.5 text-xs font-medium text-neutral-400">Services</p>
+                    <p className="mb-3.5 text-xs font-medium text-[var(--text-muted)]">Services</p>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
                       <li>
-                        <p className="text-sm font-medium text-white">AI Solutions</p>
-                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                        <p className="text-sm font-medium">AI Solutions</p>
+                        <p className="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
                           AI chatbots, RAG systems, automation, computer vision, and intelligent workflows.
                         </p>
                       </li>
                       <li>
-                        <p className="text-sm font-medium text-white">Custom Software</p>
-                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                        <p className="text-sm font-medium">Custom Software</p>
+                        <p className="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
                           Web apps, internal tools, APIs, dashboards, and business platforms.
                         </p>
                       </li>
                       <li>
-                        <p className="text-sm font-medium text-white">SaaS Products</p>
-                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                        <p className="text-sm font-medium">SaaS Products</p>
+                        <p className="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
                           Design and development of subscription-based digital products.
                         </p>
                       </li>
                       <li>
-                        <p className="text-sm font-medium text-white">ERP &amp; CRM Systems</p>
-                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                        <p className="text-sm font-medium">ERP &amp; CRM Systems</p>
+                        <p className="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
                           Custom systems for operations, customer management, leads, sales, and internal workflows.
                         </p>
                       </li>
                       <li className="sm:col-span-2">
-                        <p className="text-sm font-medium text-white">Web Design &amp; Development</p>
-                        <p className="text-xs text-neutral-400 mt-0.5 leading-relaxed">
+                        <p className="text-sm font-medium">Web Design &amp; Development</p>
+                        <p className="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
                           Strategy, UI/UX, responsive websites, animations, and deployment.
                         </p>
                       </li>
@@ -226,15 +259,15 @@ export default function Navbar() {
                   </div>
 
                   <div className="sm:col-span-3">
-                    <p className="text-xs font-medium text-neutral-400 mb-3.5">
+                    <p className="text-xs font-medium text-[var(--text-muted)] mb-3.5">
                       Quick Links
                     </p>
-                    <ul className="flex flex-col gap-2.5 text-sm font-medium text-white/80">
+                    <ul className="flex flex-col gap-2.5 text-sm font-medium text-[var(--text-secondary)]">
                       <li>
                         <a
-                          href="#philosophy"
+                          href="#work"
                           onClick={() => setDrawerOpen(false)}
-                          className="hover:text-white transition-colors"
+                          className="hover:text-[var(--text-primary)] transition-colors"
                         >
                           Explore Our Work
                         </a>
@@ -243,7 +276,7 @@ export default function Navbar() {
                         <a
                           href="mailto:hello@vectorspacedynamics.com"
                           onClick={() => setDrawerOpen(false)}
-                          className="inline-flex items-center gap-1 hover:text-white transition-colors"
+                          className="inline-flex items-center gap-1 hover:text-[var(--text-primary)] transition-colors"
                         >
                           <span>hello@vectorspacedynamics.com</span>
                           <ArrowUpRight className="w-3.5 h-3.5 opacity-70" aria-hidden="true" />

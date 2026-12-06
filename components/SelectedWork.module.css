@@ -1,7 +1,7 @@
-﻿.section {
+.section {
   font-family: var(--font-dm-sans), sans-serif;
   scroll-margin-top: 4rem;
-  --work-muted: rgb(255 255 255 / 72%);
+  --work-muted: var(--text-secondary);
   --work-gap: clamp(1rem, 2vw, 1.5rem);
 }
 .intro {
@@ -104,11 +104,13 @@
   margin: clamp(1.75rem, 4vw, 3rem) auto 0;
 }
 .brands li { display: grid; place-items: center; width: clamp(5rem, 11vw, 8rem); min-height: 2.75rem; }
-.brands img { width: auto; height: auto; max-height: 1.65rem; max-width: 92%; opacity: .8; }
+.brands img { width: auto; height: auto; max-height: 1.65rem; max-width: 92%; opacity: .82; filter: var(--collab-filter); transition: filter 250ms ease; }
 .contact {
   position: relative;
   isolation: isolate;
   text-align: center;
+  background: #05070c;
+  color: #f5f5f7;
   padding: clamp(6rem, 11vw, 11rem) 1.25rem clamp(4rem, 7vw, 7rem);
 }
 .planet {
@@ -150,14 +152,14 @@
   from { opacity: .3; transform: translateX(-2%); }
   to { opacity: .7; transform: translateX(2%); }
 }
-.contact p { margin: 1rem auto 1.5rem; max-width: 48ch; }
+.contact p { margin: 1rem auto 1.5rem; max-width: 48ch; color: rgb(245 245 247 / 74%); }
 .contact a { min-height: 2.5rem; padding-inline: 1.5rem; border-radius: 100vw; background: white; color: #111; }
 .footer { padding-bottom: 2rem; }
 .footer > div, .footer nav { display: flex; align-items: center; }
-.footer > div { justify-content: space-between; gap: 1rem; padding-block: 1.75rem; border-top: 1px solid rgb(255 255 255 / 13%); }
+.footer > div { justify-content: space-between; gap: 1rem; padding-block: 1.75rem; border-top: 1px solid var(--border-subtle); }
 .footer nav { gap: clamp(1rem, 3vw, 2.5rem); font-size: .8125rem; }
 .footer > small { font-size: .7rem; color: var(--work-muted); }
-.dialog { margin: auto; background: var(--color-obsidian-surface, #0b101b); color: white; padding: 2rem; border: 1px solid #444; border-radius: 1rem; width: min(90%, 28rem); }
+.dialog { margin: auto; background: var(--bg-surface); color: var(--text-primary); padding: 2rem; border: 1px solid var(--border-subtle); border-radius: 1rem; width: min(90%, 28rem); box-shadow: var(--shadow-card); }
 .dialog::backdrop { background: #000a; }
 .dialog button { float: right; cursor: pointer; }
 .dialog a { display: inline-block; margin-top: 1.5rem; text-decoration: underline; }

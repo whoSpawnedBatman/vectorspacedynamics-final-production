@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { BookOpen, Focus, Inbox, MessageSquareText } from "lucide-react"
 import { cn } from "@/lib/utils"
@@ -18,14 +18,14 @@ export default function AnimatedListDemo({ className }: { className?: string }) 
         {stages.map(({ name, detail, Icon, accent }) => (
           <figure
             key={name}
-            className="relative mx-auto flex min-h-fit w-full max-w-[400px] items-center gap-3 overflow-hidden rounded-2xl border border-white/10 bg-neutral-900 p-3 motion-safe:transition-transform motion-safe:duration-200 motion-safe:hover:scale-[103%]"
+            className="relative mx-auto flex min-h-fit w-full max-w-[400px] items-center gap-3 overflow-hidden rounded-2xl border border-[var(--cap-blue-border)] bg-[var(--cap-blue-surface)] p-3 motion-safe:transition-transform motion-safe:duration-200 motion-safe:hover:scale-[103%]"
           >
             <span className={cn("flex size-10 shrink-0 items-center justify-center rounded-2xl", accent)}>
               <Icon size={19} strokeWidth={1.6} />
             </span>
             <figcaption className="min-w-0">
-              <span className="block text-sm font-medium text-white sm:text-lg">{name}</span>
-              <span className="block text-sm font-normal text-neutral-300">{detail}</span>
+              <span className="block text-sm font-medium text-[var(--text-primary)] sm:text-lg">{name}</span>
+              <span className="block text-sm font-normal text-[var(--text-secondary)]">{detail}</span>
             </figcaption>
           </figure>
         ))}
