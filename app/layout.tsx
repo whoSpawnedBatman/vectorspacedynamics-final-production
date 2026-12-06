@@ -6,6 +6,7 @@ import {
   DM_Sans,
 } from 'next/font/google';
 import './globals.css';
+import SmoothScroll from './smooth-scroll';
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -67,6 +68,7 @@ export default function RootLayout({
         suppressHydrationWarning
         className="bg-black text-white font-sans antialiased"
       >
+        <SmoothScroll />
         {children}
       </body>
     </html>
