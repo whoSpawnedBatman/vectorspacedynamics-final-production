@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "apna-meetup",
+    "file": "apna-meetup.webp",
+    "width": 130,
+    "height": 120,
+    "bg": "black"
+  },
+  {
+    "slug": "appna-sa",
+    "file": "appna-sa.webp",
+    "width": 270,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "asymmetri",
+    "file": "asymmetri.webp",
+    "width": 120,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "blue-learn",
+    "file": "blue-learn.webp",
+    "width": 360,
+    "height": 57,
+    "bg": "white"
+  },
+  {
+    "slug": "bms-college",
+    "file": "bms-college.webp",
+    "width": 119,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "code-parrot-ai",
+    "file": "code-parrot-ai.webp",
+    "width": 120,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "codechef",
+    "file": "codechef.webp",
+    "width": 360,
+    "height": 118,
+    "bg": "white"
+  },
+  {
+    "slug": "coding-ninjas",
+    "file": "coding-ninjas.webp",
+    "width": 360,
+    "height": 63,
+    "bg": "white"
+  },
+  {
+    "slug": "give-my-certificate",
+    "file": "give-my-certificate.webp",
+    "width": 360,
+    "height": 41,
+    "bg": "white"
+  },
+  {
+    "slug": "google-wtm",
+    "file": "google-wtm.webp",
+    "width": 143,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "hack2skill",
+    "file": "hack2skill.webp",
+    "width": 318,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "heraura-hackathon",
+    "file": "heraura-hackathon.webp",
+    "width": 182,
+    "height": 120,
+    "bg": "black"
+  },
+  {
+    "slug": "jalebi-media-house",
+    "file": "jalebi-media-house.webp",
+    "width": 268,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "jalebi-studios",
+    "file": "jalebi-studios.webp",
+    "width": 114,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "jalmahal-resort",
+    "file": "jalmahal-resort.webp",
+    "width": 212,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "joshbella",
+    "file": "joshbella.webp",
+    "width": 182,
+    "height": 120,
+    "bg": "black"
+  },
+  {
+    "slug": "krayons",
+    "file": "krayons.webp",
+    "width": 112,
+    "height": 120,
+    "bg": "white"
+  },
+  {
+    "slug": "mindzurge",
+    "file": "mindzurge.webp",
+    "width": 360,
+    "height": 115,
+    "bg": "white"
+  }
+]

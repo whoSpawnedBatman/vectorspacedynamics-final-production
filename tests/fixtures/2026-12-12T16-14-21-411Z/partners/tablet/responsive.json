@@ -1,0 +1,2534 @@
+{
+  "viewport": {
+    "width": 768,
+    "height": 1024,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "documentWidth": 768,
+    "documentHeight": 2322,
+    "hover": true,
+    "coarsePointer": false
+  },
+  "horizontalOverflow": false,
+  "landmarks": [
+    {
+      "tag": "nav",
+      "box": {
+        "viewportX": 0,
+        "viewportY": 0,
+        "documentX": 0,
+        "documentY": 0,
+        "width": 768,
+        "height": 72
+      },
+      "text": "",
+      "display": "flex",
+      "position": "fixed",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "center",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgba(10, 11, 13, 0.99)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "visible"
+    },
+    {
+      "tag": "main",
+      "htmlId": "main-content",
+      "box": {
+        "viewportX": 0,
+        "viewportY": 0,
+        "documentX": 0,
+        "documentY": 0,
+        "width": 768,
+        "height": 1546.15625
+      },
+      "text": "The businesses we build with.",
+      "display": "block",
+      "position": "static",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "normal",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "visible"
+    },
+    {
+      "tag": "section",
+      "box": {
+        "viewportX": 0,
+        "viewportY": 0,
+        "documentX": 0,
+        "documentY": 0,
+        "width": 768,
+        "height": 503.375
+      },
+      "text": "The businesses we build with.",
+      "display": "flex",
+      "position": "relative",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "center",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgb(10, 11, 13)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "hidden"
+    },
+    {
+      "tag": "h1",
+      "box": {
+        "viewportX": 38,
+        "viewportY": 178,
+        "documentX": 38,
+        "documentY": 178,
+        "width": 692,
+        "height": 114.375
+      },
+      "text": "The businesses we build with.",
+      "display": "block",
+      "position": "static",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "normal",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font-family": "\"Space Grotesk\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+      "font-size": "52px",
+      "font-weight": "500",
+      "line-height": "57.2px",
+      "letter-spacing": "-1.56px",
+      "overflow-x": "visible"
+    },
+    {
+      "tag": "section",
+      "box": {
+        "viewportX": 0,
+        "viewportY": 503.375,
+        "documentX": 0,
+        "documentY": 503.375,
+        "width": 768,
+        "height": 630.390625
+      },
+      "text": "Clients and technology partners.",
+      "display": "flex",
+      "position": "relative",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "center",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgb(10, 11, 13)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "hidden"
+    },
+    {
+      "tag": "h2",
+      "box": {
+        "viewportX": 38,
+        "viewportY": 579.375,
+        "documentX": 38,
+        "documentY": 579.375,
+        "width": 692,
+        "height": 26.390625
+      },
+      "text": "Clients and technology partners.",
+      "display": "block",
+      "position": "static",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "normal",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font-family": "\"Space Grotesk\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+      "font-size": "22px",
+      "font-weight": "500",
+      "line-height": "26.4px",
+      "letter-spacing": "-0.66px",
+      "overflow-x": "visible"
+    },
+    {
+      "tag": "section",
+      "box": {
+        "viewportX": 0,
+        "viewportY": 1133.765625,
+        "documentX": 0,
+        "documentY": 1133.765625,
+        "width": 768,
+        "height": 412.390625
+      },
+      "text": "Tell us what breaks today.",
+      "display": "flex",
+      "position": "relative",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "center",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgb(10, 11, 13)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "hidden"
+    },
+    {
+      "tag": "h2",
+      "box": {
+        "viewportX": 38,
+        "viewportY": 1239.765625,
+        "documentX": 38,
+        "documentY": 1239.765625,
+        "width": 692,
+        "height": 48.390625
+      },
+      "text": "Tell us what breaks today.",
+      "display": "block",
+      "position": "static",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "normal",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font-family": "\"Space Grotesk\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+      "font-size": "44px",
+      "font-weight": "500",
+      "line-height": "48.4px",
+      "letter-spacing": "-1.32px",
+      "overflow-x": "visible"
+    },
+    {
+      "tag": "footer",
+      "box": {
+        "viewportX": 0,
+        "viewportY": 1546.15625,
+        "documentX": 0,
+        "documentY": 1546.15625,
+        "width": 768,
+        "height": 776
+      },
+      "text": "",
+      "display": "flex",
+      "position": "relative",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "center",
+      "justify-content": "normal",
+      "gap": "normal",
+      "grid-template-columns": "none",
+      "flex-direction": "row",
+      "background-color": "rgb(10, 11, 13)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "hidden"
+    },
+    {
+      "tag": "form",
+      "box": {
+        "viewportX": 205.5,
+        "viewportY": 1779.15625,
+        "documentX": 205.5,
+        "documentY": 1779.15625,
+        "width": 357,
+        "height": 56
+      },
+      "text": "",
+      "display": "flex",
+      "position": "static",
+      "visibility": "visible",
+      "opacity": "1",
+      "align-items": "normal",
+      "justify-content": "normal",
+      "gap": "12px 24px",
+      "grid-template-columns": "none",
+      "flex-direction": "column",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "color": "rgb(186, 186, 187)",
+      "font-family": "system-ui, -apple-system, sans-serif",
+      "font-size": "16px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "letter-spacing": "normal",
+      "overflow-x": "visible"
+    }
+  ],
+  "queries": [
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: none)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce) and (min-width: 992px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(min-width: 1680px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(min-width: 2240px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 1199px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 767px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 599px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: no-preference)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(min-width: 992px) and (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(hover: hover) and (pointer: fine)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 767px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 767px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 767px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(min-width: 992px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(prefers-reduced-motion: reduce)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 991px)",
+      "matches": true
+    },
+    {
+      "type": "media",
+      "sheet": "https://rptvpd7u.staging.relumesite.ai/partners/index.54208bfa.css",
+      "query": "(max-width: 479px)",
+      "matches": false
+    }
+  ],
+  "inaccessibleStylesheets": [
+    "https://fonts.googleapis.com/css2?family=Space%20Grotesk:wght@100;200;300;400;500;600;700;800;900&display=swap",
+    "https://fonts.googleapis.com/css2?family=IBM%20Plex%20Sans:wght@100;200;300;400;500;600;700;800;900&display=swap",
+    "https://fonts.googleapis.com/css2?family=JetBrains%20Mono:wght@100;200;300;400;500;600;700;800;900&display=swap"
+  ]
+}

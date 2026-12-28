@@ -1,0 +1,77 @@
+{
+  "responses": [
+    {
+      "type": "document",
+      "url": "https://rptvpd7u.staging.relumesite.ai/capabilities/erp-and-crm",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://rptvpd7u.staging.relumesite.ai/capabilities/erp-and-crm/index.81045070.css",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6a867bf8f2c6aa13446fad58_company-logo.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/8e17d53c-2d54-4b75-90a7-07c3c467b5ed",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbV2o-flEEny0FZhsfKu5WU4xD7OwE.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "document",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/2rh8n/0x4AAAAAADxDLmtrOlA2JIhb/auto/fbE/new/flexible",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a68e0a485d74178b/1797092256621/Ck39oWDQABhVJc5AIqK-uRFXW3-wXdYXqS6gzLBgsmpZhXvYHrdomHZjPXlqI8Bcy7Dv2xz8PoQgsFscy4ZyLvJis2Tjpdzg86VCl_sWBZNEAqlkug5-sm06R7JeNQBw7lHkJ74-7UOvjzAohebK_ctmPow4dmw5k86j1fMnhoh_UQnXo9fAHSm7AFrFp6LZV7uKb3PG5NryfJKPXhpqSGwD254I1P8ZAYsd2flXsAXOe-rbApT16-P3L-l7qZ5zIBQkD-Re_Ayj7_CchUHXxVX_BezKYHBf1j3YQn9v_avrr4JpxW8p2DjBLmlAPrfOLC7UhoNKS6jd5ciL4l0yM5a85XU4EYME9e3OBLnVj4DZKe_epHkTLqJdquxoI2W4_tEMvhAMRdE6IMG-LPrdlbapjYAargKMnDPkKsqju_UF7A0kmCMF1U5-kUbGGL5CEdaWrvVwZ1IEMUmICMv2Mjq8-D14xqaUS9nGBXYzClD063prIPOSApDQ0ylubUlpLB0dwuLM-MomQVwe0tSByHygbKEpxCs3uA3XqUHd6QyUEJ43fTNr4zFIFkWpJ3ZUUr0kgHxKF_2hGl8NpK6df5Ol",
+      "status": 200,
+      "fromServiceWorker": false
+    }
+  ],
+  "failures": []
+}

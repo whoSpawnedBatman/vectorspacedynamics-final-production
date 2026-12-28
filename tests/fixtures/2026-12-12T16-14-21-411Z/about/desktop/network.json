@@ -1,0 +1,89 @@
+{
+  "responses": [
+    {
+      "type": "document",
+      "url": "https://rptvpd7u.staging.relumesite.ai/about",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6a867bf8f2c6aa13446fad58_company-logo.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://rptvpd7u.staging.relumesite.ai/about/index.150001e1.css",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/091affe9-ee9a-4c35-bead-e8bea4401fbc",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbV2o-flEEny0FZhsfKu5WU4xD7OwE.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "document",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/gh8vh/0x4AAAAAADxDLmtrOlA2JIhb/auto/fbE/new/flexible",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "document",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/24dfj/0x4AAAAAADxDLmtrOlA2JIhb/auto/fbE/new/flexible",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a68e08024efd178b/1797092163754/CmLkUGMmDvdtvtZhm4vWREsKWQ3rmMf1q6QVNBLueEPvudfkAdtK6qZcFjuklJ-16k4OLDuO4Jz3vPKyNhEnLmwPoQNaPz-h85GxdEsvZO7mrrrWsS8q5nplRAsVRdCnwsR3dT0sPzUsLUmimVhOBynznT6ovlC4fOEHu5pQL6XbNEmZxg73MyD6fgdlI-PPG5Dr0dBK_9rILcu45xWwEqkZ06j-2vZdMw7GIJi0u7_rcJY7iXxG6YqApOSe8XPtPBTAEXjp2jFlEk36SKS7qGlM6WfgkIrYAgw7e4ZEU6AkW_-jaAAysYhEc8BPUqaOPN46XCNUk7lIRXYO4-wuYeNnjIdtwcc3bbwl8D9GBmWC2nKcKbDhL8_BUTb4W-ucL3vtmhOHEBCQMODWTubpBmVjlOtoiOzntN-TWcSi3-MS0bM4nOgynkv2uyEFVjCnScLGJS5BHKE3gQZsTcblMvUUREeXDfWLTs1STjtZNntgBJShHQMze7ElT3uKkXPL7KCBFFiLwy2R9LmmGN5pSmV0xReiCmLRhZE6Ptpr3-SpsFCmloLBl40sGDqfdeL3LJjDMgQZxC-2L-KMycv0U3C18g",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a68e08023ef4178b/1797092164001/ChALvgtdgzxhT9fjOYdutG7-U1A75QGaWXPmErjLp_U3vPkC-cJ8CnNiNPPAEIf2w2-K7UCp7LufWHmXP9JO1Z34Q1XW-VY1BYDhhUarixGEQ4H-Tg51ASD5-fvehE0RwacJ43Tuf6PEcZnq0xc4mF7nACuE2CoKpWemUtbcWv81FUvnpWFnO2cCC8snFbiGvur9B6X52l2olbMZyqYdvXFlrbGwGnB2VIlhIn7a1DrKbeDDHztt5ylQEouW8GBluSyCKIh2pPRLZ1FpNpxa23XD7RZqjNZsDRtoe9nBRJbtd6_2mqPjUiV1Q9kWlT3SaJ3Qeiwm-rVZfU_BGeED4-7vHh3tYfR3IO1hsFwAaJ-Zrb4jf059RFgFV5uCe3-FPRBp3UrmXjn930Zhbhw9WmXpB9KvYHGq6tIx6NQPg4m1d5z4yvF1zNSHzcLeUx81q4ULve2LD8EVemXdK6wqhbcBdwFMtdCECfLmcCIN0XRP1ri6YPA7Spv-fOjvSZ66hyFYFqs2nTcQdValf1-N6LDYSXnMUPkzP0l85LiXYXi8TKvtq6xNmDwZ3znlgYbQ1USdr-8OCLEz3UvZ8dMY",
+      "status": 200,
+      "fromServiceWorker": false
+    }
+  ],
+  "failures": []
+}

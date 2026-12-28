@@ -1,0 +1,99 @@
+{
+  "route": "/partners",
+  "viewport": "tablet",
+  "directory": "partners/tablet",
+  "status": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://rptvpd7u.staging.relumesite.ai/partners",
+  "loading": {
+    "scrollSteps": 4,
+    "scrollLimitReached": false,
+    "fontsStatus": "loaded"
+  },
+  "screenshot": {
+    "width": 768,
+    "height": 2322
+  },
+  "viewportObserved": {
+    "width": 768,
+    "height": 1024,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "documentWidth": 768,
+    "documentHeight": 2322,
+    "hover": true,
+    "coarsePointer": false
+  },
+  "elementCount": 214,
+  "fontFaces": 107,
+  "mediaCount": 11,
+  "visibleImagesWithoutPixels": 0,
+  "inaccessibleStylesheets": 3,
+  "scrollProbe": {
+    "initialNavTop": 0,
+    "scrollY": 1024,
+    "navTop": 0,
+    "navPosition": "fixed"
+  },
+  "interactions": [
+    {
+      "name": "link-hover",
+      "before": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "after": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "focused": false,
+      "status": "recorded"
+    },
+    {
+      "name": "link-keyboard-focus",
+      "before": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "after": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(238, 238, 238) auto 1px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "focused": true,
+      "status": "recorded"
+    },
+    {
+      "name": "navigation-toggle",
+      "status": "control-not-found"
+    }
+  ]
+}

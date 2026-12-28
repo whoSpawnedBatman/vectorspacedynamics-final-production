@@ -1,0 +1,104 @@
+.sliding-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 var(--space-24);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font: var(--fw-medium) var(--text-button)/1 var(--font-body);
+  letter-spacing: -0.01em;
+  text-transform: none;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  overflow: hidden;
+  user-select: none;
+  touch-action: manipulation;
+  transition: background-color 0.25s ease, border-color 0.25s ease, opacity 0.2s ease, transform 0.15s ease;
+}
+
+.sliding-btn:active {
+  transform: scale(0.97);
+}
+
+.sliding-btn:focus-visible {
+  outline: 1px solid color-mix(in srgb, currentColor 50%, transparent);
+  outline-offset: 3px;
+}
+
+.sliding-btn--primary {
+  background: var(--button-fill);
+  color: var(--button-label);
+  border-color: var(--button-fill);
+}
+
+.sliding-btn--primary:hover {
+  opacity: 0.9;
+}
+
+.sliding-btn--outline {
+  background: transparent;
+  color: var(--heading);
+  border-color: var(--stroke);
+}
+
+.sliding-btn--outline:hover {
+  background: color-mix(in srgb, var(--heading) 8%, transparent);
+  border-color: color-mix(in srgb, var(--heading) 40%, transparent);
+}
+
+.sliding-btn--neutral {
+  background: var(--panel);
+  color: var(--heading);
+  border-color: var(--stroke);
+}
+
+.sliding-btn--neutral:hover {
+  background: color-mix(in srgb, var(--heading) 8%, transparent);
+}
+
+.sliding-btn__label {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sliding-btn__icon {
+  position: absolute;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  opacity: 0;
+  transform: translateX(32px);
+  pointer-events: none;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+
+.sliding-btn__icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.sliding-btn:hover .sliding-btn__label,
+.sliding-btn:focus-visible .sliding-btn__label {
+  transform: translateX(-8px);
+}
+
+.sliding-btn:hover .sliding-btn__icon,
+.sliding-btn:focus-visible .sliding-btn__icon {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sliding-btn,
+  .sliding-btn__label,
+  .sliding-btn__icon {
+    transition: none;
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "scroll": {
+    "initialNavTop": 0,
+    "scrollY": 900,
+    "navTop": 0,
+    "navPosition": "fixed"
+  },
+  "probes": [
+    {
+      "name": "link-hover",
+      "before": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "after": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "focused": false,
+      "status": "recorded"
+    },
+    {
+      "name": "link-keyboard-focus",
+      "before": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "after": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(238, 238, 238) auto 1px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "focused": true,
+      "status": "recorded"
+    },
+    {
+      "name": "navigation-toggle",
+      "status": "control-not-found"
+    }
+  ]
+}

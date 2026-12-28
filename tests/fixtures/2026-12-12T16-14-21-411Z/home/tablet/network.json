@@ -1,0 +1,155 @@
+{
+  "responses": [
+    {
+      "type": "document",
+      "url": "https://rptvpd7u.staging.relumesite.ai/",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://fonts.googleapis.com/css2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "stylesheet",
+      "url": "https://rptvpd7u.staging.relumesite.ai/index.9a5a95be.css",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6a867bf8f2c6aa13446fad58_company-logo.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/b8221196-331d-4cd9-a7eb-206d37fe09f5",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/c4c86a23-c2c2-450a-9870-76a1c9e4da9e",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/f9d4f3d2-aacc-40f0-931d-e4817a76d088",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/e71d9a5d-756b-4b73-8f65-194adb2580c5",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/8e17d53c-2d54-4b75-90a7-07c3c467b5ed",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/4eaa4950-dc50-47cd-9d11-cd85d29a728a",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6aa7b1324a03cba1e85c4409_logoipsum-1.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6aa7b132a538e0265f71e18a_logoipsum-2.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6aa7b1324a80b7db80265c76_logoipsum-3.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6aa7b13231b62b645e8a724a_logoipsum-4.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/624380709031623bfe4aee60/6aa7b1322125ef805b68b6a4_logoipsum-5.svg",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://rptvpd7u.staging.relumesite.ai/assets/9e076b1b-55f1-4a13-a6ae-d4d98ddb742e",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "font",
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbV2o-flEEny0FZhsfKu5WU4xD7OwE.woff2",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "document",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/z9ckf/0x4AAAAAADxDLmtrOlA2JIhb/auto/fbE/new/flexible",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "document",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/qv2rf/0x4AAAAAADxDLmtrOlA2JIhb/auto/fbE/new/flexible",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a68e08f47a5f178b/1797092202635/CjvVwrfD60l0QuQrvSAXRBDaF7qekjkPDiYaHG3olxO2JofImkAXT9hIEsmoUZ1_GhLAItIECXZ2KiF7lMq3K5Q2iRCxFSwB-DblypS_fbgsoKN2bmOdkrtACGlTOOp4J-FpPBF92dyms6-o_JV6aErC4_kTdUmzmJ-GAOb38Il5LlVsRnWbSsZSuH8dxZ87gkDf6RUZC4HvlOR9KgJIUB9ORmhuWKvIDCjTLxAI2WE2IE8nhmDZfSxhu8iffsMduvH3n1k130cWhlImp2VVsQ6VPJKXTaC6sO2cI3mqtsxvZQhu4_m3I352Bz5fA5MATWwS90GlxwRgVfAXn01CaJq9Qzsrh5BXbAtXMRxi10gQL70tTbMJkfAVdI2xZ0-m571DfXEKbtD_a9wj89Wsl9gl6MLCPL-w2xmdCw8bUHmqsQAA8mb1haIi33FaXjkN8fKbMO35pKmMH2nsY3K-as29ikjH-3UuOouDLmzUUZx2-UM4UDIGsJgffociSFTTZ4Xn8qV26GZfGFrE3v0MloJrS-FmNsbA0rlSarbYDxHMpicpHAugCDKVy6txyOsqSIufwXnClXyjE_cq8EiJdpOp",
+      "status": 200,
+      "fromServiceWorker": false
+    },
+    {
+      "type": "image",
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a68e08f48a6e178b/1797092202740/CsPfO7JNI8hUIRypIXJhXpMSmiDPkDhAho2OQJOyHwjkpDf-MLOVEpmo4zznl9iEVW4F0HVVcRaIj4xCJIc7kaVt25qY8kLJ6P-XKJf2jqPFRJM2BwRjpjZbqJn7d2X0hqgjE5SV1mcbasl24Z_zALEgD0cwnalJUN6WpT4S96Sg00Ek9uL6AfYvr047fpEBhkbu_Z0jzQTuEaZVlCQxVl28-FLHKEDucVEgGX63Bfj-KiRLEJXN8g8jDnSdHii-sqXE8qwM4vRmYRSzLwTouCGugzEdG8cpGL2xvDYpbe3nZRg7L_PH9JyOIoe06xDVToorGNAGeZfN7_-Ppeqsv9aHJEuE_zNKX51dAFIGCbdTBOlFqjUGAWZhz0ym9PGsVoNoR6309PbFK7a_Wyc8rS9TcRxJfcjt_AMc_fgqiowFyXXceyJeQVTi0Bxcv5pTYLMiSCrhb7Ep06bSv_kw0EI3chm7k1RsNlEVlZcVyUWpuLKFBhJGyKKMCPwmUQa6Bq28DA-67opYspwb_AGWMbk8bLL5OlM8P2BnlijQR4UjUS_3hGoJsNUWNBbJDhujjEsX-MAPK_kI7B_V9mJY2R8ZcPo",
+      "status": 200,
+      "fromServiceWorker": false
+    }
+  ],
+  "failures": []
+}

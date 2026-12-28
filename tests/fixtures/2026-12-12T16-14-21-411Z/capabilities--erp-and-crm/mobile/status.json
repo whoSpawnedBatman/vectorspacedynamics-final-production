@@ -1,0 +1,126 @@
+{
+  "route": "/capabilities/erp-and-crm",
+  "viewport": "mobile",
+  "directory": "capabilities--erp-and-crm/mobile",
+  "status": "captured",
+  "httpStatus": 200,
+  "finalUrl": "https://rptvpd7u.staging.relumesite.ai/capabilities/erp-and-crm",
+  "loading": {
+    "scrollSteps": 5,
+    "scrollLimitReached": false,
+    "fontsStatus": "loaded"
+  },
+  "screenshot": {
+    "width": 390,
+    "height": 3047
+  },
+  "viewportObserved": {
+    "width": 390,
+    "height": 844,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "documentWidth": 390,
+    "documentHeight": 3047,
+    "hover": true,
+    "coarsePointer": false
+  },
+  "elementCount": 257,
+  "fontFaces": 107,
+  "mediaCount": 4,
+  "visibleImagesWithoutPixels": 0,
+  "inaccessibleStylesheets": 3,
+  "scrollProbe": {
+    "initialNavTop": 0,
+    "scrollY": 844,
+    "navTop": 0,
+    "navPosition": "fixed"
+  },
+  "interactions": [
+    {
+      "name": "link-hover",
+      "before": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "after": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "focused": false,
+      "status": "recorded"
+    },
+    {
+      "name": "link-keyboard-focus",
+      "before": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(186, 186, 187) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "after": {
+        "color": "rgb(186, 186, 187)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(186, 186, 187)",
+        "outline": "rgb(238, 238, 238) auto 1px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": null,
+        "state": null,
+        "text": "Home"
+      },
+      "focused": true,
+      "status": "recorded"
+    },
+    {
+      "name": "navigation-toggle",
+      "status": "control-not-found"
+    },
+    {
+      "name": "faq-expansion",
+      "before": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": "false",
+        "state": null,
+        "text": "Which systems do you work with?\nkeyboard_arrow_down"
+      },
+      "after": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "decoration": "none",
+        "transform": "none",
+        "expanded": "true",
+        "state": null,
+        "text": "Which systems do you work with?\nkeyboard_arrow_down"
+      },
+      "focused": true,
+      "status": "recorded"
+    }
+  ]
+}

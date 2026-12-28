@@ -1,0 +1,165 @@
+html {
+  scrollbar-gutter: stable;
+}
+
+html.vsd-transition-active,
+html.vsd-transition-active body {
+  background: #000000;
+}
+
+html.vsd-transition-active {
+  overflow-y: scroll;
+}
+
+.vsd-page {
+  min-height: 100svh;
+  position: relative;
+  transform-origin: center center;
+}
+
+.vsd-page.is-leaving {
+  transform: scale(.965);
+  border-radius: 24px;
+  filter: brightness(.78);
+  overflow: hidden;
+  will-change: transform, border-radius, filter;
+  transition:
+    transform 340ms cubic-bezier(.32, .72, 0, 1),
+    border-radius 340ms cubic-bezier(.32, .72, 0, 1),
+    filter 340ms cubic-bezier(.32, .72, 0, 1);
+}
+
+.vsd-page.is-covered,
+.vsd-page.is-entering {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  transform: scale(.965);
+  transform-origin: center center;
+  border-radius: 24px;
+  filter: brightness(1);
+  overflow: hidden;
+  will-change: transform, border-radius;
+  transition: none;
+}
+
+.vsd-page.is-expanding {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  transform: scale(1);
+  transform-origin: center center;
+  border-radius: 0;
+  filter: brightness(1);
+  overflow: hidden;
+  will-change: transform, border-radius;
+  transition:
+    transform 420ms cubic-bezier(.22, 1, .36, 1),
+    border-radius 420ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.vsd-transition {
+  position: fixed;
+  z-index: 100000;
+  inset: 0;
+  pointer-events: none;
+  background: #000000;
+  transform: scale(.965);
+  transform-origin: center center;
+  border-radius: 24px;
+  overflow: hidden;
+  opacity: 0;
+  clip-path: inset(100% 0 0 0);
+  will-change: clip-path, opacity;
+  transition: none;
+}
+
+.vsd-transition.is-leaving {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 620ms cubic-bezier(.55, .05, .2, 1);
+}
+
+.vsd-transition.is-covered {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transition: none;
+}
+
+.vsd-transition.is-entering {
+  opacity: 1;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 560ms cubic-bezier(.62, 0, .2, 1);
+}
+
+.vsd-transition.is-expanding {
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+  transition: none;
+}
+
+.vsd-loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
+  opacity: 0;
+  transform: translate(-50%, calc(-50% + 22px)) scale(.96);
+  transition: none;
+}
+
+.vsd-transition.is-leaving .vsd-loader {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition:
+    opacity 320ms cubic-bezier(.22, 1, .36, 1) 140ms,
+    transform 440ms cubic-bezier(.22, 1, .36, 1) 140ms;
+}
+
+.vsd-transition.is-covered .vsd-loader {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition: none;
+}
+
+.vsd-transition.is-entering .vsd-loader {
+  opacity: 1;
+  transform: translate(-50%, calc(-50% - 16px)) scale(1);
+  transition: transform 420ms cubic-bezier(.62, 0, .2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vsd-page,
+  .vsd-transition,
+  .vsd-loader {
+    transition: none;
+    will-change: auto;
+  }
+
+  .vsd-page.is-leaving,
+  .vsd-page.is-covered,
+  .vsd-page.is-entering,
+  .vsd-page.is-expanding {
+    position: relative;
+    inset: auto;
+    transform: none;
+    border-radius: 0;
+    filter: none;
+    z-index: auto;
+  }
+
+  .vsd-transition {
+    opacity: 0;
+    clip-path: inset(100% 0 0 0);
+  }
+}

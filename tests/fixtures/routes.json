@@ -1,0 +1,364 @@
+{
+  "source": "https://rptvpd7u.staging.relumesite.ai/",
+  "projectId": "01a2694c-9013-7395-9254-f98e0eb18951",
+  "renderedRouteCrawl": "blocked",
+  "routes": [
+    {
+      "id": "68971bd86ff9477d85af7aa6aa4c1405",
+      "name": "Home",
+      "path": "/",
+      "record": "pages/home.json",
+      "editorSections": [
+        {
+          "id": "2ec1fc22e7cf48bc824cbe42ec2ce47d",
+          "name": "Hero",
+          "componentSlug": "cc-93d15ba4750c"
+        },
+        {
+          "id": "6b77a75c06c04945a2ba5688c4e234fa",
+          "name": "Point of view",
+          "componentSlug": "51f9fc4f-7efd-45f7-8a15-227f7e108025"
+        },
+        {
+          "id": "863220d01b8542dc9bdb88d4cb2205e8",
+          "name": "Capabilities",
+          "componentSlug": "sc-feature-list-section-bento-center"
+        },
+        {
+          "id": "15a38c4fae4345ceafe1dadfe0ac234b",
+          "name": "Trusted partners",
+          "componentSlug": "4f8635d4-2d6d-4f6b-b834-ef3f802985ba"
+        },
+        {
+          "id": "42085f68ea3e433fbb1343413a10beb9",
+          "name": "Selected work",
+          "componentSlug": "sc-project-list-section-vertical"
+        },
+        {
+          "id": "26d90714ba7747b4b143272e32039113",
+          "name": "Long-term direction",
+          "componentSlug": "f31ca42f-d937-400e-a2cb-e48a1e64fc0a"
+        },
+        {
+          "id": "2855d52f88d84d388d6aebce8f5f3d6e",
+          "name": "Contact",
+          "componentSlug": "9dc3bb2d-7911-4bc7-b00a-09f73b9216e7"
+        }
+      ]
+    },
+    {
+      "id": "00f526cc636f41909e46a3784ea2dd12",
+      "name": "Capabilities",
+      "path": "/capabilities",
+      "record": "pages/capabilities.json",
+      "editorSections": [
+        {
+          "id": "b796ff12cdb541a7a09c4b7a7a0e29ab",
+          "name": "Hero",
+          "componentSlug": "cc-b5b1165821fc"
+        },
+        {
+          "id": "60fac158d542443da802a08a2e1e60ac",
+          "name": "The five areas",
+          "componentSlug": "sc-feature-list-section-vertical"
+        },
+        {
+          "id": "7989eafef9b94361899a4b5af933d973",
+          "name": "Contact",
+          "componentSlug": "9dc3bb2d-7911-4bc7-b00a-09f73b9216e7"
+        }
+      ]
+    },
+    {
+      "id": "1e26be48daa24f3bb572a7a7183ea4dc",
+      "name": "AI and Automation",
+      "path": "/capabilities/ai-and-automation",
+      "record": "pages/capabilities--ai-and-automation.json",
+      "editorSections": [
+        {
+          "id": "ae84c9056cec4309935a49a9b896bdd0",
+          "name": "Hero",
+          "componentSlug": "cc-c7d2096af59c"
+        },
+        {
+          "id": "4ea131cc153f48469e68042a79cb593d",
+          "name": "What we build",
+          "componentSlug": "sc-feature-list-section-vertical"
+        },
+        {
+          "id": "cf876036a506426fa3c42976892fd03d",
+          "name": "Contact",
+          "componentSlug": "1e50d419-ccc2-45ab-84ad-cd564194eaa3"
+        }
+      ]
+    },
+    {
+      "id": "9fcdecc9fb8740e89625efd21966950e",
+      "name": "Custom Software",
+      "path": "/capabilities/custom-software",
+      "record": "pages/capabilities--custom-software.json",
+      "editorSections": [
+        {
+          "id": "4c01e0f093c042bb9866db01336bc255",
+          "name": "Hero",
+          "componentSlug": "cc-ce0f86277133"
+        },
+        {
+          "id": "857495b3fc504f35bd1b29fb0d026c4f",
+          "name": "How we work",
+          "componentSlug": "sc-process-section-list-vertical"
+        },
+        {
+          "id": "cf876036a506426fa3c42976892fd03d",
+          "name": "Contact",
+          "componentSlug": "1e50d419-ccc2-45ab-84ad-cd564194eaa3"
+        }
+      ]
+    },
+    {
+      "id": "478c9de362d2482696632cefa955fe18",
+      "name": "SaaS Products",
+      "path": "/capabilities/saas-products",
+      "record": "pages/capabilities--saas-products.json",
+      "editorSections": [
+        {
+          "id": "9fff1874ab5b45b8a45e41384f7f402c",
+          "name": "Hero",
+          "componentSlug": "cc-31106046a7de"
+        },
+        {
+          "id": "ca28909c87bc4ea280e89543730a33e9",
+          "name": "What we build",
+          "componentSlug": "sc-feature-list-section-vertical"
+        },
+        {
+          "id": "cf876036a506426fa3c42976892fd03d",
+          "name": "Contact",
+          "componentSlug": "1e50d419-ccc2-45ab-84ad-cd564194eaa3"
+        }
+      ]
+    },
+    {
+      "id": "220039781f6048438068a941ab64ed7e",
+      "name": "ERP and CRM",
+      "path": "/capabilities/erp-and-crm",
+      "record": "pages/capabilities--erp-and-crm.json",
+      "editorSections": [
+        {
+          "id": "39ca248e6c9f402c88f220170d05b5aa",
+          "name": "Hero",
+          "componentSlug": "cc-ff16c16be777"
+        },
+        {
+          "id": "9eba08028148456d80d606eea16c76eb",
+          "name": "Questions we get asked",
+          "componentSlug": "sc-faq-flat-vertical"
+        },
+        {
+          "id": "cf876036a506426fa3c42976892fd03d",
+          "name": "Contact",
+          "componentSlug": "1e50d419-ccc2-45ab-84ad-cd564194eaa3"
+        }
+      ]
+    },
+    {
+      "id": "0b3c5c65cd374a0d896dcd50276ff927",
+      "name": "Websites and Digital Platforms",
+      "path": "/capabilities/websites-and-digital-platforms",
+      "record": "pages/capabilities--websites-and-digital-platforms.json",
+      "editorSections": [
+        {
+          "id": "da0b5a7854d8416ca479cdaa8524246e",
+          "name": "Hero",
+          "componentSlug": "cc-08079b9a7da9"
+        },
+        {
+          "id": "f26f9de5f66e4b9c8861dc081a9953ba",
+          "name": "What we build",
+          "componentSlug": "sc-feature-list-section-vertical"
+        },
+        {
+          "id": "cf876036a506426fa3c42976892fd03d",
+          "name": "Contact",
+          "componentSlug": "1e50d419-ccc2-45ab-84ad-cd564194eaa3"
+        }
+      ]
+    },
+    {
+      "id": "bd5e426caf1d45648cf19cd9e5f18b58",
+      "name": "Selected Work",
+      "path": "/selected-work",
+      "record": "pages/selected-work.json",
+      "editorSections": [
+        {
+          "id": "17a1422ef6744075b75859db892103d7",
+          "name": "Hero",
+          "componentSlug": "cc-6cf7a1e887b8"
+        },
+        {
+          "id": "21d8417c87984ffd871689df83d86c6b",
+          "name": "Project list",
+          "componentSlug": "sc-project-list-section-vertical"
+        },
+        {
+          "id": "f1888c1b98174eb2bbf488535fa99ace",
+          "name": "Contact",
+          "componentSlug": "9dc3bb2d-7911-4bc7-b00a-09f73b9216e7"
+        }
+      ]
+    },
+    {
+      "id": "bc304df8d1bf4a1cafc2e0a5ce74c621",
+      "name": "About",
+      "path": "/about",
+      "record": "pages/about.json",
+      "editorSections": [
+        {
+          "id": "ab05e07f0ace49908c1ca0310cc9dee6",
+          "name": "Hero",
+          "componentSlug": "cc-bb8f7155355b"
+        },
+        {
+          "id": "c186933883864ca28ba2ac2ed60a9c5e",
+          "name": "How we are set up",
+          "componentSlug": "51f9fc4f-7efd-45f7-8a15-227f7e108025"
+        },
+        {
+          "id": "6c50e83600ed414b957aff5f8d90a21c",
+          "name": "How we work",
+          "componentSlug": "sc-process-section-list-vertical"
+        },
+        {
+          "id": "e6ee4d93a9d54ada8a43d8e48c058b9f",
+          "name": "Contact",
+          "componentSlug": "9dc3bb2d-7911-4bc7-b00a-09f73b9216e7"
+        }
+      ]
+    },
+    {
+      "id": "bdbe199579eb439ebf999b7289f8be5d",
+      "name": "Contact",
+      "path": "/contact",
+      "record": "pages/contact.json",
+      "editorSections": [
+        {
+          "id": "d8dfd764bbee4c8483a7c4e6c0d0aa43",
+          "name": "Contact form",
+          "componentSlug": "9dc3bb2d-7911-4bc7-b00a-09f73b9216e7"
+        },
+        {
+          "id": "428f90f9b2ea40dcb9232446c35e370b",
+          "name": "What happens next",
+          "componentSlug": "sc-process-section-list-vertical"
+        }
+      ]
+    },
+    {
+      "id": "68690cd068214976918162335e7730b0",
+      "name": "Partners",
+      "path": "/partners",
+      "record": "pages/partners.json",
+      "editorSections": [
+        {
+          "id": "848f200f1b9445f29ef4cc93f282555d",
+          "name": "Page header",
+          "componentSlug": "sc-page-header-orientation"
+        },
+        {
+          "id": "2c7471de2c9b413fb1ffe2c6278192ed",
+          "name": "Clients and partners",
+          "componentSlug": "4f8635d4-2d6d-4f6b-b834-ef3f802985ba"
+        },
+        {
+          "id": "cf876036a506426fa3c42976892fd03d",
+          "name": "Contact",
+          "componentSlug": "1e50d419-ccc2-45ab-84ad-cd564194eaa3"
+        }
+      ]
+    },
+    {
+      "id": "75dea80ef1ae4a219771d78d587fe92d",
+      "name": "Research",
+      "path": "/research",
+      "record": "pages/research.json",
+      "editorSections": [
+        {
+          "id": "b4e167b131a8498e8e4cc75e85de510a",
+          "name": "Hero",
+          "componentSlug": "cc-623e36294d13"
+        },
+        {
+          "id": "9d97de0366194a8da3a1343cde6082b4",
+          "name": "Direction",
+          "componentSlug": "f31ca42f-d937-400e-a2cb-e48a1e64fc0a"
+        },
+        {
+          "id": "7144621bf25640a5aafe84462f57ae03",
+          "name": "What carries over",
+          "componentSlug": "sc-feature-list-section-vertical"
+        },
+        {
+          "id": "53454354c25d467bba8a0f54aca403a1",
+          "name": "Contact",
+          "componentSlug": "f40c846d-85ef-48f9-a0cc-a568809fb9d1"
+        }
+      ]
+    }
+  ],
+  "stagingDeployment": {
+    "id": 2,
+    "action": "staging_publish",
+    "status": "succeeded",
+    "finishedAt": "2026-12-12T14:30:43.456Z",
+    "warnings": [
+      {
+        "code": "dead_link",
+        "message": "Page \"/\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/capabilities\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/capabilities/ai-and-automation\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/capabilities/custom-software\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/capabilities/saas-products\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/capabilities/erp-and-crm\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/capabilities/websites-and-digital-platforms\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/selected-work\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/about\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/contact\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/partners\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      },
+      {
+        "code": "dead_link",
+        "message": "Page \"/research\" has a link with an empty or placeholder href (\"#\") (2 occurrences)."
+      }
+    ]
+  }
+}
