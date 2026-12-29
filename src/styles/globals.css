@@ -1256,7 +1256,7 @@ textarea::placeholder {
 }
 
 .illustrated-row {
-  align-items: center;
+  align-items: start;
   gap: 36px var(--split-column);
 }
 

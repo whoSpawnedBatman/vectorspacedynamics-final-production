@@ -155,7 +155,9 @@ export function SiteNav({ logo }: { logo: string }) {
 
   const activePhotoKey = CAPABILITY_PHOTOS[hoveredCap] ?? 'home-cap-ai';
   const activePhoto = photographs[activePhotoKey];
-  const currentConfig = activeMenu ? MENU_CONFIG[activeMenu] : MENU_CONFIG.capabilities;
+  const currentConfig = activeMenu === 'work' && pathname === '/'
+    ? { width: 272 }
+    : activeMenu ? MENU_CONFIG[activeMenu] : MENU_CONFIG.capabilities;
 
   return (
     <header className="site-header" data-scrolled={scrolled}>
@@ -375,17 +377,19 @@ export function SiteNav({ logo }: { logo: string }) {
                       </motion.div>
                     )}
 
-                    {activeMenu === 'work' && (
+                    {activeMenu === 'work' && (() => {
+                      const visibleWorkCards = WORK_CARDS.filter(card => pathname !== "/" || card.href !== "/selected-work");
+                      return (
                       <motion.div
                         key="work"
-                        className="nav-mega-cards"
+                        className={`nav-mega-cards${visibleWorkCards.length === 1 ? ' nav-mega-cards--single' : ''}`}
                         custom={direction}
                         initial={reduce ? false : { opacity: 0, x: direction * 22 }}
                         animate={{ opacity: 1, x: 0 }}
                         exit={reduce ? { opacity: 0 } : { opacity: 0, x: direction * -22 }}
                         transition={{ duration: reduce ? 0.12 : 0.24, ease }}
                       >
-                        {WORK_CARDS.filter(card => pathname !== "/" || card.href !== "/selected-work").map((card) => {
+                        {visibleWorkCards.map((card) => {
                           const asset = photographs[card.photo];
                           return (
                             <TransitionLink
@@ -401,7 +405,8 @@ export function SiteNav({ logo }: { logo: string }) {
                           );
                         })}
                       </motion.div>
-                    )}
+                      );
+                    })()}
 
                     {activeMenu === 'company' && (
                       <motion.div

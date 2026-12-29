@@ -283,6 +283,11 @@
   max-width: calc(100vw - 32px);
 }
 
+.nav-mega-cards--single {
+  grid-template-columns: minmax(0, 1fr);
+  width: 272px;
+}
+
 .nav-visual-card {
   position: relative;
   display: flex;
