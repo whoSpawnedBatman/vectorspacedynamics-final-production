@@ -57,7 +57,7 @@ export function PageView({ page }: { page: PageContent }) {
       section.kind === 'split-intro' &&
       section.id === 'point-of-view' &&
       next?.kind === 'bento' &&
-      next.id === 'capabilities-title'
+      next.id === 'capabilities'
     ) {
       rendered.push(
         <Fragment key={`${section.id}-splash-zone`}>
@@ -95,6 +95,6 @@ export function PageView({ page }: { page: PageContent }) {
   return <>
     <SiteNav logo={logoSource()} />
     <main id="main-content">{rendered}</main>
-    <SiteFooter />
+    <SiteFooter home={blocks[0]?.id === "home-title"} />
   </>;
 }

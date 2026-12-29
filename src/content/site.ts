@@ -57,7 +57,8 @@ export const partnerMarks = [
   { "name": "JalMahal Resort & Spa", "filename": "jalmahal-resort.webp", "width": 212, "height": 120 },
   { "name": "JoshBella", "filename": "joshbella.webp", "width": 182, "height": 120 },
   { "name": "Krayons", "filename": "krayons.webp", "width": 112, "height": 120 },
-  { "name": "Mindzurge", "filename": "mindzurge.webp", "width": 360, "height": 115 }
+  { "name": "Mindzurge", "filename": "mindzurge.webp", "width": 360, "height": 115 },
+  { "name": "Where You Elevate", "filename": "where-you-elevate.webp", "width": 120, "height": 120 }
 ] as const;
 
 export const assetCdn = 'https://cdn.prod.website-files.com/624380709031623bfe4aee60/';

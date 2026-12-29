@@ -385,7 +385,7 @@ export function SiteNav({ logo }: { logo: string }) {
                         exit={reduce ? { opacity: 0 } : { opacity: 0, x: direction * -22 }}
                         transition={{ duration: reduce ? 0.12 : 0.24, ease }}
                       >
-                        {WORK_CARDS.map((card) => {
+                        {WORK_CARDS.filter(card => pathname !== "/" || card.href !== "/selected-work").map((card) => {
                           const asset = photographs[card.photo];
                           return (
                             <TransitionLink
@@ -457,7 +457,7 @@ export function SiteNav({ logo }: { logo: string }) {
               <div className="nav-mobile-group">
                 <div className="nav-mobile-heading">Work &amp; Company</div>
                 <div className="nav-mobile-links">
-                  <TransitionLink href="/selected-work" onClick={closeAll}>Selected work</TransitionLink>
+                  {pathname !== "/" && <TransitionLink href="/selected-work" onClick={closeAll}>Selected work</TransitionLink>}
                   <TransitionLink href="/research" onClick={closeAll}>Research</TransitionLink>
                   <TransitionLink href="/partners" onClick={closeAll}>Partners</TransitionLink>
                   <TransitionLink href="/careers" onClick={closeAll}>Careers</TransitionLink>

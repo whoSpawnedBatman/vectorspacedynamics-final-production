@@ -47,10 +47,10 @@ void main() {
   vec2 p = vec2(uv.x * aspect, uv.y);
 
   // Concept 01 sweeping horizon geometry (measured from viewport TOP: y = 1 - pct):
-  // Left edge: 97% from top (y = 0.03)
+  // Left edge: 100% from top (exact bottom-left corner, y = 0.0)
   // Centre:    75% from top (y = 0.25)
   // Right edge: 69% from top (y = 0.31)
-  vec2 ptA = vec2(0.0 * aspect, 0.03);
+  vec2 ptA = vec2(0.0 * aspect, 0.0);
   vec2 ptB = vec2(0.5 * aspect, 0.25);
   vec2 ptC = vec2(1.0 * aspect, 0.31);
 

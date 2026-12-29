@@ -1,13 +1,14 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { FoldActionButton } from '../ui/fold-action-button';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { OrbitalSunrise } from '../effects/orbital-sunrise';
 
 gsap.registerPlugin(ScrollTrigger);
 
-export function OurVisionSection({ id }: { id: string }) {
+export function OurVisionSection({ id, title, body }: { id: string; title: string; body: string }) {
   const sectionRef = useRef<HTMLElement | null>(null);
   const earthRef = useRef<HTMLDivElement | null>(null);
   const eyebrowRef = useRef<HTMLParagraphElement | null>(null);
@@ -81,14 +82,12 @@ export function OurVisionSection({ id }: { id: string }) {
           OUR VISION
         </p>
         <h2 ref={titleRef} id={`${id}-title`} className="our-vision__title">
-          Our ambitions
-          <br />
-          extend beyond Earth.
+          {title}
         </h2>
         <p ref={bodyRef} className="our-vision__body">
-          Today, we build software and AI systems for businesses. Our long-term goal is to bring
-          that engineering experience to space research.
+          {body}
         </p>
+        <FoldActionButton href="/about" label="Discover our story" variant="outline" />
       </div>
     </section>
   );

@@ -1,27 +1,27 @@
-import type { PageContent } from '../../types/types';
+import type { PageContent, PageSection } from '../../types/types';
 
 export default {
   "meta": {
-    "title": "Vector Space Dynamics | Software, AI and ERP in India",
-    "description": "One team builds the AI automation, custom software, ERP and CRM systems and digital platforms a business runs on, so the pieces hold together instead of being stitched up later."
+    "title": "Custom Software Development in India | Vector Space Dynamics",
+    "description": "Vector Space Dynamics builds SaaS products, connects ERP and CRM systems, and uses AI to automate tasks like entering orders and updating stock records."
   },
   "blocks": [
     {
       "kind": "hero",
       "id": "home-title",
-      "title": "Run a bigger business with the team you already have.",
+      "title": "We build the software your customers use and your business runs on.",
       "copy": [
-        "VSD builds the automation, systems and platforms that take manual work off your team: orders, stock and customer records handled by software instead of by whoever remembers. Five capability areas, one team accountable for all of them, and the work judged by whether it still holds up in year two."
+        "From launching your first digital product to modernising complex operations, Vector Space Dynamics combines custom software development, AI automation and enterprise integration in one engineering team. Every system we build is designed to work with the rest."
       ],
       "image": "home-hero",
       "actions": [
         {
-          "label": "Discuss a project",
-          "href": "/contact"
+          "label": "Discuss your project",
+          "href": "#project-enquiry"
         },
         {
-          "label": "Explore our work",
-          "href": "/selected-work"
+          "label": "Explore our capabilities",
+          "href": "#capabilities"
         }
       ],
       "variant": "home",
@@ -30,65 +30,66 @@ export default {
     {
       "kind": "split-intro",
       "id": "point-of-view",
-      "title": "Your team should not be the integration layer between your own systems.",
+      "title": "Knowing what to build is half the engineering.",
       "copy": [
-        "Most software is designed for an average company that does not exist, so the real work happens around it: in spreadsheets, in inboxes, in the head of the one person who knows the process. We start from how your work actually happens — the orders, the exceptions, the two people holding it together — then build the smallest system that removes the manual part and connect it to everything around it, so decisions stop depending on someone remembering."
+        "Before we recommend custom software, AI automation or a new platform, we examine how your business works and where technology can make a measurable difference.",
+        "We identify what to build, what to connect, what to automate and what to leave alone. Every recommendation comes with a reason, and every engineering decision serves a business purpose."
       ]
     },
     {
       "kind": "bento",
-      "id": "capabilities-title",
-      "title": "Whatever is slowing you down, it is one of these five things.",
+      "id": "capabilities",
+      "title": "From the interface to the infrastructure.",
       "copy": [
-        "Most of the work sits where two of them meet: automation reading the data, ERP holding it, a platform showing it. One team builds all five, so the joins have an owner — and we would rather tell you which one you actually need than sell you all five."
+        "We engineer digital products, automate business processes and connect enterprise systems. Across five core capabilities, our expertise covers everything from the platforms your customers interact with to the technology that powers your operations."
       ],
       "action": {
-        "label": "See all five in detail",
+        "label": "Explore all five capabilities",
         "href": "/capabilities"
       },
       "items": [
         {
-          "title": "Custom software",
-          "description": "One version of the truth instead of five spreadsheets, in tools shaped around how your team already works.",
+          "title": "Custom software development",
+          "description": "When a spreadsheet becomes your order tracker, approval queue and reporting tool, it’s easy to miss a handoff. We build one place for your team to see what’s waiting, who’s responsible and what happens next.",
           "image": "home-cap-software",
           "action": {
-            "label": "Replace a spreadsheet",
+            "label": "Explore custom software",
             "href": "/capabilities/custom-software"
           }
         },
         {
-          "title": "AI and automation",
-          "description": "The copying, checking and re-keying goes back to your team, with a person deciding wherever a wrong answer would cost you.",
+          "title": "AI & Business Process Automation",
+          "description": "From processing invoices to qualifying leads, we build AI-powered workflows that handle repetitive tasks, reduce manual errors and keep your team in control of critical decisions.",
           "image": "home-cap-ai",
           "action": {
-            "label": "Automate a workflow",
+            "label": "Explore AI automation",
             "href": "/capabilities/ai-and-automation"
           }
         },
         {
-          "title": "SaaS products",
-          "description": "Idea to paying customers without rebuilding the product in year two: architecture, billing and onboarding handled by one team.",
+          "title": "SaaS Product Development",
+          "description": "Launch your SaaS product with the foundations to grow. We engineer everything from user onboarding and subscription billing to analytics and multi-tenant architecture, so your product can evolve alongside your customers.",
           "image": "home-cap-saas",
           "action": {
-            "label": "Ship a product",
+            "label": "Explore SaaS development",
             "href": "/capabilities/saas-products"
           }
         },
         {
-          "title": "ERP and CRM",
-          "description": "Pipeline, orders and stock that agree with each other, so nobody spends the end of the month reconciling them by hand.",
+          "title": "ERP & CRM Development and Integration",
+          "description": "When a deal closes, your inventory, invoicing and customer records should update automatically. We build and integrate ERP and CRM systems that keep departments connected and reduce manual reconciliation.",
           "image": "home-cap-erp",
           "action": {
-            "label": "Join up sales and stock",
+            "label": "Explore ERP & CRM solutions",
             "href": "/capabilities/erp-and-crm"
           }
         },
         {
-          "title": "Websites and digital platforms",
-          "description": "A site that stays fast and easy for your own team to update, so small changes stop turning into invoices.",
+          "title": "Website & Digital Platform Development",
+          "description": "A website should do more than look good. We build high-performance websites and customer portals that connect with your CRM, automate enquiries and turn online interactions into measurable business opportunities.",
           "image": "home-cap-web",
           "action": {
-            "label": "Build a platform",
+            "label": "Explore web development",
             "href": "/capabilities/websites-and-digital-platforms"
           }
         }
@@ -97,48 +98,48 @@ export default {
     {
       "kind": "partners",
       "id": "partners-title",
-      "title": "Trusted partners",
+      "title": "Organisations we’ve worked with.",
       "copy": [
-        "The platforms and specialist teams we bring into a project when it needs them, so the coordinating stays with us instead of landing on your team."
+        "From delivering software for businesses to collaborating on technology events, hackathons and community initiatives, our work spans industries and institutions."
       ],
       "variant": "row",
-      "marks": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+      "marks": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
     },
-    {
+    // Replace with approved case studies before launch.
+    ...(process.env.VSD_SHOW_EXAMPLES === "true" ? [{
       "kind": "projects",
       "id": "selected-work",
-      "title": "The work, once the client is happy to be named.",
+      "title": "The problems we solved. The difference we made.",
       "copy": [
-        "Every entry follows the same three parts: the situation we walked into, what we built, and what changed afterwards. Nothing goes up without the client's agreement, so what you read here has been checked by the business it happened to."
+        "Explore how we’ve helped businesses launch digital products, automate operations and connect complex systems through custom software engineering."
       ],
-      "action": {
-        "label": "View all work",
-        "href": "/selected-work"
-      },
       "items": [
         {
-          "title": "Project placeholder 01",
+          "title": "StockFlow",
           "image": "home-work-01",
-          "description": "Placeholder. A verified record goes here: the client, the situation before we started, what we built, and what changed as a result."
+          "description": "A centralised inventory management platform connecting purchasing, warehouse operations and sales across multiple locations, giving teams a unified view of stock movement.",
+          "category": "ERP & Inventory Management"
         },
         {
-          "title": "Project placeholder 02",
+          "title": "HireOrbit",
           "image": "home-work-02",
-          "description": "Placeholder. Reserved for a custom software or platform build, told the same way: the context, what we built, and a result the client has agreed to publish."
+          "description": "A recruitment platform that brings candidate sourcing, interview scheduling and hiring workflows into one workspace for growing recruitment teams.",
+          "category": "SaaS Product Development"
         },
         {
-          "title": "Project placeholder 03",
+          "title": "InvoiceIQ",
           "image": "home-work-03",
-          "description": "Placeholder. Reserved for an AI or automation engagement, with the outcome kept concrete — hours removed, errors reduced, cycle time cut — wherever the client can verify it."
+          "description": "An intelligent invoice processing system that extracts financial data, validates entries and routes exceptions for human approval.",
+          "category": "AI & Business Process Automation"
         }
       ]
-    },
+    } satisfies Extract<PageSection, { kind: "projects" }>] : []),
     {
       "kind": "media",
       "id": "research-direction",
       "title": "Our ambitions extend beyond Earth.",
       "copy": [
-        "Today, we build software and AI systems for businesses. Our long-term goal is to bring that engineering experience to space research."
+        "We started Vector Space Dynamics with a vision that reaches far beyond the software we build today. Every product we engineer, every system we connect and every problem we solve brings us closer to our long-term ambition of contributing to space exploration through technology."
       ],
       "image": "home-research",
       "position": "right"
@@ -146,13 +147,14 @@ export default {
     {
       "kind": "enquiry",
       "id": "project-enquiry",
-      "title": "Tell us what is slowing you down. We will tell you what it would take.",
+      "title": "Let's talk about your next move.",
       "copy": [
-        "A short description is enough to start: what the business does, what is still being done by hand, and roughly when you need it fixed. What comes back is questions and a view on the approach — including when the honest answer is that you do not need us."
+        "Tell us what you're building, improving or trying to solve. We'll review your requirements and come back with a recommended approach and practical next steps."
       ],
       "form": {
-        "briefLabel": "What is still being done by hand?",
-        "error": "That did not send. Please try again, or email us directly."
+        "briefLabel": "Project details",
+        "error": "Your enquiry could not be delivered. Please try again later.",
+        "note": "A short description is all we need to get started."
       }
     }
   ]

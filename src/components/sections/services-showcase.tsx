@@ -184,6 +184,7 @@ export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
         },
       });
 
+      triggerRef.current = tl.scrollTrigger ?? null;
       if (ring) {
         tl.to(
           ring,
@@ -230,7 +231,7 @@ export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
 
   if (!scenes.length) return null;
 
-  if (mode === 'static' || scenes.length < 2) {
+  if (mode !== 'pinned' || scenes.length < 2) {
     return (
       <section className="section scheme-dark services-stage-section" aria-label="Capabilities">
         <div className="services-mobile-list">

@@ -21,7 +21,7 @@ function Photo({ image, className, priority = false }: { image: PhotoKey; classN
   const asset: PhotoAsset = photographs[image];
   const imgProps = {
     src: asset.src,
-    alt: asset.alt,
+    alt: image.startsWith('home-') ? '' : asset.alt,
     width: asset.width,
     height: asset.height,
     className,
@@ -49,9 +49,7 @@ export function Hero({ id, title, copy, image, actions, variant, fade }: Block<'
   return <section data-motion-section={id} className={`section hero hero--${variant} scheme-${centered ? 'dark' : 'space'}`} aria-labelledby={id}>
     <div className={`hero-media section-media hero-media--${fade}`}><Photo image={image} priority /></div>
     <div className={`site-container section-content relative flex flex-col ${centered ? 'items-center text-center' : 'items-start'}`}>
-      <h1 id={id} className={centered ? 'home-headline' : undefined}>{centered
-        ? title.split(/ (?=the team\b|have\.$)/).map((line, index) => <span key={line}>{index > 0 && ' '}{line}</span>)
-        : title}</h1>
+      <h1 id={id} className={centered ? 'home-headline' : undefined}>{title}</h1>
       <Copy paragraphs={copy} className="hero-description" />
       <div className="hero-actions">
         {actions.map(({ label, href }, index) =>
@@ -112,7 +110,7 @@ export function BentoIntro({ id, title, copy, action }: Block<'bento'>) {
   return (
     <Section headingId={id} className="service-intro-section">
       <div className="centered-heading">
-        <h2 id={id}>{title}</h2>
+        <h2 id={id === "capabilities" ? id + "-title" : id}>{title}</h2>
         <Copy paragraphs={copy} />
         <ButtonLink href={action.href} variant="outline">{action.label}</ButtonLink>
       </div>
@@ -122,12 +120,13 @@ export function BentoIntro({ id, title, copy, action }: Block<'bento'>) {
 
 export function BentoShowcase({ items }: Block<'bento'>) {
   const scenes: ServiceScene[] = items.map((item) => ({
-    id: item.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+    id: item.action.href.split('/').pop()!,
     title: item.title,
     description: item.description,
     cta: item.action,
     visual: {
       type: 'image',
+      alt: '',
       imageKey: item.image,
     },
   }));
@@ -141,21 +140,6 @@ export function Bento(props: Block<'bento'>) {
   </>;
 }
 
-const PARTNER_PILLARS = [
-  {
-    title: 'Cloud & Infrastructure',
-    description: 'Production hosting, storage, observability and security reviews coordinated under one deployment pipeline.',
-  },
-  {
-    title: 'AI & Model Providers',
-    description: 'Evaluation harnesses, fallback routing and human approval gates so automation stays predictable in live use.',
-  },
-  {
-    title: 'ERP, Payments & Compliance',
-    description: 'Accounting, inventory and payment integrations wired once and reconciled without manual exports.',
-  },
-] as const;
-
 export function Partners({ id, title, copy, marks, variant, note }: Block<'partners'>) {
   const isHomeShowcase = variant === 'row';
   return <Section headingId={id} tone="light" className="section--medium">
@@ -167,15 +151,7 @@ export function Partners({ id, title, copy, marks, variant, note }: Block<'partn
       <PartnerMarks variant={variant} marks={marks} />
       {isHomeShowcase && (
         <div className="partners-showcase-extra">
-          <div className="partners-pillars">
-            {PARTNER_PILLARS.map((pillar) => (
-              <article key={pillar.title} className="partners-pillar">
-                <h3>{pillar.title}</h3>
-                <p>{pillar.description}</p>
-              </article>
-            ))}
-          </div>
-          <ButtonLink href="/partners" variant="outline">Explore partners</ButtonLink>
+          <ButtonLink href="/partners" variant="outline">Explore our collaborations</ButtonLink>
         </div>
       )}
       {note && <p className="partners-note prose-width">{note}</p>}
@@ -215,11 +191,13 @@ export function Projects({ id, title, copy, action, items }: Block<'projects'>) 
         <div className="intro-copy"><h2 id={id}>{title}</h2><Copy paragraphs={copy} /></div>
         {action && <ButtonLink href={action.href} variant="outline">{action.label}</ButtonLink>}
       </div>
+      {id === "selected-work" && <p>Preview only. These three illustrative projects are fictional.</p>}
       <div className="project-grid">
         {items.map(item => <article className="project" key={item.title}>
           {item.image
             ? <div className="project-media"><Photo image={item.image} /></div>
             : <img src={projectPlaceholder} alt="" width={640} height={360} loading="lazy" />}
+          {item.category && <><p>Illustrative project</p><p>{item.category}</p></>}
           <FeatureCopy {...item} />
         </article>)}
       </div>
@@ -229,7 +207,7 @@ export function Projects({ id, title, copy, action, items }: Block<'projects'>) 
 
 export function MediaFeature({ id, title, copy, image, position }: Block<'media'>) {
   if (id === 'research-direction') {
-    return <OurVisionSection id={id} />;
+    return <OurVisionSection id={id} title={title} body={copy.join(" ")} />;
   }
 
   const content = <div className={`split research research--image-${position}`}>
@@ -254,11 +232,11 @@ export function Enquiry({ id, title, copy, form, lead }: Block<'enquiry'>) {
   >
     <div className="split enquiry">
       <div className="intro-copy enquiry-intro">
-        <Heading id={id} className="enquiry-heading">{title}</Heading>
+        <Heading id={id === "project-enquiry" ? id + "-title" : id} className="enquiry-heading">{title}</Heading>
         <Copy paragraphs={copy} />
       </div>
       <div className="enquiry-glass">
-        <ContactForms kind="enquiry" copy={form} />
+        <ContactForms kind="enquiry" home={id === "project-enquiry"} copy={form} />
       </div>
     </div>
   </Section>;

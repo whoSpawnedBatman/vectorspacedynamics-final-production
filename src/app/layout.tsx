@@ -1,13 +1,13 @@
 import type { ReactNode } from 'react';
-import { Geist } from 'next/font/google';
+import localFont from 'next/font/local';
 import { PageTransitionProvider } from '../components/animations/page-transition';
 import { SmoothScroll } from '../components/animations/smooth-scroll';
 import { fontFaceRules } from '../components/ui/site-assets';
 import '../styles/globals.css';
 
-const geist = Geist({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+const geist = localFont({
+  src: '../../public/fonts/geist-latin.woff2',
+  weight: '100 900',
   variable: '--font-geist-sans',
   display: 'swap',
 });

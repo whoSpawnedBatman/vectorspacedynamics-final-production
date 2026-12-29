@@ -2447,3 +2447,10 @@ textarea::placeholder {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.hero.hero--home { height: auto; min-height: 100svh; padding-top: max(108px, 16svh); }
+.hero--home .home-headline { display: block; text-wrap: balance; }
+.hero--home .hero-description { grid-column: 1 / -1; max-width: 72ch; }
+.hero--home .hero-actions { grid-column: 1 / -1; justify-self: start; justify-content: flex-start; flex-wrap: wrap; }
+#capabilities, #project-enquiry { scroll-margin-top: calc(var(--nav-height) + 12px); }
+.our-vision__content .sliding-btn { margin-top: var(--space-24); }

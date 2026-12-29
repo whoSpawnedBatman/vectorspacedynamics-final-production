@@ -6,7 +6,8 @@ type Tone = 'dark' | 'light' | 'amber';
 export function Section({ children, headingId, tone = 'dark', className = '', backdrop }: {
   children: ReactNode; headingId: string; tone?: Tone; className?: string; backdrop?: ReactNode;
 }) {
-  return <section aria-labelledby={headingId} data-motion-section={headingId} className={`section scheme-${tone} ${className}`}>
+  const sectionId = ["capabilities", "project-enquiry"].includes(headingId) ? headingId : undefined;
+  return <section id={sectionId} aria-labelledby={sectionId ? headingId + "-title" : headingId} data-motion-section={headingId} className={`section scheme-${tone} ${className}`}>
     {backdrop}
     <div className="site-container section-content">{children}</div>
   </section>;
