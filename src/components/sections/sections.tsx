@@ -261,8 +261,7 @@ export function FeatureList(section: Block<'features'>) {
       <SplitHeading id={id} title={title} copy={copy} />
       {variant === 'illustrated'
         ? <div className="illustrated-list">{section.items.map(item =>
-          <article className="split illustrated-row" key={item.title}>
-            <Photo image={item.image} className="illustration" />
+          <article className="illustrated-row" key={item.title}>
             <div className="illustrated-copy">
               <FeatureCopy title={item.title} description={item.description} />
               {item.examples?.length ? (
