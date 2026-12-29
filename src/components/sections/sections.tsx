@@ -244,7 +244,7 @@ export function Enquiry({ id, title, copy, form, lead }: Block<'enquiry'>) {
         <Copy paragraphs={copy} />
       </div>
       <div className="enquiry-glass">
-        <ContactForms kind="enquiry" home={id === "project-enquiry"} copy={form} />
+        <ContactForms kind="enquiry" home={id === "project-enquiry" || id === "capabilities-3"} copy={form} />
       </div>
     </div>
   </Section>;
@@ -265,6 +265,12 @@ export function FeatureList(section: Block<'features'>) {
             <Photo image={item.image} className="illustration" />
             <div className="illustrated-copy">
               <FeatureCopy title={item.title} description={item.description} />
+              {item.examples?.length ? (
+                <div className="service-examples">
+                  <h4>What we build</h4>
+                  <ul>{item.examples.map(example => <li key={example}>{example}</li>)}</ul>
+                </div>
+              ) : null}
               <ButtonLink href={item.action.href} variant="text">{item.action.label}</ButtonLink>
             </div>
           </article>)}</div>

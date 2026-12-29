@@ -3,8 +3,8 @@ import type { PhotoKey } from '../content/media';
 export type Action = { label: string; href: string };
 export type Intro = { title: string; copy: string[] };
 export type Item = { title: string; description: string; image?: PhotoKey; category?: string };
-export type IllustratedItem = Item & { image: PhotoKey; action: Action };
-export type EnquiryCopy = { briefLabel: string; error: string; note?: string };
+export type IllustratedItem = Item & { image: PhotoKey; action: Action; examples?: string[] };
+export type EnquiryCopy = { briefLabel: string; submitLabel?: string; error: string; note?: string };
 export type TestimonialItem = {
   quote: string;
   author: string;

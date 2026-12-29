@@ -14,7 +14,7 @@ export function ContactForms(props: Props) {
 
   const home = isEnquiry && props.home;
   const [status, setStatus] = useState('');
-  const label = home ? 'Discuss my project' : formCopy.enquirySend;
+  const label = home ? (props.copy.submitLabel ?? 'Discuss my project') : formCopy.enquirySend;
 
   const validate = () => {
     const form = formRef.current;

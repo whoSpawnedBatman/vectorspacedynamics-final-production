@@ -21,11 +21,11 @@ const MENU_CONFIG: Record<MenuKey, { width: number }> = {
 };
 
 const CAPABILITY_PHOTOS: Record<string, PhotoKey> = {
-  '/capabilities/ai-and-automation': 'home-cap-ai',
-  '/capabilities/custom-software': 'home-cap-software',
-  '/capabilities/saas-products': 'home-cap-saas',
-  '/capabilities/erp-and-crm': 'home-cap-erp',
-  '/capabilities/websites-and-digital-platforms': 'home-cap-web',
+  '/services/ai-automation': 'home-cap-ai',
+  '/services/custom-software-development': 'home-cap-software',
+  '/services/saas-development': 'home-cap-saas',
+  '/services/erp-crm': 'home-cap-erp',
+  '/services/web-development': 'home-cap-web',
 };
 
 const WORK_CARDS: { title: string; description: string; href: string; photo: PhotoKey }[] = [
@@ -44,7 +44,7 @@ const WORK_CARDS: { title: string; description: string; href: string; photo: Pho
 ];
 
 const COMPANY_LINKS = [
-  { label: 'All capabilities', href: '/capabilities' },
+  { label: 'All services', href: '/services' },
   { label: 'Partners', href: '/partners' },
   { label: 'Careers', href: '/careers' },
   { label: 'About', href: '/about' },
@@ -195,7 +195,7 @@ export function SiteNav({ logo }: { logo: string }) {
                 onFocus={() => openMenu('capabilities')}
                 onClick={() => (activeMenu === 'capabilities' ? closeAll() : openMenu('capabilities'))}
               >
-                <span>Capabilities</span>
+                <span>Services</span>
                 <svg className="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M2.5 4.5 6 8l3.5-3.5" />
                 </svg>
@@ -445,7 +445,7 @@ export function SiteNav({ logo }: { logo: string }) {
               transition={{ duration: reduce ? 0.12 : 0.24, ease }}
             >
               <div className="nav-mobile-group">
-                <div className="nav-mobile-heading">Capabilities</div>
+                <div className="nav-mobile-heading">Services</div>
                 <div className="nav-mobile-links">
                   {capabilityLinks.map(([title, href]) => (
                     <TransitionLink key={href} href={href} onClick={closeAll}>

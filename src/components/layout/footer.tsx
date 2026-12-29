@@ -6,14 +6,14 @@ import { logoSource } from '../ui/site-assets';
 
 const homeGroups = [
   { title: 'Services', links: [
-    ['Custom Software Development', '/capabilities/custom-software'],
-    ['AI & Automation', '/capabilities/ai-and-automation'],
-    ['SaaS Development', '/capabilities/saas-products'],
-    ['ERP & CRM Solutions', '/capabilities/erp-and-crm'],
-    ['Web Development', '/capabilities/websites-and-digital-platforms'],
+    ['Custom Software Development', '/services/custom-software-development'],
+    ['AI & Automation', '/services/ai-automation'],
+    ['SaaS Development', '/services/saas-development'],
+    ['ERP & CRM Solutions', '/services/erp-crm'],
+    ['Web Development', '/services/web-development'],
   ] },
   { title: 'Company', links: [['About Us', '/about'], ['Our Partners', '/partners'], ['Careers', '/careers'], ['Contact Us', '/contact']] },
-  { title: 'Resources', links: [['FAQs', '/capabilities/erp-and-crm#capabilities--erp-and-crm-2']] },
+  { title: 'Resources', links: [['FAQs', '/services/erp-crm#capabilities--erp-and-crm-2']] },
 ];
 
 export function SiteFooter({ home = false }: { home?: boolean }) {

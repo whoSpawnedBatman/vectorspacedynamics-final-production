@@ -233,7 +233,7 @@ export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
 
   if (mode !== 'pinned' || scenes.length < 2) {
     return (
-      <section className="section scheme-dark services-stage-section" aria-label="Capabilities">
+      <section className="section scheme-dark services-stage-section" aria-label="Services">
         <div className="services-mobile-list">
           {scenes.map((scene, index) => (
             <article key={scene.id} className="services-mobile-card">
@@ -257,7 +257,7 @@ export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
   const activeScene = scenes[activeIndex] ?? scenes[0];
 
   return (
-    <section className="section scheme-dark services-stage-section" aria-label="Capabilities">
+    <section className="section scheme-dark services-stage-section" aria-label="Services">
       <div ref={stageRef} className="services-split-stage">
         <div className="services-left-panel">
           <div className="services-left-top">

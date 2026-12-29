@@ -18,15 +18,15 @@ export const topNavigation = [
 ] as const;
 
 export const capabilityLinks = [
-  ['AI and Automation', '/capabilities/ai-and-automation', 'Intelligent workflows and automation'],
-  ['Custom Software', '/capabilities/custom-software', 'Internal tools built around your operations'],
-  ['SaaS Products', '/capabilities/saas-products', 'From product idea to launched product'],
-  ['ERP and CRM', '/capabilities/erp-and-crm', 'Systems that fit how you work'],
-  ['Websites and Digital Platforms', '/capabilities/websites-and-digital-platforms', 'Sites, portals and platforms'],
+  ['AI and Automation', '/services/ai-automation', 'Intelligent workflows and automation'],
+  ['Custom Software', '/services/custom-software-development', 'Internal tools built around your operations'],
+  ['SaaS Products', '/services/saas-development', 'From product idea to launched product'],
+  ['ERP and CRM', '/services/erp-crm', 'Systems that fit how you work'],
+  ['Websites and Digital Platforms', '/services/web-development', 'Sites, portals and platforms'],
 ] as const;
 
 export const footerGroups = [
-  { title: 'Capabilities', links: [
+  { title: 'Services', links: [
     ['AI and automation', capabilityLinks[0][1]], ['Custom software', capabilityLinks[1][1]],
     ['SaaS products', capabilityLinks[2][1]], ['ERP and CRM', capabilityLinks[3][1]],
     ['Websites and platforms', capabilityLinks[4][1]],
@@ -35,7 +35,7 @@ export const footerGroups = [
   { title: 'Legal', links: [['Privacy policy', '#'], ['Terms of service', '#']] },
 ] as const;
 
-export const brand = { homeLabel: 'Home', navbarLabel: 'Main navigation', footerLabel: 'Footer navigation', capabilitiesLabel: 'Capabilities', openMenuLabel: 'Open navigation menu', closeMenuLabel: 'Close navigation menu', logoFile: '6a867bf8f2c6aa13446fad58_company-logo.svg', copyright: 'Vector Space Dynamics. All rights reserved.', signupCopy: 'A short conversation, then a written view on your project.' } as const;
+export const brand = { homeLabel: 'Home', navbarLabel: 'Main navigation', footerLabel: 'Footer navigation', capabilitiesLabel: 'Services', openMenuLabel: 'Open navigation menu', closeMenuLabel: 'Close navigation menu', logoFile: '6a867bf8f2c6aa13446fad58_company-logo.svg', copyright: 'Vector Space Dynamics. All rights reserved.', signupCopy: 'A short conversation, then a written view on your project.' } as const;
 
 export const socialMarks = [{ label: 'LinkedIn', src: '/icons/social-linkedin.svg' }, { label: 'X', src: '/icons/social-x.svg' }, { label: 'GitHub', src: '/icons/social-github.svg' }] as const;
 

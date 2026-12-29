@@ -15,12 +15,12 @@ import type { PageContent } from '../../types/types';
 
 export const pages: Record<string, PageContent> = {
   '/': page0,
-  '/capabilities': page1,
-  '/capabilities/ai-and-automation': page2,
-  '/capabilities/custom-software': page3,
-  '/capabilities/saas-products': page4,
-  '/capabilities/erp-and-crm': page5,
-  '/capabilities/websites-and-digital-platforms': page6,
+  '/services': page1,
+  '/services/ai-automation': page2,
+  '/services/custom-software-development': page3,
+  '/services/saas-development': page4,
+  '/services/erp-crm': page5,
+  '/services/web-development': page6,
   '/selected-work': page7,
   '/about': page8,
   '/contact': page9,

@@ -20,7 +20,7 @@ export default {
           "href": "#project-enquiry"
         },
         {
-          "label": "Explore our capabilities",
+          "label": "Explore our services",
           "href": "#capabilities"
         }
       ],
@@ -41,11 +41,11 @@ export default {
       "id": "capabilities",
       "title": "From the interface to the infrastructure.",
       "copy": [
-        "We engineer digital products, automate business processes and connect enterprise systems. Across five core capabilities, our expertise covers everything from the platforms your customers interact with to the technology that powers your operations."
+        "We engineer digital products, automate business processes and connect enterprise systems. Across five core services, our expertise covers everything from the platforms your customers interact with to the technology that powers your operations."
       ],
       "action": {
-        "label": "Explore all five capabilities",
-        "href": "/capabilities"
+        "label": "Explore all five services",
+        "href": "/services"
       },
       "items": [
         {
@@ -54,7 +54,7 @@ export default {
           "image": "home-cap-software",
           "action": {
             "label": "Explore custom software",
-            "href": "/capabilities/custom-software"
+            "href": "/services/custom-software-development"
           }
         },
         {
@@ -63,7 +63,7 @@ export default {
           "image": "home-cap-ai",
           "action": {
             "label": "Explore AI automation",
-            "href": "/capabilities/ai-and-automation"
+            "href": "/services/ai-automation"
           }
         },
         {
@@ -72,7 +72,7 @@ export default {
           "image": "home-cap-saas",
           "action": {
             "label": "Explore SaaS development",
-            "href": "/capabilities/saas-products"
+            "href": "/services/saas-development"
           }
         },
         {
@@ -81,7 +81,7 @@ export default {
           "image": "home-cap-erp",
           "action": {
             "label": "Explore ERP & CRM solutions",
-            "href": "/capabilities/erp-and-crm"
+            "href": "/services/erp-crm"
           }
         },
         {
@@ -90,7 +90,7 @@ export default {
           "image": "home-cap-web",
           "action": {
             "label": "Explore web development",
-            "href": "/capabilities/websites-and-digital-platforms"
+            "href": "/services/web-development"
           }
         }
       ]

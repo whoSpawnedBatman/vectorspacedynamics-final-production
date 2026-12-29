@@ -1267,6 +1267,30 @@ textarea::placeholder {
   object-fit: cover;
 }
 
+.service-examples {
+  margin-top: 1.25rem;
+  line-height: 1.5;
+}
+.service-examples h4 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.service-examples ul {
+  list-style: disc;
+  margin-top: .5rem;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: .25rem;
+}
+.illustrated-copy:has(.service-examples) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.service-examples + .button {
+  max-width: 100%;
+  white-space: normal;
+}
+
 .illustrated-copy>.button {
   margin-top: var(--element-large);
 }
