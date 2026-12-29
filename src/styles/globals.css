@@ -2448,10 +2448,6 @@ textarea::placeholder {
   }
 }
 
-.hero.hero--home { height: auto; min-height: 100svh; padding-top: max(108px, 16svh); }
-.hero--home .home-headline { display: block; text-wrap: balance; }
-.hero--home .hero-description { grid-column: 1 / -1; max-width: 72ch; }
-.hero--home .hero-actions { grid-column: 1 / -1; justify-self: start; justify-content: flex-start; flex-wrap: wrap; }
 .footer-intro > p { max-width: 42ch; }
 .footer-signup:has(h2) { display: grid; gap: 16px; justify-items: center; }
 .footer-signup h2 { font-size: 1.5rem; line-height: 1.2; }
