@@ -2175,8 +2175,10 @@ textarea::placeholder {
 }
 .hero--home .home-headline {
   grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: subgrid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
   width: 100%;
   max-width: none;
   margin: 0;
@@ -2184,9 +2186,6 @@ textarea::placeholder {
   letter-spacing: var(--tracking-display);
 }
 .home-headline span { white-space: nowrap; }
-.home-headline span:first-child { grid-column: 1 / -1; }
-.home-headline span:nth-child(2) { grid-column: 2 / 4; }
-.home-headline span:last-child { grid-column: 3; }
 .hero--home .hero-description {
   grid-column: 3;
   max-width: 100%;
