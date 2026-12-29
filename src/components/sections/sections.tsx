@@ -49,7 +49,15 @@ export function Hero({ id, title, copy, image, actions, variant, fade }: Block<'
   return <section data-motion-section={id} className={`section hero hero--${variant} scheme-${centered ? 'dark' : 'space'}`} aria-labelledby={id}>
     <div className={`hero-media section-media hero-media--${fade}`}><Photo image={image} priority /></div>
     <div className={`site-container section-content relative flex flex-col ${centered ? 'items-center text-center' : 'items-start'}`}>
-      <h1 id={id} className={centered ? 'home-headline' : undefined}>{title}</h1>
+      <h1 id={id} className={centered ? 'home-headline' : undefined}>
+        {centered && title === 'We build the software your customers use and your business runs on.' ? (
+          <>
+            <span>We build the software your </span>
+            <span>customers use and your </span>
+            <span>business runs on.</span>
+          </>
+        ) : title}
+      </h1>
       <Copy paragraphs={copy} className="hero-description" />
       <div className="hero-actions">
         {actions.map(({ label, href }, index) =>
