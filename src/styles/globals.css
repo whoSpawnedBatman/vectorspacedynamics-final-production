@@ -978,7 +978,7 @@ textarea::placeholder {
 .footer-groups {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: center;
+  align-items: start;
   gap: 40px 32px;
   text-align: center;
 }
@@ -2183,10 +2183,10 @@ textarea::placeholder {
   font: var(--fw-medium) var(--text-display)/var(--lh-display) var(--font-heading);
   letter-spacing: var(--tracking-display);
 }
-.home-headline span { white-space: nowrap; }
+.home-headline span { white-space: normal; text-wrap: balance; }
 .home-headline span:first-child { grid-column: 1 / -1; }
 .home-headline span:nth-child(2) { grid-column: 2 / 4; }
-.home-headline span:last-child { grid-column: 3; }
+.home-headline span:last-child { grid-column: 2 / 4; justify-self: end; }
 .hero--home .hero-description {
   grid-column: 3;
   max-width: 100%;
@@ -2448,9 +2448,27 @@ textarea::placeholder {
   }
 }
 
-.hero.hero--home { height: auto; min-height: 100svh; padding-top: max(108px, 16svh); }
-.hero--home .home-headline { display: block; text-wrap: balance; }
-.hero--home .hero-description { grid-column: 1 / -1; max-width: 72ch; }
-.hero--home .hero-actions { grid-column: 1 / -1; justify-self: start; justify-content: flex-start; flex-wrap: wrap; }
+.hero.hero--home { height: auto; min-height: 100svh; }
+.hero--home .hero-actions { flex-wrap: wrap; }
+@media (min-width: 701px) {
+  .hero--home > .site-container { container-type: inline-size; }
+  .hero--home .home-headline {
+    font-size: min(var(--text-display), 4.85cqw);
+    grid-template-columns: 16% 22% 62%;
+  }
+  .hero--home .home-headline span:nth-child(2) { grid-column: 2 / -1; }
+  .hero--home .home-headline span:last-child { grid-column: 3; justify-self: start; }
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  .hero--home .hero-description { grid-column: 2 / -1; }
+}
+@media (max-width: 700px) {
+  .hero--home .home-headline { display: block; text-wrap: balance; }
+  .hero--home .home-headline span { display: inline; }
+}
+.footer-intro > p { max-width: 42ch; }
+.footer-signup:has(h2) { display: grid; gap: 16px; justify-items: center; }
+.footer-signup h2 { font-size: 1.5rem; line-height: 1.2; }
+.service-panel-body h3 { text-wrap: balance; }
 #capabilities, #project-enquiry { scroll-margin-top: calc(var(--nav-height) + 12px); }
 .our-vision__content .sliding-btn { margin-top: var(--space-24); }
