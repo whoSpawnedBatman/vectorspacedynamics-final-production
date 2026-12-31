@@ -2,23 +2,22 @@ import type { PageContent } from '../../types/types';
 
 export default {
   "meta": {
-    "title": "Custom Software Development | VSD",
-    "description": "Custom internal tools and business software built around your operations, replacing spreadsheets and off-the-shelf workarounds."
+    "title": "Custom Software Development | Vector Space Dynamics",
+    "description": "Plan a custom dashboard, HR system or customer portal with Vector Space Dynamics. See how we handle permissions, data migration and handover."
   },
   "blocks": [
     {
       "kind": "hero",
       "id": "capabilities--custom-software-1",
-      "title": "Software built around the process you actually run.",
+      "title": "Custom software built around your business.",
       "copy": [
-        "When a spreadsheet has become the business, we replace it with an internal tool that keeps jobs, approvals and history in one place.",
-        "Every build is shaped around how your team actually handles daily work and exceptions, so nobody has to invent new workarounds on day one."
+        "We build order trackers, approval tools and customer portals that follow your business rules and connect to the software you already use."
       ],
       "image": "route-cap-software",
       "actions": [
         {
-          "label": "Discuss a project",
-          "href": "/contact"
+          "label": "Discuss your project",
+          "href": "/contact?service=custom-software-development"
         }
       ],
       "variant": "viewport",
@@ -27,42 +26,42 @@ export default {
     {
       "kind": "features",
       "id": "capabilities--custom-software-2",
-      "title": "Understand, define, build, improve.",
+      "title": "What would you like to manage in one place?",
       "copy": [
-        "A practical sequence that replaces guesswork with working software your team can test against real jobs early."
+        "Start with the work that moves between teams. Here are four ways to give everyone the information they need."
       ],
       "variant": "two",
       "items": [
         {
-          "title": "Understand the real process",
-          "description": "We sit down with the people running the work today and map every handoff, approval and undocumented workaround before writing a line of code."
+          "title": "Orders and inventory",
+          "description": "Track orders from purchase to dispatch. Flag stock shortages before a team promises delivery."
         },
         {
-          "title": "Define the smallest useful scope",
-          "description": "We agree on the focused first release that removes the heaviest manual bottleneck, keeping nice-to-haves out of the way until core operations are solid."
+          "title": "HR and training systems",
+          "description": "Manage onboarding, leave approvals and training records. Give managers a view of outstanding tasks."
         },
         {
-          "title": "Build in short releases",
-          "description": "We ship working slices on real operational data so your team can react to actual screens and edge cases while the system is still taking shape."
+          "title": "Customer and vendor portals",
+          "description": "Let customers check progress and suppliers upload documents without chasing updates by email."
         },
         {
-          "title": "Improve from daily use",
-          "description": "Launch is the start of feedback, not the end of responsibility. We tighten the rough edges daily use exposes and add what the business genuinely earns next."
+          "title": "Internal tools and dashboards",
+          "description": "Route requests to the right reviewer and show who approved each change, when and why."
         }
       ]
     },
     {
       "kind": "features",
       "id": "capabilities--custom-software-ownership",
-      "title": "What stays maintainable after launch.",
+      "title": "How we move your team onto the new system",
       "copy": [
-        "Internal software outlives the first project team. We structure the codebase, data and permissions so your business owns it cleanly."
+        "We map one real job, test it with your team and use the exceptions you uncover to shape the next release."
       ],
       "variant": "ruled",
       "items": [
         {
           "title": "Roles, approvals and history",
-          "description": "Every change records who made it and when, with permissions matched to how managers, operators and finance actually split responsibility."
+          "description": "Decide who can submit, review and approve changes. Keep a record of key decisions for managers and finance."
         },
         {
           "title": "Structured data migration",
@@ -70,17 +69,25 @@ export default {
         },
         {
           "title": "Clear integrations",
-          "description": "Accounting, email, ERPs and customer portals connect through documented interfaces rather than fragile one-off scripts."
+          "description": "Define what accounting tools, ERP systems and customer portals exchange and which system owns each record."
         },
         {
           "title": "Documentation and handover",
-          "description": "Clean repositories, setup notes and runbooks so your own engineers — or ours — can pick up changes safely a year from now."
+          "description": "Setup notes, source code and operating instructions help your engineers maintain the system after launch."
         }
       ]
     },
     {
-      "kind": "contact-prompt",
-      "id": "capabilities--custom-software-3"
+      "kind": "cta",
+      "id": "capabilities--custom-software-3",
+      "title": "Where does work get stuck?",
+      "copy": [
+        "Tell us how a request moves through your team today, who approves it and where people have to enter the same details twice."
+      ],
+      "action": {
+        "label": "Discuss your project",
+        "href": "/contact?service=custom-software-development"
+      }
     }
   ]
 } satisfies PageContent;

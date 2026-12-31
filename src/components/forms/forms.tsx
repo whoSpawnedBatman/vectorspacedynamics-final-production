@@ -1,62 +1,82 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import { formCopy } from '../../content/forms';
 import type { EnquiryCopy } from '../../types/types';
 import FoldSend from '../ui/fold-send';
 
-type Props = { kind: 'enquiry'; home?: boolean; copy: EnquiryCopy } | { kind: 'footer' };
-
-export function ContactForms(props: Props) {
-  const [attempted, setAttempted] = useState(false);
+export function ContactForms({ copy, careers }: { copy: EnquiryCopy; careers: boolean }) {
   const formRef = useRef<HTMLFormElement>(null);
-  const isEnquiry = props.kind === 'enquiry';
-
-  const home = isEnquiry && props.home;
   const [status, setStatus] = useState('');
-  const label = home ? (props.copy.submitLabel ?? 'Discuss my project') : formCopy.enquirySend;
+  const [sending, setSending] = useState(false);
+  const label = copy.submitLabel ?? 'Discuss my project';
+  const placeholder = careers ? 'Role, experience and portfolio link' : 'Tell us about your idea, challenge or goals.';
 
   const validate = () => {
     const form = formRef.current;
-    if (!form) return true;
+    if (!form || sending) return false;
+    for (const field of form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[required]')) {
+      field.setCustomValidity(field.value.trim() ? '' : 'Please fill in this field.');
+    }
     return form.reportValidity();
   };
 
   const handleSend = async () => {
-    setAttempted(false);
-    if (home && formRef.current) {
-      setStatus('Sending your enquiry…');
-      const response = await fetch('/api/project-enquiry', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(formRef.current))),
-      });
-      if (response.ok && (await response.json()).delivered === true) return;
+    const form = formRef.current;
+    if (!form) throw new Error(copy.error);
+
+    const fields = new FormData(form);
+    if (careers) {
+      fields.set('project-brief', 'Careers enquiry: ' + fields.get('project-brief'));
+    } else if (window.location.pathname === '/contact') {
+      const service = new URLSearchParams(window.location.search).get('service');
+      if (service) fields.set('service', service);
     }
-    throw new Error(isEnquiry ? props.copy.error : formCopy.signupError);
+
+    setSending(true);
+    setStatus('Sending your enquiry…');
+    const response = await fetch('/api/project-enquiry', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(fields)),
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!response.ok || (await response.json()).delivered !== true) throw new Error(copy.error);
   };
 
-  return <form ref={formRef} className={isEnquiry ? 'enquiry-form' : 'footer-form'} onSubmit={event => {
-    event.preventDefault();
-    if (home) formRef.current?.querySelector<HTMLButtonElement>("button.fold-send")?.click();
-    else setAttempted(true);
-  }}>
-    {isEnquiry ? <>
+  return (
+    <form
+      ref={formRef}
+      id="enquiry-form"
+      className="enquiry-form"
+      style={{ scrollMarginTop: 'calc(var(--nav-height, 80px) + 12px)' }}
+      onInput={event => {
+        const field = event.target;
+        if (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement) {
+          field.setCustomValidity('');
+        }
+        setStatus('');
+      }}
+      onSubmit={event => {
+        event.preventDefault();
+        event.currentTarget.querySelector<HTMLButtonElement>('button.fold-send')?.click();
+      }}
+    >
       <div className="enquiry-fields">
-        <label>{home ? 'Full name' : formCopy.nameLabel}<span aria-hidden="true"> *</span>
-          <input required name="name" autoComplete="name" placeholder={formCopy.namePlaceholder} />
+        <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: 'none' }} />
+        <label>Full name<span aria-hidden="true"> *</span>
+          <input required readOnly={sending} name="name" autoComplete="name" placeholder="Your name" />
         </label>
-        <label>{home ? 'Email address' : formCopy.emailLabel}<span aria-hidden="true"> *</span>
-          <input required type="email" name="email" autoComplete="email" placeholder={formCopy.emailPlaceholder} />
+        <label>Email address<span aria-hidden="true"> *</span>
+          <input required readOnly={sending} type="email" name="email" autoComplete="email" placeholder="you@company.com" />
         </label>
-        {home && <label>Company name
-          <input name="company" autoComplete="organization" placeholder="Your company or startup" />
+        {!careers && <label>Company name
+          <input readOnly={sending} name="company" autoComplete="organization" placeholder="Your company or startup" />
         </label>}
-        <label>{props.copy.briefLabel}<span aria-hidden="true"> *</span>
-          <textarea required name="project-brief" placeholder={home ? 'Tell us about your idea, challenge or goals.' : formCopy.briefPlaceholder} />
+        <label>{copy.briefLabel}<span aria-hidden="true"> *</span>
+          <textarea required readOnly={sending} name="project-brief" placeholder={placeholder} />
         </label>
       </div>
-      {home && <button type="submit" hidden aria-hidden="true" />}
+      <button type="submit" hidden aria-hidden="true" />
       <FoldSend
         className="fold-send--primary"
         label={label}
@@ -75,37 +95,18 @@ export function ContactForms(props: Props) {
         resetDelay={1700}
         onBeforeSend={validate}
         onSend={handleSend}
-        onSuccess={() => { setStatus('Your enquiry has been sent.'); formRef.current?.reset(); }}
-        onError={() => { setStatus(''); setAttempted(true); }}
+        onSuccess={() => {
+          setSending(false);
+          setStatus('Your enquiry has been sent.');
+          formRef.current?.reset();
+        }}
+        onError={() => {
+          setSending(false);
+          setStatus(copy.error);
+        }}
       />
-      {props.copy.note && <p className="form-note">{props.copy.note}</p>}
-    </> : <>
-      <input required type="email" name="email" autoComplete="email" aria-label={formCopy.signupLabel}
-        placeholder={formCopy.signupLabel} />
-      <FoldSend
-        className="fold-send--primary"
-        label={formCopy.signupSend}
-        pendingLabel="Sending"
-        successLabel="Subscribed"
-        retryLabel="Try again"
-        background="var(--button-fill)"
-        color="var(--button-label)"
-        successColor="#8cd8b6"
-        errorColor="#f29b91"
-        width={136}
-        height={42}
-        radius={12}
-        foldDuration={480}
-        flightDuration={570}
-        resetDelay={1700}
-        onBeforeSend={validate}
-        onSend={handleSend}
-        onError={() => setAttempted(true)}
-      />
-    </>}
-    {home && <p role="status">{attempted ? props.copy.error : status}</p>}
-    {!home && attempted && <p className="form-status" role="status">
-      {isEnquiry ? props.copy.error : formCopy.signupError}
-    </p>}
-  </form>;
+      {copy.note && <p className="form-note">{copy.note}</p>}
+      <p role="status">{status}</p>
+    </form>
+  );
 }

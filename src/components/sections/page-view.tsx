@@ -38,6 +38,12 @@ function renderSection(section: PageSection) {
 
 export function PageView({ page }: { page: PageContent }) {
   const blocks = page.blocks;
+  const hero = blocks[0];
+  const serviceAction = hero?.kind === 'hero'
+    ? hero.actions.find(action => action.href.startsWith('/contact?service='))
+    : undefined;
+  const projectForm = blocks.find(block => block.kind === 'enquiry' && block.id !== 'careers-apply');
+  const enquiryHref = projectForm ? '#enquiry-form' : serviceAction?.href;
   const rendered: React.ReactNode[] = [];
 
   for (let index = 0; index < blocks.length; index++) {
@@ -95,6 +101,6 @@ export function PageView({ page }: { page: PageContent }) {
   return <>
     <SiteNav logo={logoSource()} />
     <main id="main-content">{rendered}</main>
-    <SiteFooter home={blocks[0]?.id === "home-title"} />
+    <SiteFooter enquiryHref={enquiryHref} />
   </>;
 }

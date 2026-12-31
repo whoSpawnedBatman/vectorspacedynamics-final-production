@@ -2,23 +2,22 @@ import type { PageContent } from '../../types/types';
 
 export default {
   "meta": {
-    "title": "Websites and Digital Platforms | VSD",
-    "description": "Marketing sites, customer portals and web platforms engineered for speed, maintainability and the work that happens after the click."
+    "title": "Website & E-commerce Development | Vector Space Dynamics",
+    "description": "Explore business websites, e-commerce stores, booking platforms and self-service portals with editable content and integrations for your existing tools."
   },
   "blocks": [
     {
       "kind": "hero",
       "id": "capabilities--websites-and-digital-platforms-1",
-      "title": "The site is the easy part. What happens after the click is the work.",
+      "title": "Website development for your business.",
       "copy": [
-        "Marketing sites, customer portals and web platforms built for speed, and for whoever has to maintain them next.",
-        "Whether someone is reading your positioning or managing an active account, the experience should stay fast, clear and easy to keep current."
+        "We build company websites, online stores and customer portals. Connect enquiries to your CRM, bookings to your calendar and orders to your stock records."
       ],
       "image": "route-cap-web",
       "actions": [
         {
-          "label": "Discuss a project",
-          "href": "/contact"
+          "label": "Discuss your website",
+          "href": "/contact?service=web-development"
         }
       ],
       "variant": "viewport",
@@ -27,60 +26,68 @@ export default {
     {
       "kind": "features",
       "id": "capabilities--websites-and-digital-platforms-2",
-      "title": "What this covers.",
+      "title": "What kind of website do you need?",
       "copy": [
-        "Pick the area that matches your situation. Marketing sites and customer portals often share a brand, but they solve very different engineering problems."
+        "Choose the action you want visitors to take. We design the pages and connect the systems that handle what happens next."
       ],
       "variant": "ruled",
       "items": [
         {
-          "title": "Marketing sites",
-          "description": "Fast, well-structured pages with clean typography and responsive imagery that your team can update without waiting on a developer for every edit."
+          "title": "Business websites and landing pages",
+          "description": "Present your services, showcase a portfolio or run a campaign. Route enquiries to your CRM with the page they came from."
         },
         {
-          "title": "Customer portals",
-          "description": "Authenticated views for accounts, documents, orders and status in one place, cutting down the repetitive questions landing in your support inbox."
+          "title": "E-commerce websites",
+          "description": "Let customers browse products, pay online and track orders. Keep stock and order details in sync."
         },
         {
-          "title": "Platform engineering",
-          "description": "APIs, third-party integrations and data flows behind the interface, structured cleanly so new workflows can be added without reworking the front end."
+          "title": "Booking platforms",
+          "description": "Show available times, collect booking details and send confirmations when customers reserve a slot."
         },
         {
-          "title": "Performance and standards",
-          "description": "Page speed, semantic HTML, accessibility and search structure treated as baseline engineering requirements rather than a final checklist."
+          "title": "Content sites and customer portals",
+          "description": "Give staff a CMS to publish updates and customers a secure place to check requests or download documents."
         }
       ]
     },
     {
       "kind": "features",
       "id": "capabilities--websites-and-digital-platforms-delivery",
-      "title": "How we keep platforms easy to run.",
+      "title": "How your team manages the site after launch",
       "copy": [
-        "Most web platforms quietly fail six months after launch because small edits become fragile or slow. We build against that from the start."
+        "We plan for the updates your team makes regularly, from editing a course listing to publishing a new service page."
       ],
       "variant": "two",
       "items": [
         {
-          "title": "Content editing without fragility",
-          "description": "Structured content schemas and reusable sections let your team publish updates safely without breaking layout spacing or mobile views."
+          "title": "Editable page sections",
+          "description": "We set up reusable layouts for pages your team updates regularly, such as course listings and product collections."
         },
         {
-          "title": "Clean visual hierarchy",
-          "description": "Consistent typography, balanced spacing and restrained interactions keep the focus on your message and product instead of heavy decoration."
+          "title": "Clear paths to enquiry",
+          "description": "We place calls to action near the information a visitor needs to compare options, book or request a quote."
         },
         {
-          "title": "Responsive across real devices",
-          "description": "Every layout, image crop and navigation state is checked across desktop, tablet and mobile viewports before handover."
+          "title": "Mobile and desktop testing",
+          "description": "We check menus, forms and checkout steps at phone, tablet and desktop widths before handover."
         },
         {
           "title": "Straightforward handover",
-          "description": "You receive a clean codebase with clear setup instructions and zero lock-in to opaque page builders or unnecessary plugins."
+          "description": "We document how to edit content, manage user access and maintain the integrations that keep the site running."
         }
       ]
     },
     {
-      "kind": "contact-prompt",
-      "id": "capabilities--websites-and-digital-platforms-3"
+      "kind": "cta",
+      "id": "capabilities--websites-and-digital-platforms-3",
+      "title": "What should visitors be able to do?",
+      "copy": [
+        "Share your current site or a brief description of the one you need. Tell us what should happen after an enquiry, order or booking."
+      ],
+      "action": {
+        "label": "Discuss your website",
+        "href": "/contact?service=web-development"
+      }
     }
   ]
 } satisfies PageContent;

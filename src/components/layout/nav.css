@@ -284,8 +284,8 @@
 }
 
 .nav-mega-cards--single {
-  grid-template-columns: minmax(0, 1fr);
   width: 272px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .nav-visual-card {

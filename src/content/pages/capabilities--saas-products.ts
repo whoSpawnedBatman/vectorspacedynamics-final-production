@@ -2,23 +2,22 @@ import type { PageContent } from '../../types/types';
 
 export default {
   "meta": {
-    "title": "SaaS Product Development | VSD",
-    "description": "VSD designs and builds SaaS products from MVP to production: architecture, multi-tenancy, billing, and the workflows customers keep using."
+    "title": "SaaS Product Development | Vector Space Dynamics",
+    "description": "Scope your SaaS MVP with Vector Space Dynamics. Explore customer onboarding, multi-tenant workspaces, subscription billing and tools for your support team."
   },
   "blocks": [
     {
       "kind": "hero",
       "id": "capabilities--saas-products-1",
-      "title": "From an idea people want to the first release they pay for.",
+      "title": "SaaS development from MVP to paid plans.",
       "copy": [
-        "We build that release, including the parts founders usually meet late: accounts, billing, onboarding, and the path that keeps customers using it.",
-        "The goal is a clean, dependable foundation you can sell on immediately — and extend without throwing away the first year of engineering."
+        "We build subscription products around the first task your customers need to complete, from signing up to inviting their team and choosing a plan."
       ],
       "image": "route-cap-saas",
       "actions": [
         {
-          "label": "Discuss a project",
-          "href": "/contact"
+          "label": "Discuss your SaaS product",
+          "href": "/contact?service=saas-development"
         }
       ],
       "variant": "viewport",
@@ -27,36 +26,36 @@ export default {
     {
       "kind": "features",
       "id": "capabilities--saas-products-2",
-      "title": "What a first release actually needs.",
+      "title": "What belongs in your first release?",
       "copy": [
-        "The core product gets people interested; these foundations are what make it ready for paying accounts."
+        "Follow one customer from sign-up to the moment they get value. Build that journey first."
       ],
       "variant": "cards",
       "items": [
         {
-          "title": "Product architecture",
-          "description": "Multi-tenancy, roles, permissions and data model decided once, properly, so adding enterprise customers or new modules in year two is not a rewrite."
+          "title": "A focused MVP",
+          "description": "Test the core task with early users before committing to a longer feature list."
         },
         {
-          "title": "Billing and plans",
-          "description": "Subscriptions, trials, seat changes, upgrades and failed-payment recovery wired cleanly to the plan structure you intend to sell."
+          "title": "Team workspaces",
+          "description": "Give each business its own data, roles and invitations in a shared application."
         },
         {
-          "title": "Onboarding",
-          "description": "A focused first session designed so a new account reaches a useful result quickly without needing a hand-holding call or walkthrough demo."
+          "title": "Plans and subscriptions",
+          "description": "Handle trials, upgrades, renewals and failed payments so customers can manage their own plans."
         },
         {
-          "title": "Operational tooling",
-          "description": "Admin views, account inspection and support screens built early, so helping a paying customer does not require an engineer on standby."
+          "title": "Admin and analytics",
+          "description": "See where users stop during onboarding and give support staff tools to resolve account issues."
         }
       ]
     },
     {
       "kind": "features",
       "id": "capabilities--saas-products-foundation",
-      "title": "Built for year two, not just the demo.",
+      "title": "How the product grows after launch",
       "copy": [
-        "Good SaaS engineering stays quiet as usage grows. We build the operational habits in before launch day."
+        "As new customers join, your team needs to spot issues early and release changes without disrupting existing accounts."
       ],
       "variant": "ruled",
       "items": [
@@ -66,11 +65,11 @@ export default {
         },
         {
           "title": "Monitoring and error visibility",
-          "description": "Structured logs and alerts around core billing, signup and background jobs so issues surface before customers write in."
+          "description": "Track sign-up, subscription and payment failures so support staff can investigate a specific customer issue."
         },
         {
           "title": "Staged releases",
-          "description": "Preview environments and repeatable deployments so shipping new features weekly stays calm and predictable."
+          "description": "Test a release in a preview environment and agree how to roll back if a change affects existing accounts."
         },
         {
           "title": "Documentation for your next hire",
@@ -79,8 +78,16 @@ export default {
       ]
     },
     {
-      "kind": "contact-prompt",
-      "id": "capabilities--saas-products-3"
+      "kind": "cta",
+      "id": "capabilities--saas-products-3",
+      "title": "What should your first customer be able to do?",
+      "copy": [
+        "Describe the first task your product should solve, who will pay for it and what you want to test before launch."
+      ],
+      "action": {
+        "label": "Discuss your SaaS product",
+        "href": "/contact?service=saas-development"
+      }
     }
   ]
 } satisfies PageContent;

@@ -39,15 +39,15 @@ export const photographs = {
     "srcSet": webpSet("home-cap-software", [640, 960, 1280, 1920]),
     "sizes": "(max-width: 767px) 100vw, (max-width: 991px) 100vw, 50vw",
     "objectPosition": "center 40%",
-    "alt": "High-precision multi-axis CNC milling head machining custom tolerances.",
+    "alt": "Senior software engineer working at an ultrawide dark-mode monitor displaying code and system architecture diagrams.",
     "width": 1280,
-    "height": 1707
+    "height": 720
   },
   "home-cap-ai": {
     "src": "/media/home/home-cap-ai-1280.webp",
     "srcSet": webpSet("home-cap-ai", [640, 960, 1280, 1920]),
     "sizes": "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 25vw",
-    "alt": "Industrial robotic arm operating inside an automated manufacturing assembly cell.",
+    "alt": "Dark GPU compute server rack and optical fiber interconnects with subtle blue and amber status lights.",
     "width": 1280,
     "height": 720
   },
@@ -55,7 +55,7 @@ export const photographs = {
     "src": "/media/home/home-cap-saas-1280.webp",
     "srcSet": webpSet("home-cap-saas", [640, 960, 1280, 1920]),
     "sizes": "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 25vw",
-    "alt": "Product and engineering team collaborating across laptops and analytics views.",
+    "alt": "Two product engineers reviewing dark-mode analytics dashboards together on a laptop in a twilight glass studio.",
     "width": 1280,
     "height": 720
   },
@@ -63,7 +63,7 @@ export const photographs = {
     "src": "/media/home/home-cap-erp-1280.webp",
     "srcSet": webpSet("home-cap-erp", [640, 960, 1280, 1920]),
     "sizes": "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 25vw",
-    "alt": "High-bay industrial distribution warehouse aisle with organized pallet racking.",
+    "alt": "Curved ultrawide monitor on a minimalist dark walnut desk displaying connected enterprise system nodes.",
     "width": 1280,
     "height": 720
   },
@@ -71,7 +71,7 @@ export const photographs = {
     "src": "/media/home/home-cap-web-1280.webp",
     "srcSet": webpSet("home-cap-web", [640, 960, 1280, 1920]),
     "sizes": "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 25vw",
-    "alt": "Minimalist studio workstation with dual displays in low evening light.",
+    "alt": "Minimalist studio workstation with a matte monitor and smartphone showing dark-mode responsive web layouts.",
     "width": 1280,
     "height": 720
   },
@@ -123,8 +123,8 @@ export const photographs = {
     "src": "/media/routes/route-cap-overview-1920.webp",
     "srcSet": webpSet("route-cap-overview", [640, 960, 1280, 1920, 2560, 3840], "routes"),
     "sizes": "100vw",
-    "objectPosition": "center 50%",
-    "alt": "Commuters moving across the geometric concrete floor beneath the ribbed steel vault of Odenplan transit station.",
+    "objectPosition": "center 40%",
+    "alt": "Senior software engineer working at an ultrawide dark-mode monitor displaying code and system architecture diagrams.",
     "width": 1920,
     "height": 1080
   },
@@ -134,19 +134,19 @@ export const photographs = {
     "mobileSrcSet": "/media/routes/route-cap-ai-mobile-640.webp 640w, /media/routes/route-cap-ai-mobile-960.webp 960w",
     "sizes": "100vw",
     "objectPosition": "center 45%",
-    "alt": "Industrial robotic arm operating inside a modern automated assembly workcell.",
+    "alt": "Dark GPU compute server rack and optical fiber interconnects with subtle blue and amber status lights.",
     "width": 1920,
-    "height": 1280
+    "height": 1080
   },
   "route-cap-software": {
     "src": "/media/routes/route-cap-software-1920.webp",
     "srcSet": webpSet("route-cap-software", [640, 960, 1280, 1920, 2560, 3840], "routes"),
     "mobileSrcSet": "/media/routes/route-cap-software-mobile-640.webp 640w, /media/routes/route-cap-software-mobile-960.webp 960w",
     "sizes": "100vw",
-    "objectPosition": "center 50%",
-    "alt": "Enterprise server rack chassis inside a cool-lit data center room.",
+    "objectPosition": "center 40%",
+    "alt": "Senior software engineer working at an ultrawide dark-mode monitor displaying code and system architecture diagrams.",
     "width": 1920,
-    "height": 1278
+    "height": 1080
   },
   "route-cap-saas": {
     "src": "/media/routes/route-cap-saas-1920.webp",
@@ -154,7 +154,7 @@ export const photographs = {
     "mobileSrcSet": "/media/routes/route-cap-saas-mobile-640.webp 640w, /media/routes/route-cap-saas-mobile-960.webp 960w",
     "sizes": "100vw",
     "objectPosition": "center 45%",
-    "alt": "Product team collaborating across laptops and live metrics during a working session.",
+    "alt": "Two product engineers reviewing dark-mode analytics dashboards together on a laptop in a twilight glass studio.",
     "width": 1920,
     "height": 1080
   },
@@ -163,10 +163,10 @@ export const photographs = {
     "srcSet": webpSet("route-cap-erp", [640, 960, 1280, 1920, 2560], "routes"),
     "mobileSrcSet": "/media/routes/route-cap-erp-mobile-640.webp 640w, /media/routes/route-cap-erp-mobile-960.webp 960w",
     "sizes": "100vw",
-    "objectPosition": "center 55%",
-    "alt": "Aerial view of container cranes, cargo ships, and yard logistics at an active shipping port.",
+    "objectPosition": "center 50%",
+    "alt": "Curved ultrawide monitor on a minimalist dark walnut desk displaying connected enterprise system nodes.",
     "width": 1920,
-    "height": 1268
+    "height": 1080
   },
   "route-cap-web": {
     "src": "/media/routes/route-cap-web-1920.webp",
@@ -174,7 +174,7 @@ export const photographs = {
     "mobileSrcSet": "/media/routes/route-cap-web-mobile-640.webp 640w, /media/routes/route-cap-web-mobile-960.webp 960w",
     "sizes": "100vw",
     "objectPosition": "center 50%",
-    "alt": "Engineer working at an evening dual-display studio desk.",
+    "alt": "Minimalist studio workstation with a matte monitor and smartphone showing dark-mode responsive web layouts.",
     "width": 1920,
     "height": 1080
   },

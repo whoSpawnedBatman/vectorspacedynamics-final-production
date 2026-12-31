@@ -244,7 +244,7 @@ export function Enquiry({ id, title, copy, form, lead }: Block<'enquiry'>) {
         <Copy paragraphs={copy} />
       </div>
       <div className="enquiry-glass">
-        <ContactForms kind="enquiry" home={id === "project-enquiry" || id === "capabilities-3"} copy={form} />
+        <ContactForms careers={id === "careers-apply"} copy={form} />
       </div>
     </div>
   </Section>;

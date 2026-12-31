@@ -10,14 +10,14 @@ export default {
     {
       kind: 'hero',
       id: 'careers-hero',
-      title: 'Small teams, real systems, no theatre.',
+      title: 'Build software alongside the people who use it.',
       copy: [
-        'We hire engineers, designers and operators who would rather build software that survives year two than sit in meetings about roadmaps. Based in India, working across AI automation, custom software, SaaS and ERP.',
+        'Our engineering and design teams in India work directly with clients on custom software, AI workflows, SaaS products and enterprise systems.',
       ],
       image: 'home-cap-saas',
       actions: [
-        { label: 'See open roles', href: '#careers-roles' },
-        { label: 'Apply now', href: '#careers-apply' },
+        { label: 'Explore roles', href: '#careers-roles' },
+        { label: 'Introduce yourself', href: '#careers-apply' },
       ],
       variant: 'viewport',
       fade: 'soft',
@@ -36,7 +36,7 @@ export default {
         },
         {
           icon: 'repeat',
-          label: 'Weekly working software and clear written specs instead of performative standups.',
+          label: 'Weekly demos and written specifications keep decisions visible to everyone.',
         },
         {
           icon: 'key',
@@ -47,9 +47,9 @@ export default {
     {
       kind: 'features',
       id: 'careers-roles',
-      title: 'Open roles.',
+      title: 'Roles on our team',
       copy: [
-        'If you do not see an exact match, write anyway. Half of our best conversations started with a short note and a link to something someone built.',
+        'Explore the work each role involves. Contact us to ask about current openings or share a project you’re proud of.',
       ],
       variant: 'cards',
       items: [
@@ -114,8 +114,9 @@ export default {
         'Share what you have built, links to your GitHub, portfolio or shipped products, and the role or problem space you care about.',
       ],
       form: {
+        submitLabel: 'Send introduction',
         briefLabel: 'Links to your work and what you want to build',
-        error: 'That did not send. Please try again, or email us directly.',
+        error: 'That did not send. Please try again.',
       },
     },
   ],

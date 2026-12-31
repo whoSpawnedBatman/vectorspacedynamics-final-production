@@ -6,7 +6,7 @@ import { logoSource } from '../../components/ui/site-assets';
 import { pageMetadata } from '../../content/metadata';
 import researchContent from '../../content/pages/research';
 
-export const metadata = pageMetadata(researchContent.meta);
+export const metadata = pageMetadata(researchContent.meta, '/research', 'route-research-hero');
 
 const DISCIPLINES = [
   {

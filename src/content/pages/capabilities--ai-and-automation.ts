@@ -2,23 +2,22 @@ import type { PageContent } from '../../types/types';
 
 export default {
   "meta": {
-    "title": "AI and Automation — Intelligent Workflows | VSD",
-    "description": "VSD builds AI-powered workflows and intelligent automation for real business processes, with clear scope on where automation pays off."
+    "title": "AI Workflow Automation Services | Vector Space Dynamics",
+    "description": "AI workflow automation for invoice processing, lead routing and customer support. See where your team can review, correct or approve each result."
   },
   "blocks": [
     {
       "kind": "hero",
       "id": "capabilities--ai-and-automation-1",
-      "title": "Automate the work nobody wants to own.",
+      "title": "AI automation with human review built in.",
       "copy": [
-        "We build the workflow that reads, extracts, checks and routes the work, with a person still deciding wherever a wrong answer would cost you.",
-        "The model is usually the smallest part of the build. Most of the value comes from clean inputs, clear exception queues, audit logs and knowing exactly where automation should stop."
+        "We build AI assistants that read invoices, qualify leads and draft replies. Your team decides when a person needs to review the result."
       ],
       "image": "route-cap-ai",
       "actions": [
         {
-          "label": "Discuss a project",
-          "href": "/contact"
+          "label": "Discuss a workflow",
+          "href": "/contact?service=ai-automation"
         }
       ],
       "variant": "viewport",
@@ -27,36 +26,36 @@ export default {
     {
       "kind": "features",
       "id": "capabilities--ai-and-automation-2",
-      "title": "Where automation usually pays off first.",
+      "title": "What can your team hand over to AI?",
       "copy": [
-        "Each of these replaces something a person is doing by hand between two systems today — without asking your team to trust a black box."
+        "Look for tasks you repeat often and decisions you can check against clear rules."
       ],
       "variant": "two",
       "items": [
         {
-          "title": "Document and data extraction",
-          "description": "Invoices, forms, emails and scans turned into clean, validated records in the right system, instead of a person retyping line items and catching formatting errors later."
+          "title": "Invoice processing",
+          "description": "Extract totals and supplier details, match them to orders and flag discrepancies for a reviewer."
         },
         {
-          "title": "Workflow routing",
-          "description": "Rules and checkpoints that send each case to the right person or system, with missing fields, edge cases and low-confidence matches flagged clearly rather than buried."
+          "title": "Lead qualification",
+          "description": "Capture requirements from incoming enquiries and route each lead to the right salesperson."
         },
         {
-          "title": "Answers from your own records",
-          "description": "A search that answers from your policies, contracts and operational documents and cites the exact source, so every answer can be verified before anyone acts on it."
+          "title": "Internal knowledge assistants",
+          "description": "Let staff ask questions about policies and check the source behind an answer."
         },
         {
-          "title": "Model-backed first drafts",
-          "description": "Quotes, customer replies and internal summaries drafted from your own templates and past work, ready for a person to review and approve before they leave the building."
+          "title": "Customer support automation",
+          "description": "Group similar tickets, draft replies and escalate sensitive requests to a person."
         }
       ]
     },
     {
       "kind": "features",
       "id": "capabilities--ai-and-automation-reliability",
-      "title": "Built to be supervised, not hoped for.",
+      "title": "Who checks the output?",
       "copy": [
-        "A workflow that works nine times out of ten still creates a mess if the tenth failure goes unnoticed. We engineer the guardrails alongside the automation."
+        "We agree which tasks can run automatically, when someone should step in and how to recover from a failed step."
       ],
       "variant": "ruled",
       "items": [
@@ -65,12 +64,12 @@ export default {
           "description": "High-value approvals, ambiguous documents and unusual totals pause for a quick human sign-off inside a queue designed for fast decisions."
         },
         {
-          "title": "Full audit trails",
-          "description": "Every input, extracted field, rule triggered and override is logged so you can trace why a record ended up where it did months later."
+          "title": "Decision history",
+          "description": "Choose which approvals, corrections and exceptions to record so reviewers can trace how the workflow handled a request."
         },
         {
-          "title": "Graceful failure handling",
-          "description": "When an external API times out or a file arrives unreadable, the step retries safely or alerts the right owner instead of silently dropping work."
+          "title": "Recovery after errors",
+          "description": "A failed connection can trigger a retry. An unreadable invoice can go to a reviewer with the original file attached."
         },
         {
           "title": "Clear integration boundaries",
@@ -79,8 +78,16 @@ export default {
       ]
     },
     {
-      "kind": "contact-prompt",
-      "id": "capabilities--ai-and-automation-3"
+      "kind": "cta",
+      "id": "capabilities--ai-and-automation-3",
+      "title": "Which task takes up your team’s week?",
+      "copy": [
+        "Describe one repetitive task, how often it happens and what would make you pause for a second opinion."
+      ],
+      "action": {
+        "label": "Discuss a workflow",
+        "href": "/contact?service=ai-automation"
+      }
     }
   ]
 } satisfies PageContent;

@@ -155,9 +155,11 @@ export function SiteNav({ logo }: { logo: string }) {
 
   const activePhotoKey = CAPABILITY_PHOTOS[hoveredCap] ?? 'home-cap-ai';
   const activePhoto = photographs[activePhotoKey];
-  const currentConfig = activeMenu === 'work' && pathname === '/'
+  const workCards = WORK_CARDS.filter(card => pathname !== '/' || card.href !== '/selected-work');
+  const singleCard = workCards.length === 1;
+  const currentConfig = activeMenu === 'work' && singleCard
     ? { width: 272 }
-    : activeMenu ? MENU_CONFIG[activeMenu] : MENU_CONFIG.capabilities;
+    : MENU_CONFIG[activeMenu ?? 'capabilities'];
 
   return (
     <header className="site-header" data-scrolled={scrolled}>
@@ -377,19 +379,17 @@ export function SiteNav({ logo }: { logo: string }) {
                       </motion.div>
                     )}
 
-                    {activeMenu === 'work' && (() => {
-                      const visibleWorkCards = WORK_CARDS.filter(card => pathname !== "/" || card.href !== "/selected-work");
-                      return (
+                    {activeMenu === 'work' && (
                       <motion.div
                         key="work"
-                        className={`nav-mega-cards${visibleWorkCards.length === 1 ? ' nav-mega-cards--single' : ''}`}
+                        className={singleCard ? 'nav-mega-cards nav-mega-cards--single' : 'nav-mega-cards'}
                         custom={direction}
                         initial={reduce ? false : { opacity: 0, x: direction * 22 }}
                         animate={{ opacity: 1, x: 0 }}
                         exit={reduce ? { opacity: 0 } : { opacity: 0, x: direction * -22 }}
                         transition={{ duration: reduce ? 0.12 : 0.24, ease }}
                       >
-                        {visibleWorkCards.map((card) => {
+                        {workCards.map((card) => {
                           const asset = photographs[card.photo];
                           return (
                             <TransitionLink
@@ -405,8 +405,7 @@ export function SiteNav({ logo }: { logo: string }) {
                           );
                         })}
                       </motion.div>
-                      );
-                    })()}
+                    )}
 
                     {activeMenu === 'company' && (
                       <motion.div

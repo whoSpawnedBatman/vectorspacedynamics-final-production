@@ -2,44 +2,45 @@ import type { PageContent } from '../../types/types';
 
 export default {
   "meta": {
-    "title": "Contact — Discuss a Project | VSD",
-    "description": "Tell VSD what you are trying to build. A short project brief is enough to start the conversation."
+    "title": "Contact our software team | Vector Space Dynamics",
+    "description": "Tell us who will use the software, what they need to do and any deadlines you have in mind. A few sentences are enough to start."
   },
   "blocks": [
     {
       "kind": "enquiry",
       "id": "contact-1",
-      "title": "Tell us what you are trying to build.",
+      "title": "What would you like to build or improve?",
       "copy": [
-        "A short description is enough. No requirements document, no budget discussion up front — just enough to know whether we can help."
+        "Tell us who will use the software, what they need to do and any deadlines you have in mind. A few sentences are enough to start."
       ],
       "lead": true,
       "form": {
-        "briefLabel": "What are you trying to build?",
-        "note": "We reply within two working days.",
-        "error": "That did not send. Please try again."
+        "briefLabel": "Project details",
+        "note": "Include a link to your current product if it helps.",
+        "error": "That did not send. Please try again.",
+        "submitLabel": "Discuss your project"
       }
     },
     {
       "kind": "process",
       "id": "contact-2",
       "intro": "stacked",
-      "title": "Three steps, then a straight answer.",
+      "title": "What happens after you send your enquiry?",
       "copy": [
-        "Nothing is sorted by a bot and nobody is put on a call list. The reply comes from the person who would do the work."
+        "We use your brief to identify the decisions that matter before you commit to a build."
       ],
       "items": [
         {
-          "title": "We read it properly",
-          "description": "Within two working days you get a reply that shows we understood the problem, with the questions we still need answered."
+          "title": "Review your brief",
+          "description": "We identify the users, systems and constraints involved and follow up with any questions."
         },
         {
-          "title": "A short call",
-          "description": "Thirty minutes on what you are trying to do and what is in the way. No deck, no pitch, and you can bring whoever needs to hear it."
+          "title": "Talk through the options",
+          "description": "On a short call, we discuss what to build first and what you can keep using."
         },
         {
-          "title": "A written view",
-          "description": "We send back how we would approach it, roughly what it involves, and whether we are the right people for it. Sometimes the answer is no."
+          "title": "Get a written recommendation",
+          "description": "We outline a practical scope, the likely work involved and whether our team is a fit."
         }
       ]
     }
