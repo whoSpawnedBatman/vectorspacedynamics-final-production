@@ -12,7 +12,41 @@ const geist = localFont({
   display: 'swap',
 });
 
+const MAINTENANCE = true;
+
 export default function RootLayout({ children }: { children: ReactNode }) {
+  if (MAINTENANCE) {
+    return (
+      <html lang="en" className={geist.variable}>
+        <head>
+          <meta name="robots" content="noindex, nofollow" />
+        </head>
+        <body style={{
+          margin: 0,
+          minHeight: '100vh',
+          display: 'grid',
+          placeItems: 'center',
+          background: '#050507',
+          color: '#f5f5f7',
+          fontFamily: 'var(--font-geist-sans), system-ui, -apple-system, sans-serif',
+          textAlign: 'center',
+          padding: '24px',
+        }}>
+          <main style={{ maxWidth: 480 }}>
+            <p style={{ fontSize: 12, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#8e9299', margin: '0 0 16px' }}>
+              Vector Space Dynamics
+            </p>
+            <h1 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', fontWeight: 500, letterSpacing: '-0.02em', margin: '0 0 12px', lineHeight: 1.15 }}>
+              Server under maintenance
+            </h1>
+            <p style={{ fontSize: 15, lineHeight: 1.6, color: '#a1a6b0', margin: 0 }}>
+              We are deploying our new site and will be back live shortly.
+            </p>
+          </main>
+        </body>
+      </html>
+    );
+  }
   return (
     <html lang="en" className={geist.variable}>
       <head>
