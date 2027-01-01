@@ -26,6 +26,7 @@
   "env": {
     "staging": {
       "name": "vectorspacedynamics-website-staging",
+      "workers_dev": true,
       "assets": {
         "directory": ".open-next/assets",
         "binding": "ASSETS"
