@@ -5,3 +5,6 @@ tsconfig.tsbuildinfo
 .next-dev/
 artifacts/
 competitor-analysis/
+.open-next/
+.wrangler/
+.dev.vars

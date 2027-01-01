@@ -1,34 +1,15 @@
-import { notFound } from 'next/navigation';
-import { PageView } from '../../components/sections/page-view';
+import { PageView } from './page-view';
 import { pageMetadata, siteOrigin } from '../../content/metadata';
 import { pages } from '../../content/pages';
 
-type RouteProps = { params: Promise<{ slug: string[] }> };
-
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return Object.keys(pages)
-    .filter((path) => path !== '/' && path !== '/research')
-    .map((path) => ({ slug: path.slice(1).split('/') }));
-}
-
-async function resolvePage(params: RouteProps['params']) {
-  const { slug } = await params;
-  const path = '/' + slug.join('/');
+export function interiorMetadata(path: string) {
   const page = pages[path];
-  if (!page) notFound();
-  return { page, path };
-}
-
-export async function generateMetadata({ params }: RouteProps) {
-  const { page, path } = await resolvePage(params);
   const hero = page.blocks[0];
   return pageMetadata(page.meta, path, hero?.kind === 'hero' ? hero.image : undefined);
 }
 
-export default async function InteriorPage({ params }: RouteProps) {
-  const { page, path } = await resolvePage(params);
+export function InteriorPage({ path }: { path: string }) {
+  const page = pages[path];
   const serviceName = page.meta.title.split(' | ')[0];
   const jsonLd: Record<string, unknown>[] = [];
   if (path.startsWith('/services/')) {
