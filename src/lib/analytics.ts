@@ -255,9 +255,3 @@ export function trackGenerateLead(params: {
     service_category: safeService,
   });
 }
-
-export function __resetAnalyticsForTests() {
-  scriptInjected = false;
-  consentDefaultsInitialized = false;
-  lastTrackedPath = null;
-}

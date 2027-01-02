@@ -8,3 +8,5 @@ competitor-analysis/
 .open-next/
 .wrangler/
 .dev.vars
+.env*
+!.env.example
