@@ -17,6 +17,12 @@
   "images": {
     "binding": "IMAGES"
   },
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "hello@vectorspacedynamics.com"
+    }
+  ],
   "vars": {
     "SITE_URL": "https://vectorspacedynamics.com"
   },
