@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import localFont from 'next/font/local';
-import { CookieConsentProvider } from '../components/consent/cookie-consent';
+import { CookieConsentProvider, CookiePreferencesLink } from '../components/consent/cookie-consent';
 import { PageTransitionProvider } from '../components/animations/page-transition';
 import { SmoothScroll } from '../components/animations/smooth-scroll';
 import { fontFaceRules } from '../components/ui/site-assets';
@@ -33,17 +33,22 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           textAlign: 'center',
           padding: '24px',
         }}>
-          <main style={{ maxWidth: 480 }}>
-            <p style={{ fontSize: 12, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#8e9299', margin: '0 0 16px' }}>
-              Vector Space Dynamics
-            </p>
-            <h1 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', fontWeight: 500, letterSpacing: '-0.02em', margin: '0 0 12px', lineHeight: 1.15 }}>
-              Server under maintenance
-            </h1>
-            <p style={{ fontSize: 15, lineHeight: 1.6, color: '#a1a6b0', margin: 0 }}>
-              We are deploying our new site and will be back live shortly.
-            </p>
-          </main>
+          <CookieConsentProvider>
+            <main style={{ maxWidth: 480 }}>
+              <p style={{ fontSize: 12, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#8e9299', margin: '0 0 16px' }}>
+                Vector Space Dynamics
+              </p>
+              <h1 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', fontWeight: 500, letterSpacing: '-0.02em', margin: '0 0 12px', lineHeight: 1.15 }}>
+                Server under maintenance
+              </h1>
+              <p style={{ fontSize: 15, lineHeight: 1.6, color: '#a1a6b0', margin: '0 0 20px' }}>
+                We are deploying our new site and will be back live shortly.
+              </p>
+              <div style={{ fontSize: 13, color: '#8e9299' }}>
+                <CookiePreferencesLink />
+              </div>
+            </main>
+          </CookieConsentProvider>
         </body>
       </html>
     );
