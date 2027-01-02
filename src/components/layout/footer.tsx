@@ -1,4 +1,5 @@
 import { brand } from '../../content/site';
+import { CookiePreferencesLink } from '../consent/cookie-consent';
 import { ButtonLink } from '../ui/ui';
 import { Logo } from '../ui/logo';
 import { logoSource } from '../ui/site-assets';
@@ -35,6 +36,11 @@ export function SiteFooter({ enquiryHref = '/contact' }: { enquiryHref?: string 
       </nav>
       <div className="footer-bottom">
         <span>{`© ${new Date().getFullYear()} `}{brand.copyright}</span>
+        <span className="footer-legal">
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+          <CookiePreferencesLink />
+        </span>
       </div>
     </div>
   </footer>;

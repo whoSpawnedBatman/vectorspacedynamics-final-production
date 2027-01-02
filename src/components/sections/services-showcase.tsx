@@ -47,10 +47,15 @@ export type ServiceScene = {
 
 const SUBTITLES: Record<string, string> = {
   'custom-software': 'Internal operations',
+  'custom-software-development': 'Internal operations',
   'ai-and-automation': 'Workflow intelligence',
+  'ai-automation': 'Workflow intelligence',
   'saas-products': 'Product engineering',
+  'saas-development': 'Product engineering',
   'erp-and-crm': 'Connected systems',
+  'erp-crm': 'Connected systems',
   'websites-and-digital-platforms': 'Digital platforms',
+  'web-development': 'Digital platforms',
 };
 
 function CardMedia({ visual, priority = false }: { visual: ServiceVisual; priority?: boolean }) {
@@ -112,15 +117,20 @@ const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 
 export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
   const stageRef = useRef<HTMLDivElement | null>(null);
+  const mobileWrapRef = useRef<HTMLDivElement | null>(null);
   const triggerRef = useRef<ScrollTrigger | null>(null);
   const [activeIndex, setActiveIndex] = useState(0);
-  const [mode, setMode] = useState<'pending' | 'pinned' | 'static'>('pending');
+  const [mode, setMode] = useState<'pending' | 'pinned' | 'mobile' | 'static'>('pending');
 
   useEffect(() => {
     const mqReduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     const mqMobile = window.matchMedia('(max-width: 900px)');
 
-    const sync = () => setMode(mqReduce.matches || mqMobile.matches ? 'static' : 'pinned');
+    const sync = () => {
+      if (mqReduce.matches) setMode('static');
+      else if (mqMobile.matches) setMode('mobile');
+      else setMode('pinned');
+    };
     sync();
 
     mqReduce.addEventListener('change', sync);
@@ -130,6 +140,87 @@ export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
       mqMobile.removeEventListener('change', sync);
     };
   }, []);
+
+  // Mobile natural-scroll choreography: progress ring, active card tracking, and lightweight GPU reveals
+  useEffect(() => {
+    if (mode !== 'mobile' || scenes.length < 2) return;
+    const wrap = mobileWrapRef.current;
+    if (!wrap) return;
+
+    const ctx = gsap.context(() => {
+      const cards = gsap.utils.toArray<HTMLElement>('[data-mobile-card]');
+      const ring = wrap.querySelector<SVGCircleElement>('[data-mobile-ring-fill]');
+
+      if (ring) {
+        gsap.set(ring, {
+          strokeDasharray: RING_CIRCUMFERENCE,
+          strokeDashoffset: RING_CIRCUMFERENCE,
+        });
+        gsap.to(ring, {
+          strokeDashoffset: 0,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: wrap,
+            start: 'top 65%',
+            end: 'bottom 80%',
+            scrub: 0.35,
+          },
+        });
+      }
+
+      cards.forEach((card, index) => {
+        gsap.fromTo(
+          card,
+          { opacity: 0.25, y: 28, scale: 0.985 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.72,
+            ease: 'power2.out',
+            clearProps: 'transform',
+            scrollTrigger: {
+              trigger: card,
+              start: 'top 88%',
+              once: true,
+            },
+          },
+        );
+
+        const img = card.querySelector<HTMLElement>('.services-stack-img');
+        if (img) {
+          gsap.fromTo(
+            img,
+            { scale: 1.07 },
+            {
+              scale: 1.0,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: card,
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: 0.4,
+              },
+            },
+          );
+        }
+
+        ScrollTrigger.create({
+          trigger: card,
+          start: 'top 58%',
+          end: 'bottom 42%',
+          onEnter: () => setActiveIndex(index),
+          onEnterBack: () => setActiveIndex(index),
+        });
+      });
+    }, wrap);
+
+    const rafId = requestAnimationFrame(() => ScrollTrigger.refresh());
+    return () => {
+      cancelAnimationFrame(rafId);
+      ctx.revert();
+    };
+  }, [mode, scenes.length]);
 
   useEffect(() => {
     if (mode !== 'pinned' || scenes.length < 2) return;
@@ -231,24 +322,51 @@ export function ServicesShowcase({ scenes }: { scenes: ServiceScene[] }) {
 
   if (!scenes.length) return null;
 
-  if (mode !== 'pinned' || scenes.length < 2) {
+  if (mode === 'mobile' || mode !== 'pinned' || scenes.length < 2) {
+    const isAnimatedMobile = mode === 'mobile';
     return (
       <section className="section scheme-dark services-stage-section" aria-label="Services">
-        <div className="services-mobile-list">
-          {scenes.map((scene, index) => (
-            <article key={scene.id} className="services-mobile-card">
-              <div className="services-mobile-media">
-                <CardMedia visual={scene.visual} priority={index === 0} />
+        <div ref={mobileWrapRef} className={`services-mobile-wrap${isAnimatedMobile ? ' is-animated' : ''}`}>
+          {isAnimatedMobile && (
+            <div className="services-mobile-header">
+              <span className="services-left-label">What we do</span>
+              <div className="services-mobile-progress">
+                <span className="services-mobile-count" aria-live="polite">
+                  {String(activeIndex + 1).padStart(2, '0')} / {String(scenes.length).padStart(2, '0')}
+                </span>
+                <svg className="services-ring" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle className="services-ring-track" cx="12" cy="12" r={RING_RADIUS} />
+                  <circle className="services-ring-fill" data-mobile-ring-fill="" cx="12" cy="12" r={RING_RADIUS} />
+                </svg>
               </div>
-              <div className="services-mobile-body">
-                <h3>{scene.title}</h3>
-                <p>{scene.description}</p>
-                <ButtonLink href={scene.cta.href} variant="primary">
-                  {scene.cta.label}
-                </ButtonLink>
-              </div>
-            </article>
-          ))}
+            </div>
+          )}
+          <div className="services-mobile-list">
+            {scenes.map((scene, index) => (
+              <article
+                key={scene.id}
+                className="services-mobile-card"
+                data-mobile-card=""
+                data-active={isAnimatedMobile && index === activeIndex}
+                onTouchStart={() => setActiveIndex(index)}
+                onClick={() => setActiveIndex(index)}
+              >
+                <div className="services-mobile-media">
+                  <CardMedia visual={scene.visual} priority={index === 0} />
+                </div>
+                <div className="services-mobile-body">
+                  <span className="services-mobile-subtitle">
+                    {SUBTITLES[scene.id] ?? 'Core capability'}
+                  </span>
+                  <h3>{scene.title}</h3>
+                  <p>{scene.description}</p>
+                  <ButtonLink href={scene.cta.href} variant="primary">
+                    {scene.cta.label}
+                  </ButtonLink>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
     );

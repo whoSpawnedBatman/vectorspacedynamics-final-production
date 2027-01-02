@@ -450,23 +450,29 @@ export function SiteNav({ logo }: { logo: string }) {
             >
               <div className="nav-mobile-group">
                 <div className="nav-mobile-heading">Services</div>
-                <div className="nav-mobile-links">
-                  {capabilityLinks.map(([title, href]) => (
-                    <TransitionLink key={href} href={href} onClick={closeAll}>
-                      {title}
+                <div className="nav-mega-list">
+                  {capabilityLinks.map(([title, href, description]) => (
+                    <TransitionLink
+                      key={href}
+                      href={href}
+                      className="nav-mega-item"
+                      onClick={closeAll}
+                    >
+                      <strong>{title}</strong>
+                      <small>{description}</small>
                     </TransitionLink>
                   ))}
                 </div>
               </div>
               <div className="nav-mobile-group">
                 <div className="nav-mobile-heading">Work &amp; Company</div>
-                <div className="nav-mobile-links">
-                  {pathname !== "/" && <TransitionLink href="/selected-work" onClick={closeAll}>Selected work</TransitionLink>}
-                  <TransitionLink href="/research" onClick={closeAll}>Research</TransitionLink>
-                  <TransitionLink href="/partners" onClick={closeAll}>Partners</TransitionLink>
-                  <TransitionLink href="/careers" onClick={closeAll}>Careers</TransitionLink>
-                  <TransitionLink href="/about" onClick={closeAll}>About</TransitionLink>
-                  <TransitionLink href="/contact" onClick={closeAll}>Contact</TransitionLink>
+                <div className="nav-mega-simple nav-mobile-simple">
+                  {pathname !== "/" && <TransitionLink href="/selected-work" className="nav-simple-link" onClick={closeAll}>Selected work</TransitionLink>}
+                  <TransitionLink href="/research" className="nav-simple-link" onClick={closeAll}>Research</TransitionLink>
+                  <TransitionLink href="/partners" className="nav-simple-link" onClick={closeAll}>Partners</TransitionLink>
+                  <TransitionLink href="/careers" className="nav-simple-link" onClick={closeAll}>Careers</TransitionLink>
+                  <TransitionLink href="/about" className="nav-simple-link" onClick={closeAll}>About</TransitionLink>
+                  <TransitionLink href="/contact" className="nav-simple-link" onClick={closeAll}>Contact</TransitionLink>
                 </div>
               </div>
             </motion.div>

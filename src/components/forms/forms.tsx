@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { trackGenerateLead } from '../../lib/analytics';
 import type { EnquiryCopy } from '../../types/types';
 import FoldSend from '../ui/fold-send';
 
@@ -41,6 +42,17 @@ export function ContactForms({ copy, careers }: { copy: EnquiryCopy; careers: bo
       signal: AbortSignal.timeout(20000),
     });
     if (!response.ok || (await response.json()).delivered !== true) throw new Error(copy.error);
+
+    const path = window.location.pathname;
+    const serviceCategory = careers
+      ? 'careers'
+      : path.startsWith('/services/')
+        ? path.slice('/services/'.length)
+        : new URLSearchParams(window.location.search).get('service');
+    trackGenerateLead({
+      formType: careers ? 'careers_introduction' : 'project_enquiry',
+      serviceCategory,
+    });
   };
 
   return (
@@ -106,6 +118,10 @@ export function ContactForms({ copy, careers }: { copy: EnquiryCopy; careers: bo
         }}
       />
       {copy.note && <p className="form-note">{copy.note}</p>}
+      <p className="form-note">
+        By submitting this enquiry, you acknowledge our{' '}
+        <a href="/privacy-policy" style={{ textDecoration: 'underline' }}>Privacy Policy</a>.
+      </p>
       <p role="status">{status}</p>
     </form>
   );

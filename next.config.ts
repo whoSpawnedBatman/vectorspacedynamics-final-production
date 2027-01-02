@@ -6,13 +6,20 @@ export default function config(phase: string): NextConfig {
     poweredByHeader: false,
     async headers() {
       const isDev = phase === PHASE_DEVELOPMENT_SERVER;
+      const rawGaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim().toUpperCase() ?? '';
+      const hasGa = /^G-[A-Z0-9]{4,20}$/.test(rawGaId);
+      const gaScript = hasGa ? ' https://www.googletagmanager.com' : '';
+      const gaConnect = hasGa
+        ? ' https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com'
+        : '';
+      const gaImg = hasGa ? ' https://www.google-analytics.com' : '';
       const csp = [
         "default-src 'self'",
-        `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}`,
+        `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}${gaScript}`,
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data: blob: https://cdn.prod.website-files.com",
+        `img-src 'self' data: blob: https://cdn.prod.website-files.com${gaImg}`,
         "font-src 'self' data: https://fonts.gstatic.com",
-        "connect-src 'self'",
+        `connect-src 'self'${gaConnect}`,
         "worker-src 'self' blob:",
         "object-src 'none'",
         "base-uri 'self'",

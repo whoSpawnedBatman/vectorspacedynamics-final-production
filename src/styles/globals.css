@@ -1015,7 +1015,9 @@ textarea::placeholder {
 
 .footer-legal {
   display: inline-flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
   text-decoration: underline;
 }
 
@@ -2476,3 +2478,30 @@ textarea::placeholder {
 .service-panel-body h3 { text-wrap: balance; }
 #capabilities, #project-enquiry { scroll-margin-top: calc(var(--nav-height) + 12px); }
 .our-vision__content .sliding-btn { margin-top: var(--space-24); }
+
+/* Mobile-only hero reveal & touch feedback (desktop untouched, reduced-motion respected) */
+@keyframes vsd-mobile-rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+  .hero--home .home-headline {
+    animation: vsd-mobile-rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .hero--home .hero-description {
+    animation: vsd-mobile-rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+  }
+  .hero--home .hero-actions {
+    animation: vsd-mobile-rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .sliding-btn:active,
+  .nav-cta-pill:active,
+  .nav-mobile-links a:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+  }
+}

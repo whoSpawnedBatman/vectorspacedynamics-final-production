@@ -6,7 +6,8 @@ import { photographs, type PhotoKey } from './media';
 const origin = process.env.SITE_URL?.trim();
 export const siteOrigin = origin ? new URL(origin).origin : undefined;
 const preview = process.env.VSD_SHOW_EXAMPLES === 'true' || process.env.VERCEL_ENV === 'preview';
-const placeholderPaths = new Set(['/selected-work', '/partners']);
+// Draft legal pages stay noindex until business details & legal review are approved.
+const placeholderPaths = new Set(['/selected-work', '/partners', '/privacy-policy', '/terms-and-conditions']);
 
 export function pageMetadata({ title, description }: PageContent['meta'], path: string, image?: PhotoKey): Metadata {
   const canonical = siteOrigin && new URL(path, siteOrigin).href;

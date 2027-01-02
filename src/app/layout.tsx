@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import localFont from 'next/font/local';
+import { CookieConsentProvider } from '../components/consent/cookie-consent';
 import { PageTransitionProvider } from '../components/animations/page-transition';
 import { SmoothScroll } from '../components/animations/smooth-scroll';
 import { fontFaceRules } from '../components/ui/site-assets';
@@ -55,7 +56,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <a className="skip-link" href="#main-content">Skip to content</a>
         <SmoothScroll>
-          <PageTransitionProvider>{children}</PageTransitionProvider>
+          <CookieConsentProvider>
+            <PageTransitionProvider>{children}</PageTransitionProvider>
+          </CookieConsentProvider>
         </SmoothScroll>
       </body>
     </html>

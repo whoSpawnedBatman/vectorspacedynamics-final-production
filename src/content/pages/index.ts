@@ -11,6 +11,8 @@ import page9 from './contact';
 import page10 from './partners';
 import page11 from './research';
 import page12 from './careers';
+import page13 from './privacy-policy';
+import page14 from './terms-and-conditions';
 import type { PageContent } from '../../types/types';
 
 export const pages: Record<string, PageContent> = {
@@ -27,4 +29,6 @@ export const pages: Record<string, PageContent> = {
   '/partners': page10,
   '/research': page11,
   '/careers': page12,
+  '/privacy-policy': page13,
+  '/terms-and-conditions': page14,
 };
