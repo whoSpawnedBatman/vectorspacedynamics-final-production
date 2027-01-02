@@ -2,8 +2,8 @@ import type { PageContent } from '../../types/types';
 
 export default {
   meta: {
-    title: 'Terms and Conditions (Draft) | Vector Space Dynamics',
-    description: 'Draft Terms and Conditions for vectorspacedynamics.com, operated by Vector Space Dynamics in Bengaluru, Karnataka, India.',
+    title: 'Terms and Conditions | Vector Space Dynamics',
+    description: 'Terms and Conditions for vectorspacedynamics.com, operated by Vector Space Dynamics in Bengaluru, Karnataka, India.',
   },
   blocks: [
     {
@@ -11,7 +11,7 @@ export default {
       id: 'terms-heading',
       title: 'Terms and Conditions',
       copy: [
-        'DRAFT — Subject to legal review prior to publication. Effective date to be confirmed upon publication.',
+        'Effective date: 2 January 2027.',
         'These Terms and Conditions govern your use of vectorspacedynamics.com, operated under the name Vector Space Dynamics (“VSD”, “we”, “us”, or “our”), based in Bengaluru, Karnataka, India.',
       ],
     },

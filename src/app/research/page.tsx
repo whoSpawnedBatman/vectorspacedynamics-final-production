@@ -1,4 +1,6 @@
+import { MaintenanceView } from '../../components/layout/maintenance-view';
 import { SiteNav } from '../../components/layout/nav';
+import { MAINTENANCE } from '../../content/maintenance';
 import { SiteFooter } from '../../components/layout/footer';
 import { OrbitalSunrise } from '../../components/effects/orbital-sunrise';
 import { ButtonLink } from '../../components/ui/ui';
@@ -27,6 +29,7 @@ const DISCIPLINES = [
 ];
 
 export default function ResearchPage() {
+  if (MAINTENANCE) return <MaintenanceView />;
   return (
     <>
       <SiteNav logo={logoSource()} />

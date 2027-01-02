@@ -1,4 +1,6 @@
+import { MaintenanceView } from '../layout/maintenance-view';
 import { PageView } from './page-view';
+import { MAINTENANCE, PUBLIC_DURING_MAINTENANCE } from '../../content/maintenance';
 import { pageMetadata, siteOrigin } from '../../content/metadata';
 import { pages } from '../../content/pages';
 
@@ -9,6 +11,9 @@ export function interiorMetadata(path: string) {
 }
 
 export function InteriorPage({ path }: { path: string }) {
+  if (MAINTENANCE && !PUBLIC_DURING_MAINTENANCE.has(path)) {
+    return <MaintenanceView />;
+  }
   const page = pages[path];
   const serviceName = page.meta.title.split(' | ')[0];
   const jsonLd: Record<string, unknown>[] = [];

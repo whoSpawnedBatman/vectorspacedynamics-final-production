@@ -2,8 +2,8 @@ import type { PageContent } from '../../types/types';
 
 export default {
   meta: {
-    title: 'Privacy Policy (Draft) | Vector Space Dynamics',
-    description: 'Draft Privacy Policy for Vector Space Dynamics in Bengaluru, Karnataka, India, explaining how we handle enquiries, email delivery, cookies, and privacy rights.',
+    title: 'Privacy Policy | Vector Space Dynamics',
+    description: 'Privacy Policy for Vector Space Dynamics in Bengaluru, Karnataka, India, explaining how we handle enquiries, email delivery, Cloudflare infrastructure, cookies, and Google Analytics consent.',
   },
   blocks: [
     {
@@ -11,7 +11,7 @@ export default {
       id: 'privacy-policy-heading',
       title: 'Privacy Policy',
       copy: [
-        'DRAFT — Subject to legal review prior to publication. Effective date to be confirmed upon publication.',
+        'Effective date: 2 January 2027.',
         'Vector Space Dynamics (“VSD”, “we”, “us”, or “our”) is a technology business based in Bengaluru, Karnataka, India. This Privacy Policy explains how we collect, use, share, retain, and protect personal information when you visit vectorspacedynamics.com, submit an enquiry, or communicate with us about our services.',
       ],
     },
@@ -20,7 +20,7 @@ export default {
       id: 'privacy-policy-sections',
       title: 'Privacy notice details',
       copy: [
-        'This draft describes how the website currently handles visitor and enquiry information in clear, plain language.',
+        'This notice describes how vectorspacedynamics.com handles visitor and enquiry information in clear, plain language.',
       ],
       variant: 'ruled',
       items: [
@@ -30,7 +30,7 @@ export default {
         },
         {
           title: 'B. How we use your information',
-          description: 'We use personal information to respond to project enquiries and careers introductions, understand your requirements and prepare proposals when requested, manage business communications, operate and secure the website, prevent spam and abusive submissions, and comply with applicable legal obligations.',
+          description: 'We use personal information to respond to project enquiries and careers introductions, understand your requirements and prepare proposals when requested, manage business communications, operate and secure the website, prevent spam and abusive submissions, measure aggregate website visits (only if you consent to analytics), and comply with applicable legal obligations.',
         },
         {
           title: 'C. Lawful grounds for processing',
@@ -38,19 +38,19 @@ export default {
         },
         {
           title: 'D. Service providers',
-          description: 'We rely on trusted infrastructure and communication providers to operate this website: Cloudflare for website hosting, encrypted delivery, and edge security; Cloudflare Email Service to deliver website enquiry submissions to hello@vectorspacedynamics.com with your address set as the reply-to contact; our business email hosting provider to receive and manage correspondence; and external font and media delivery services (including Google Fonts and content delivery networks) that receive standard connection metadata when loading fonts or visual assets. We do not sell your personal information or connect the website to advertising or marketing trackers.',
+          description: 'We rely on trusted infrastructure and communication providers to operate this website: Cloudflare for website hosting, encrypted delivery, and edge security; Cloudflare Email Service to deliver website enquiry submissions to hello@vectorspacedynamics.com with your address set as the reply-to contact; our business email hosting provider to receive and manage correspondence; Google Analytics 4 (only when you explicitly consent to optional analytics) for aggregate traffic and enquiry measurement; and external font and media delivery services (including Google Fonts and content delivery networks) that receive standard connection metadata when loading fonts or visual assets. We do not sell your personal information or use advertising or marketing trackers.',
         },
         {
           title: 'E. Cookies, consent categories, and browser storage',
-          description: 'We organise website cookies and storage into three categories: (1) Essential — always active for core website delivery, security, and remembering your privacy preferences in local browser storage when optional tracking is enabled; (2) Analytics — disabled by default and loaded only after your explicit consent if aggregate analytics (such as Google Analytics 4 using basic Consent Mode) is enabled on the site; when enabled, we do not send names, email addresses, company names, or project briefs to analytics; (3) Marketing — disabled by default, with no advertising, remarketing, or Google Ads tracking active. We do not treat scrolling or closing a notice as consent. You can view, change, or withdraw your preferences at any time using the Cookie Preferences link in the website footer. If no optional tracking scripts are active, only essential functionality runs.',
+          description: 'We organise website cookies and storage into three categories: (1) Essential — always active for core website delivery, security, and saving your privacy preferences in local browser storage; (2) Analytics — disabled by default and loaded only after your explicit consent using Google Analytics 4 in basic Consent Mode (no Google Analytics requests occur before consent, Google Signals and Google Ads tracking remain disabled, and names, email addresses, company names, project briefs, and URL query parameters are never sent to analytics); (3) Marketing — disabled by default, with no advertising, remarketing, or Google Ads trackers active. We do not treat scrolling or closing a notice as consent. You can view, change, or withdraw your consent at any time using the Cookie Preferences link on this website.',
         },
         {
           title: 'F. International data transfers',
-          description: 'Our hosting, email, and asset delivery providers operate global networks, which means information you share may be processed or routed outside India. Where cross-border transfers occur, we seek to handle them in accordance with applicable Indian law and, where relevant to an engagement, applicable international data protection safeguards.',
+          description: 'Our hosting, email, analytics (when consented), and asset delivery providers operate global networks, which means information you share may be processed or routed outside India. Where cross-border transfers occur, we seek to handle them in accordance with applicable Indian law and, where relevant to an engagement, applicable international data protection safeguards.',
         },
         {
           title: 'G. Data retention',
-          description: 'We keep personal information only for as long as reasonably necessary to respond to your enquiry, continue active business discussions, maintain appropriate records, protect our website, or meet legal obligations. Enquiries submitted through the website are delivered by email rather than stored in a website database, and correspondence is deleted or archived when no longer needed.',
+          description: 'We keep personal information only for as long as reasonably necessary to respond to your enquiry, continue active business discussions, maintain appropriate records, protect our website, or meet legal obligations. Enquiries submitted through the website are delivered by email rather than stored in a website database, and correspondence is deleted or archived when no longer needed. Saved cookie preferences remain in your browser until you clear or update them.',
         },
         {
           title: 'H. Security',

@@ -2,8 +2,7 @@ import type { MetadataRoute } from 'next';
 import { siteOrigin } from '../content/metadata';
 import { pages } from '../content/pages';
 
-// Remove /privacy-policy and /terms-and-conditions here once draft legal copy is approved.
-const excludedPaths = new Set(['/selected-work', '/partners', '/privacy-policy', '/terms-and-conditions']);
+const excludedPaths = new Set(['/selected-work', '/partners']);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!siteOrigin) return [];

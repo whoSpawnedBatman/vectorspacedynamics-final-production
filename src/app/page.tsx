@@ -1,10 +1,13 @@
+import { MaintenanceView } from '../components/layout/maintenance-view';
 import { PageView } from '../components/sections/page-view';
+import { MAINTENANCE } from '../content/maintenance';
 import home from '../content/pages/home';
 import { pageMetadata, siteOrigin } from '../content/metadata';
 
 export const metadata = pageMetadata(home.meta, '/', 'home-hero');
 
 export default function HomePage() {
+  if (MAINTENANCE) return <MaintenanceView />;
   const structuredData = [
     {
       '@context': 'https://schema.org',
